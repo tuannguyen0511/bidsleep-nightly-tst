@@ -1,0 +1,22 @@
+{
+  "task": "NCHU_5090_A02-T01",
+  "runtime": "Windows Git Bash, isolated Python virtual environment, CPU-only",
+  "python": ">=3.10,<3.14",
+  "pinned_packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "tzdata": "2025.2"
+  },
+  "p0_expected_bytes": {
+    "BIDSleep_v1.0.1": 6354227911,
+    "Sleep-Accel_v1.0.0": 576850847
+  },
+  "locked_rule": {
+    "epoch_seconds": 30,
+    "reference_hours_min": 4,
+    "label_valid_pct_min": 80,
+    "hr_and_accel_coverage_pct_min": 80
+  },
+  "computation": "structural-only, blinded; no model fitting and no individual-level label code count"
+}

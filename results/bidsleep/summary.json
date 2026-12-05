@@ -1,0 +1,55 @@
+{
+  "all_nights": 237,
+  "all_people": 47,
+  "bias_w3": 15.322154471544714,
+  "class": "POST_OUTCOME_CORRECTION",
+  "conditional_label": "REFERENCE_CONDITIONAL_SENSITIVITY",
+  "lmm_gates": {
+    "EEG_TST": "PASS",
+    "watch_error": "PASS"
+  },
+  "main_nights": 221,
+  "main_people": 41,
+  "primary": [
+    {
+      "bootstrap_replicates": 2000,
+      "ci_lower_min": -19.207621951219515,
+      "ci_upper_min": 6.2119918699186885,
+      "ci_vs_15min": "CI_COMPLETELY_BELOW",
+      "ci_vs_20min": "CI_COMPLETELY_BELOW",
+      "ci_vs_30min": "CI_COMPLETELY_BELOW",
+      "endpoint": "DELTA3",
+      "label": "POST_OUTCOME_CORRECTION",
+      "n_participants": 41,
+      "primary_model": "M2",
+      "value_min": -5.386178861788613
+    },
+    {
+      "bootstrap_replicates": 2000,
+      "ci_lower_min": 41.99743394308943,
+      "ci_upper_min": 64.96958841463413,
+      "ci_vs_15min": "NA",
+      "ci_vs_20min": "NA",
+      "ci_vs_30min": "NA",
+      "endpoint": "MAE_W3",
+      "label": "POST_OUTCOME_CORRECTION",
+      "n_participants": 41,
+      "primary_model": "M2",
+      "value_min": 53.175813008130085
+    },
+    {
+      "bootstrap_replicates": 2000,
+      "ci_lower_min": 46.63470528455285,
+      "ci_upper_min": 72.29603658536584,
+      "ci_vs_15min": "NA",
+      "ci_vs_20min": "NA",
+      "ci_vs_30min": "NA",
+      "endpoint": "MAE_E3",
+      "label": "POST_OUTCOME_CORRECTION",
+      "n_participants": 41,
+      "primary_model": "M2",
+      "value_min": 58.56199186991869
+    }
+  ],
+  "primary_model": "M2"
+}

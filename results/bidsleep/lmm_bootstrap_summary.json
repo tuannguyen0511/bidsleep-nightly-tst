@@ -1,0 +1,30 @@
+{
+  "EEG_TST": {
+    "bootstrap_total": 2000,
+    "bootstrap_valid": 2000,
+    "checkpoint_sha256": "7221b8193cefd4901a3681a0d5a762a167111eeadeab9b17d1747623c61b663d",
+    "gate": "PASS",
+    "lbfgs_nonfinite_llf_rejections": 1699,
+    "selected_method_counts": {
+      "bfgs": 956,
+      "lbfgs": 56,
+      "nm": 48,
+      "powell": 940
+    },
+    "valid_fraction": 1.0
+  },
+  "watch_error": {
+    "bootstrap_total": 2000,
+    "bootstrap_valid": 2000,
+    "checkpoint_sha256": "492279940198e6c34a7dcc3b884fe7ad0f77caf8c7e6f58b4b84ccda49840241",
+    "gate": "PASS",
+    "lbfgs_nonfinite_llf_rejections": 1680,
+    "selected_method_counts": {
+      "bfgs": 747,
+      "lbfgs": 39,
+      "nm": 45,
+      "powell": 1169
+    },
+    "valid_fraction": 1.0
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "active_manifests_sha256": {
+    "sealed_manifest.csv": "437ad26b3903c8deba2d251cad494dfb428cb55dc5daebfb0a2c953e17f9b626",
+    "sleepaccel_sealed_manifest.csv": "d2b82c6f01ed781ead015919ea79dd8d32289ad067b7ef2360d18dd11b072bfe"
+  },
+  "analysis_version": "T03-v1.0.0",
+  "bootstrap_ci": "percentile_95",
+  "bootstrap_unit": "participant",
+  "epoch_seconds": 30,
+  "main_cohort_expected_participants": 41,
+  "main_min_eligible_nights": 4,
+  "mask_rule": "exclude reference Mask inside label span from both; keep watch epochs outside label span",
+  "minutes_per_epoch": 0.5,
+  "n_bootstrap": 2000,
+  "protocol_sha256": "5d263d3fa9155acd728836eb2b8226e129b6785faee95a2c8f52c440d6ba9dc1",
+  "protocol_version": "1.3",
+  "s1_min_eligible_nights": 5,
+  "seed_bootstrap": 20261121,
+  "selected_model": "M2",
+  "task_id": "NCHU_5090_A02-T03",
+  "unseal_policy": "verify all sealed SHA-256 against active A6 manifests before first parquet decode"
+}

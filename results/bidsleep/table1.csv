@@ -1,0 +1,9 @@
+group,eligible_nights_per_participant,participants,total_nights,mean_EEG_TST_min
+eligible_nights_distribution,2,2,4,322.625
+eligible_nights_distribution,3,4,12,347.5833333333333
+eligible_nights_distribution,4,12,48,365.71875
+eligible_nights_distribution,5,8,40,395.225
+eligible_nights_distribution,6,14,84,374.4940476190476
+eligible_nights_distribution,7,7,49,402.05102040816325
+GE4,,41,221,382.45022624434387
+LT4,,6,16,341.34375

@@ -1,0 +1,23 @@
+{
+  "analysis_version": "T03-A2-v1.0.0",
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed_unit": "participant",
+  "ci_type": "percentile_95",
+  "declaration_date": "2026-11-22",
+  "icc_anova_absolute_difference_handoff": 0.1,
+  "lmm_re_formula": "1",
+  "lmm_reml": true,
+  "methods": [
+    "lbfgs",
+    "powell",
+    "nm",
+    "bfgs"
+  ],
+  "min_bootstrap_valid_fraction": 0.95,
+  "n_main_expected": 41,
+  "n_nights_all_expected": 237,
+  "n_participants_all_expected": 47,
+  "protocol_sha256": "5d263d3fa9155acd728836eb2b8226e129b6785faee95a2c8f52c440d6ba9dc1",
+  "seed_bootstrap": 20261121,
+  "task_id": "NCHU_5090_A02-T03-A2"
+}

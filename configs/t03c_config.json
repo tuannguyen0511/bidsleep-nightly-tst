@@ -1,0 +1,61 @@
+{
+  "analysis_label": "EXPLORATORY (declared after unblinding on 2026-11-23)",
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 20261121,
+  "c2_M2_accepted_ci95_rounded_minutes": [
+    -20.68,
+    4.1
+  ],
+  "c2_margins_minutes": [
+    10,
+    15,
+    20,
+    30
+  ],
+  "generated_on": "2026-11-23",
+  "lmm_optimizer_order": [
+    "lbfgs",
+    "powell",
+    "nm",
+    "bfgs"
+  ],
+  "lmm_selection": "highest finite REML llf among converged fits with finite nonnegative random-intercept variance and positive residual variance",
+  "protected_source_hashes": {
+    "src/t03/a2.py": "3755d834131796b5cbe0ca62fa4848f35da6482d757804c794fd6fb91e0f22d2",
+    "src/t03/inputs.py": "c39d53fec7aec4196ed1c38ae0624bcca13a45fdec2f8b05472a714501ab76b3",
+    "src/t03/runner.py": "d509ea230b93fb71901e697366b9e26b006dc56232c2d1bf944c3b3a7a662b72",
+    "src/t03/statistics.py": "1fb344e45b1b780316b99b21a49c79c2d482c690ae722e6ea8d1ad88b08d4c6d",
+    "src/t03b/runner.py": "2615afb4e5ea4ab538bffac4f2db32ecd57e4874ea78694f1088a1c2e3c2b1ce"
+  },
+  "protocol_sha256": "5d263d3fa9155acd728836eb2b8226e129b6785faee95a2c8f52c440d6ba9dc1",
+  "publish": false,
+  "release_license": "LICENSE_TBD",
+  "task": "NCHU_5090_A02-T03-C",
+  "unseal_event_expected_utc": "2026-11-22T06:11:01Z",
+  "walch_activity_counts_python_available": true,
+  "walch_classifier_random_state": {
+    "Logistic Regression": 20261121,
+    "Neural Net": 20261121,
+    "Random Forest": 20261121,
+    "k-Nearest Neighbors": "NOT_APPLICABLE"
+  },
+  "walch_classifiers": [
+    "Random Forest",
+    "Logistic Regression",
+    "k-Nearest Neighbors",
+    "Neural Net"
+  ],
+  "walch_compat_shim": "np.math = math (numpy>=2 removed alias)",
+  "walch_default_cosine_no_matlab": true,
+  "walch_environment_csv": "outputs/T03C/walch_environment.csv",
+  "walch_feature_audit_gate": "UPSTREAM_WINDOW_VERIFIED_FULL",
+  "walch_output_version": "v2.1",
+  "walch_repository_commit": "c357a9a26bdb26c3ca0c25fe3df374fdefe92564",
+  "walch_repository_url": "https://github.com/ojwalch/sleep_classifiers",
+  "walch_source_audit_sha1": {
+    "source/preprocessing/activity_count/activity_count_feature_service.py": "12f7c27ff7ca5c7fb62e3f5e609134cecce13445",
+    "source/preprocessing/activity_count/activity_count_service.py": "3aa0c7ed68e4ae5d6a59711e83535e2dc2a74606",
+    "source/preprocessing/heart_rate/heart_rate_feature_service.py": "d617c80ed204356e709e89171c35c3feb14f1ce5"
+  },
+  "wss_comparison_reference": "T03_predeclared_kappa_wss"
+}

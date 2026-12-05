@@ -1,0 +1,36 @@
+{
+  "task": "NCHU_5090_A02-T02-A1",
+  "revision": 2,
+  "protocol_file": "plan/PROTOCOL_A02_v1.3.md",
+  "protocol_sha256": "5d263d3fa9155acd728836eb2b8226e129b6785faee95a2c8f52c440d6ba9dc1",
+  "epoch_s": 30,
+  "hdcza": {
+    "axis": "z",
+    "rolling_raw_s": 5,
+    "angle_epoch_s": 5,
+    "rolling_change_s": 300,
+    "threshold_percentile": 10,
+    "threshold_multiplier": 15,
+    "threshold_min": 0.13,
+    "threshold_max": 0.50,
+    "min_block_s_strict": 1800,
+    "join_gap_s_strict": 3600,
+    "invalid_gap_s_strict": 300,
+    "pad_s_each_end": 5400,
+    "pad_wave_amplitude_deg": 40,
+    "pad_period_s": 900,
+    "pad_noise_sd_deg": 10,
+    "search_h": 16,
+    "pad_seed_rule": "sha256('NCHU_5090_A02-T02-A1|'+participant_id+'|'+night_index) modulo 2**32"
+  },
+  "folds": {"outer": 5, "inner": null, "seed": null},
+  "models": {
+    "feature_window_epochs": null,
+    "regularization_C": null,
+    "probability_thresholds": null,
+    "smoothing_epochs": null,
+    "b0_activity_threshold_quantiles": null
+  },
+  "source": "https://doi.org/10.1038/s41598-018-31266-z",
+  "status": "NO_UNAPPROVED_DEFAULTS: fold/model settings must match locked v1.3; all null entries deliberately fail-closed"
+}

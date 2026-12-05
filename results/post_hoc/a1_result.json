@@ -1,0 +1,22 @@
+{
+  "label": "EXPLORATORY_POST_HOC",
+  "contrast": "MAE_W3(M2) minus MAE_W3(training-scaled window length); negative favours M2",
+  "n_participants": 41,
+  "bootstrap_replicates": 2000,
+  "seed": 20261121,
+  "MAE_M2_min": 53.175813008130085,
+  "MAE_baseline_min": 55.34091862035371,
+  "difference_min": -2.1651056122236265,
+  "ci_low_min": -9.30599016773018,
+  "ci_high_min": 5.174962308929512,
+  "ci_includes_zero": true,
+  "participants_M2_smaller_error": 20,
+  "participants_baseline_smaller_error": 21,
+  "fold_factor": {
+    "0": 0.9709731414858501,
+    "1": 0.9509828993043907,
+    "2": 0.9697655758615227,
+    "3": 0.9694559292898731,
+    "4": 0.9663727076877877
+  }
+}

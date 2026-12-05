@@ -1,0 +1,13 @@
+{
+  "task": "NCHU_5090_A02-T02",
+  "protocol_file": "plan/PROTOCOL_A02_v1.0.md",
+  "protocol_sha256": "aeff14be03a2c29bf1b200f39a95d4027cf42a84ed606f6b486b2dd4975db581",
+  "stage": "P0_P1_ONLY_PENDING_DIRECTOR_HDCZA_DECISION",
+  "epoch_seconds": 30,
+  "watch_window": {"search_duration_hours": 16, "reference": "D3_APPROVAL_PENDING"},
+  "hdcza_source": "https://doi.org/10.1038/s41598-018-31266-z",
+  "unresolved": ["source_noon_to_noon_vs_D3_16h", "strict_30_min_boundary", "strict_60_min_boundary", "source_PSG_adjustment"],
+  "model_seed": "NOT_SET_UNTIL_PROTOCOL_APPROVAL",
+  "pin_python": "3.11",
+  "pinned_packages": {"numpy": "2.2.6", "pandas": "2.2.3", "scipy": "1.15.3", "tzdata": "2025.2", "scikit-learn": "1.6.1"}
+}
