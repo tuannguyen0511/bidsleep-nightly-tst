@@ -34,7 +34,6 @@ All were run after the primary result was known. Tables are in `results/post_hoc
 
 The scripts are the files that were run, unedited. They were written for `outputs/<folder>/` in the project layout.
 Labels in them such as `AFTER_EXTERNAL_REVIEW` and `AFTER_SIMULATED_REVIEW` refer to informal checks before submission, not to journal peer review.
-AI tools were used to support coding.
 
 To draw the figures: `python analysis/figures/make_figures.py`. Figure 3 is skipped because it needs per-participant values.
 
@@ -66,6 +65,12 @@ The staging network uses the model file and training notebook of https://github.
 - The protocol was not deposited in a public registry.
 - 3 rows naming single recording sessions were left out of `results/external/p2_results_master.csv`.
 - Source paths inside result tables refer to the private project layout.
+
+## Declaration of AI use
+
+During the preparation of this work, the authors used Claude (Anthropic) to support coding and to improve the
+readability of the manuscript. The authors reviewed and edited the output and take full responsibility for the
+content of the published article.
 
 ## Licence
 
