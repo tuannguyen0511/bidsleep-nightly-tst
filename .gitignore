@@ -5,3 +5,5 @@ outputs/
 *.parquet
 *.npz
 *.log
+analysis/figures/figures/
+analysis/figures/source_sha256.txt

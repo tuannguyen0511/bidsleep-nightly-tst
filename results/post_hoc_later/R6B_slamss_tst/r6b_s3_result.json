@@ -1,0 +1,32 @@
+{
+  "byte_identical": {
+    "12345:S2A/s2a_nights.csv": true,
+    "12345:S2A/s2a_result.json": true,
+    "12345:S2A/s2a_summary.md": true,
+    "12345:S2B/r6b_result.json": true,
+    "12345:S2B/r6b_summary.md": true,
+    "12345:S2B/r6b_tables.csv": true,
+    "1:S2A/s2a_nights.csv": true,
+    "1:S2A/s2a_result.json": true,
+    "1:S2A/s2a_summary.md": true,
+    "1:S2B/r6b_result.json": true,
+    "1:S2B/r6b_summary.md": true,
+    "1:S2B/r6b_tables.csv": true
+  },
+  "final_line": "R6B=PASS REPLAY=PASS SW_KAPPA_WIN=0.4109719632228023 MAE_W3_WIN=52.74491869918699 D3_WIN=-5.817073170731701[-19.76930894308942;6.30609756097561] D3_LAB=1.4796747967479722[-3.866361788617882;7.6544715447154505] VS_M2_WIN=-0.4308943089430885[-6.496239837398375;5.32245934959349] VS_CONST_WIN=8.156657081485596[-4.996413135740015;21.454093069606117] R2_WIN=0.02954814650933446[-0.08050213448508517;0.1257904690590946] D3_ALLSUBSETS_WIN=2.5022648083623715[-1.192899970963992;6.59567363530778] READ_A=MET READ_B=NOT_MET READ_C=NOT_MET T7=2/2 PROTECTED=18702/18702",
+  "order": "NCHU_5090_A02-R6B-S3",
+  "project": "NCHU_5090_A02",
+  "protected_checked": 18702,
+  "stage_sha256": {
+    "S1/input_sha256.txt": "0e2b03ffee0466edbe6f506fc0771cb5949c17a53cd0295131b3ad4a75a267b7",
+    "S1/s1_result.json": "5c1347954850f99a2906929a6deecc4f3fdf12db16ccdc516adb35d27a651a73",
+    "S1/s1_summary.md": "1fb21900dd3b366c4b8a3ab24707789a5a46e490ae863a905e64f379dbba196c",
+    "S2A/s2a_nights.csv": "ce9fbb3e61d1fd7d52be5f73d107c031fda244c5a3cb31075b64ccc806671340",
+    "S2A/s2a_result.json": "0ee656ae8c3aeac4f867b41ddb2493420692fec42b14cd91d833ecab645febb2",
+    "S2A/s2a_summary.md": "0a19a96bea6fe514bc215d67a6cac2202c0ba60ec5c7365b8148e4b159c62f9c",
+    "S2B/r6b_result.json": "46148e077f33d40cba5de55906769b7a02b16a34de5107494f13bdf1455fb2b9",
+    "S2B/r6b_summary.md": "8d5d1fbd9b7707d89cdd1e2b7bd3337427e1513a9e7cb7e17256637df1885f75",
+    "S2B/r6b_tables.csv": "609b0f9e0115de5818cd45150bbe85bea5e5f3aa488d34d3579e984649e2cee5"
+  },
+  "status": "PASS"
+}

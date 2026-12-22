@@ -1,8 +1,8 @@
-# Three watch nights versus three EEG nights for later-night sleep time
+# Three nights of smartwatch or headband EEG data and later sleep time
 
 Code, configurations and aggregate result tables for the study
-"Three nights of smartwatch data versus three nights of headband EEG for predicting total sleep time on
-later EEG nights" (Q.T. Nguyen Diep, H.N. Huynh, C.T.S. Ching, and co-authors).
+"Three nights of smartwatch or headband EEG data against a constant estimate of later total sleep time:
+an error model and its test on four public datasets" (Q.T. Nguyen Diep, H.N. Huynh, C.T.S. Ching).
 
 ## What is here
 
@@ -10,10 +10,33 @@ later EEG nights" (Q.T. Nguyen Diep, H.N. Huynh, C.T.S. Ching, and co-authors).
 |---|---|
 | `src/` | BIDSleep and Sleep-Accel pipelines. `src/q3/` is the corrected analysis that the manuscript reports; the `t01`-`t03c` modules are imported by it and also hold the earlier, superseded runs |
 | `external_datasets/` | Code delivered for the EESM19, EESM23 and UESTC analyses, one folder per accepted stage |
-| `analysis/` | Post hoc comparison with a scaled window length and fold-local model choice; figure script |
+| `analysis/post_hoc_a1_a2.py`, `analysis/make_figures.py` | Post hoc comparison with a scaled window length and fold-local model choice; figure script of version 1.0.0 |
+| `analysis/post_hoc_later/` | Later post hoc analyses, new in version 1.1.0 (see below) |
+| `analysis/figures/` | Current figure script with its aggregate source data |
 | `configs/`, `requirements.lock.txt` | Settings, participant fold assignment and package versions (Python 3.11.9) |
 | `results/` | Aggregate tables. No per-night or per-participant outcome values; the Sleep-Accel selection files also list the public participant IDs with their fold numbers |
 | `tests/` | Unit and regression tests used during development |
+
+## Post hoc analyses added in version 1.1.0
+
+All were run after the primary result was known. Tables are in `results/post_hoc_later/` under the same folder names.
+
+| Folder | Content |
+|---|---|
+| `R4_posthoc_comparators` | Constant, shifted and shrunk estimates; all choices of three nights |
+| `R5A_information_test` | Calibration to the target, correlations, Holm adjustment |
+| `R5B_consecutive_nights` | Night-spacing subsets, calendar-time trend, intention to measure |
+| `R5C_A1_framework` | Error model for few-night estimates, comparison with observed errors, sample size grid |
+| `R5D_spacing_itm_corr` | Interval as a continuous variable, failed-window scenarios, difference of correlations |
+| `R5E_long_records` | Window search without the 16-h limit |
+| `R6A_slamss`, `R6B_slamss_tst` | Retraining of the staging network and its sleep time endpoints |
+| `R7_review_response` | Recording-length estimates, split-half check of the error model (its rule was not met), within-person covariance, participants needed |
+
+The scripts are the files that were run, unedited. They were written for `outputs/<folder>/` in the project layout.
+Labels in them such as `AFTER_EXTERNAL_REVIEW` and `AFTER_SIMULATED_REVIEW` refer to informal checks before submission, not to journal peer review.
+AI tools were used to support coding.
+
+To draw the figures: `python analysis/figures/make_figures.py`. Figure 3 is skipped because it needs per-participant values.
 
 ## Data
 
@@ -28,12 +51,18 @@ No data are redistributed. Obtain them from the original sources:
 The Walch comparator calls the upstream code of Walch et al. (https://github.com/ojwalch/sleep_classifiers),
 which is not bundled; the commit used is recorded in `configs/t03c_config.json`.
 
+The staging network uses the model file and training notebook of https://github.com/BIDSLabUMass/SLAMSS-IFS
+(BSD 3-Clause), which are not bundled. `R6A_slamss` expects them beside its scripts. Trained weights are not distributed.
+
 ## Limits of this release
 
 - The scripts expect the project folder layout and check SHA-256 values of earlier artefacts, so they will not
-  run end to end from a fresh clone without rebuilding those artefacts. A fresh-clone run has not been tested.
+  run end to end from a fresh clone without rebuilding those artefacts. Only `analysis/figures/make_figures.py` has been
+  run from a fresh clone.
 - `external_datasets/` holds the delivered files. The run records did not store a hash of the processing code,
   so these files cannot be shown to be identical to the code that produced the stored results.
+- Rows of the `R5B_consecutive_nights` table that belong to groups naming a participant were left out, and the JSON results of
+  `R5B`, `R5D`, `R5E` and `R6B` (endpoint stage) are not included because they list participants or nights.
 - The protocol was not deposited in a public registry.
 - 3 rows naming single recording sessions were left out of `results/external/p2_results_master.csv`.
 - Source paths inside result tables refer to the private project layout.

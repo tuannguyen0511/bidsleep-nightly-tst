@@ -1,0 +1,9 @@
+block,rho,k1,k3,k7,k14
+no_device,0.1,W_k_shrunk|E_k_shrunk|E_k_calibrated; E/constant=1.73205081,W_k_shrunk|E_k_shrunk|E_k_calibrated; E/constant=1.22474487,W_k_shrunk|E_k_shrunk|E_k_calibrated; E/constant=1.03509834,W_k_shrunk|E_k_shrunk|E_k_calibrated; E/constant=0.95431352
+no_device,0.2,W_k_shrunk|E_k_shrunk|E_k_calibrated; E/constant=1.51185789,W_k_shrunk|E_k_shrunk|E_k_calibrated; E/constant=1.06904497,W_k_shrunk|E_k_shrunk|E_k_calibrated; E/constant=0.90350790,W_k_shrunk|E_k_shrunk|E_k_calibrated; E/constant=0.83299313
+no_device,0.3,W_k_shrunk|E_k_shrunk|E_k_calibrated; E/constant=1.32287566,W_k_shrunk|E_k_shrunk|E_k_calibrated; E/constant=0.93541435,W_k_shrunk|E_k_shrunk|E_k_calibrated; E/constant=0.79056942,W_k_shrunk|E_k_shrunk|E_k_calibrated; E/constant=0.72886899
+no_device,0.5,W_k_shrunk|E_k_shrunk|E_k_calibrated; E/constant=1.00000000,W_k_shrunk|E_k_shrunk|E_k_calibrated; E/constant=0.70710678,W_k_shrunk|E_k_shrunk|E_k_calibrated; E/constant=0.59761430,W_k_shrunk|E_k_shrunk|E_k_calibrated; E/constant=0.55097317
+device,0.1,W/E=1.12089708; n=122,W/E=1.12966107; n=45,W/E=1.13662360; n=30,W/E=1.14090277; n=25
+device,0.2,W/E=1.13510420; n=131,W/E=1.14483662; n=46,W/E=1.15256339; n=30,W/E=1.15731003; n=26
+device,0.3,W/E=1.15311332; n=142,W/E=1.16405738; n=49,W/E=1.17273910; n=31,W/E=1.17806937; n=26
+device,0.5,W/E=1.20894105; n=192,W/E=1.22353644; n=56,W/E=1.23508857; n=35,W/E=1.24217005; n=29

@@ -1,0 +1,568 @@
+{
+  "GATE": "PASS",
+  "TST_LAB_MATCH": 237,
+  "addendum": "R6A-ADD2",
+  "aggregate": {
+    "LAB": {
+      "all_cf4": {
+        "accuracy": 0.6884875177753199,
+        "confusion": [
+          [
+            12977,
+            6771,
+            1135,
+            1679
+          ],
+          [
+            3709,
+            68930,
+            6704,
+            11500
+          ],
+          [
+            619,
+            10522,
+            24887,
+            1147
+          ],
+          [
+            805,
+            16949,
+            1550,
+            32644
+          ]
+        ],
+        "kappa": 0.5357409417879604,
+        "n_epochs": 202528
+      },
+      "all_common": {
+        "accuracy": 0.9289233321341488,
+        "confusion": [
+          [
+            12831,
+            9167
+          ],
+          [
+            5058,
+            173080
+          ]
+        ],
+        "kappa": 0.6043605383127638,
+        "n_epochs": 200136,
+        "sensitivity": 0.9716062827695382,
+        "specificity": 0.5832802982089281
+      },
+      "all_m2": {
+        "accuracy": 0.901536954870688,
+        "confusion": [
+          [
+            10792,
+            11206
+          ],
+          [
+            8500,
+            169638
+          ]
+        ],
+        "kappa": 0.4681102269163023,
+        "n_epochs": 200136,
+        "sensitivity": 0.9522841841718218,
+        "specificity": 0.4905900536412401
+      },
+      "all_sw": {
+        "accuracy": 0.9273285669142045,
+        "confusion": [
+          [
+            12977,
+            9585
+          ],
+          [
+            5133,
+            174833
+          ]
+        ],
+        "kappa": 0.5982752299694438,
+        "n_epochs": 202528,
+        "sensitivity": 0.9714779458342131,
+        "specificity": 0.5751706409006294
+      },
+      "ge5h_cf4": {
+        "accuracy": 0.6884875177753199,
+        "confusion": [
+          [
+            12977,
+            6771,
+            1135,
+            1679
+          ],
+          [
+            3709,
+            68930,
+            6704,
+            11500
+          ],
+          [
+            619,
+            10522,
+            24887,
+            1147
+          ],
+          [
+            805,
+            16949,
+            1550,
+            32644
+          ]
+        ],
+        "kappa": 0.5357409417879604,
+        "n_epochs": 202528
+      },
+      "ge5h_common": {
+        "accuracy": 0.9289233321341488,
+        "confusion": [
+          [
+            12831,
+            9167
+          ],
+          [
+            5058,
+            173080
+          ]
+        ],
+        "kappa": 0.6043605383127638,
+        "n_epochs": 200136,
+        "sensitivity": 0.9716062827695382,
+        "specificity": 0.5832802982089281
+      },
+      "ge5h_m2": {
+        "accuracy": 0.901536954870688,
+        "confusion": [
+          [
+            10792,
+            11206
+          ],
+          [
+            8500,
+            169638
+          ]
+        ],
+        "kappa": 0.4681102269163023,
+        "n_epochs": 200136,
+        "sensitivity": 0.9522841841718218,
+        "specificity": 0.4905900536412401
+      },
+      "ge5h_sw": {
+        "accuracy": 0.9273285669142045,
+        "confusion": [
+          [
+            12977,
+            9585
+          ],
+          [
+            5133,
+            174833
+          ]
+        ],
+        "kappa": 0.5982752299694438,
+        "n_epochs": 202528,
+        "sensitivity": 0.9714779458342131,
+        "specificity": 0.5751706409006294
+      }
+    },
+    "WIN": {
+      "all_cf4": {
+        "accuracy": 0.6716872986629604,
+        "confusion": [
+          [
+            5870,
+            5074,
+            743,
+            1316
+          ],
+          [
+            4469,
+            63317,
+            6827,
+            11302
+          ],
+          [
+            1182,
+            10330,
+            23590,
+            971
+          ],
+          [
+            1440,
+            15861,
+            1431,
+            31911
+          ]
+        ],
+        "kappa": 0.5012833374958259,
+        "n_epochs": 185634
+      },
+      "all_common": {
+        "accuracy": 0.9233761056702975,
+        "confusion": [
+          [
+            5870,
+            7133
+          ],
+          [
+            7091,
+            165540
+          ]
+        ],
+        "kappa": 0.4109719632228023,
+        "n_epochs": 185634,
+        "sensitivity": 0.9589239476107999,
+        "specificity": 0.45143428439590866
+      },
+      "all_m2": {
+        "accuracy": 0.9077054849865865,
+        "confusion": [
+          [
+            3691,
+            9312
+          ],
+          [
+            7821,
+            164810
+          ]
+        ],
+        "kappa": 0.2519075920852335,
+        "n_epochs": 185634,
+        "sensitivity": 0.9546952748926902,
+        "specificity": 0.28385757132969314
+      },
+      "all_sw": {
+        "accuracy": 0.9233761056702975,
+        "confusion": [
+          [
+            5870,
+            7133
+          ],
+          [
+            7091,
+            165540
+          ]
+        ],
+        "kappa": 0.4109719632228023,
+        "n_epochs": 185634,
+        "sensitivity": 0.9589239476107999,
+        "specificity": 0.45143428439590866
+      },
+      "ge5h_cf4": {
+        "accuracy": 0.6758022069869094,
+        "confusion": [
+          [
+            5691,
+            4920,
+            728,
+            1265
+          ],
+          [
+            4130,
+            60856,
+            6331,
+            10754
+          ],
+          [
+            1079,
+            9815,
+            22542,
+            957
+          ],
+          [
+            1183,
+            14907,
+            1338,
+            30578
+          ]
+        ],
+        "kappa": 0.5070350010323494,
+        "n_epochs": 177074
+      },
+      "ge5h_common": {
+        "accuracy": 0.924861922134249,
+        "confusion": [
+          [
+            5691,
+            6913
+          ],
+          [
+            6392,
+            158078
+          ]
+        ],
+        "kappa": 0.4206875669040429,
+        "n_epochs": 177074,
+        "sensitivity": 0.9611357694412355,
+        "specificity": 0.45152332592827676
+      },
+      "ge5h_m2": {
+        "accuracy": 0.9075188904074003,
+        "confusion": [
+          [
+            3584,
+            9020
+          ],
+          [
+            7356,
+            157114
+          ]
+        ],
+        "kappa": 0.25518261181664464,
+        "n_epochs": 177074,
+        "sensitivity": 0.9552745181492065,
+        "specificity": 0.28435417327832435
+      },
+      "ge5h_sw": {
+        "accuracy": 0.924861922134249,
+        "confusion": [
+          [
+            5691,
+            6913
+          ],
+          [
+            6392,
+            158078
+          ]
+        ],
+        "kappa": 0.4206875669040429,
+        "n_epochs": 177074,
+        "sensitivity": 0.9611357694412355,
+        "specificity": 0.45152332592827676
+      }
+    }
+  },
+  "chunked_nights": {
+    "LAB": {
+      "0": [],
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": []
+    },
+    "WIN": {
+      "0": [],
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": []
+    }
+  },
+  "classification": "EXPLORATORY_POST_HOC_AFTER_EXTERNAL_REVIEW",
+  "decisions_taken": [
+    "ADD2: A02 .venv_t02 exports six unchanged M2 parquet columns to sealed NPZ; A03 .venv_t04 validates NPZ and uses unchanged matching/TST replay. Parquet has no reference label column; labels remain from accepted LAB/WIN. No installs.",
+    "DEPARTURE_FROM_RELEASED_INFERENCE: fixed Wake dummy prevents reference initialization during validation and test; fold 0 LAB reference-init comparison uses the same checkpoint.",
+    "Actual notebook mode=1 takes leading 1200 epochs, despite crop comment. Padding loss mask zero. Adam reinitialized every epoch, drop_last=True.",
+    "Effective batch 20 using GPU-probed microbatch 4, 2 or 1 and summed gradients; dropout random sequence differs from original DataParallel; no architecture changes. Resume locks selected microbatch.",
+    "Validation stride=floor(outer-training count/5), zero-based fold number as start, five sorted IDs; no test IDs.",
+    "LAB uses native expert lattice, WIN uses accepted watch lattice and midpoint join. Native Unknown and outside-span masks are separate. M2 LAB comparison uses midpoint mapping of sensitivity epochs; WIN uses exact timestamp grid.",
+    "Z-score outliers computed per variant and sensor axis; finite pre-interpolation raw IHR including outliers used for hz/hr2. Empty epochs use zero hr2 with hz=0. Population SD. Linear interpolation inside support, endpoint hold outside; duplicate timestamps averaged.",
+    "Clock uses America/New_York, DST-aware, accepted ET_RESOLVED UTC origin; time=elapsed hours/12. Zero SD signal normalized to zeros.",
+    "Full-length inference first; authorized start/end 1200 fallback averages overlapping probabilities. Best validation ties keep earliest epoch.",
+    "Paper class frequencies not supplied in Director summary; LAB distribution compared descriptively with released notebook weighting fractions, not claimed as published prevalence.",
+    "GPU microbatch probe uses synthetic full-length forward/backward, never changes effective batch=20 or selects hyperparameters.",
+    "FP32; cuDNN deterministic, deterministic algorithms warn_only. No cross-device byte reproducibility claim. A03 venv listing protected.",
+    "Progress checkpoints contain RNG and best weights; prior complete scratch checkpoints pruned after successful verified replacement. Wall time is current invocation only."
+  ],
+  "effective_batch": 20,
+  "environment": {
+    "cuda": "12.8",
+    "cudnn": 91900,
+    "driver": "NVIDIA GeForce RTX 5090, 617.14, 32607 MiB",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "m2_export_environment": {
+      "pandas": "2.2.3",
+      "pyarrow": "19.0.1",
+      "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]"
+    },
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "scipy": "1.17.1",
+    "torch": "2.11.0+cu128"
+  },
+  "fold0_accuracy_difference": 0.0,
+  "fold0_dummy_init": {
+    "accuracy": 0.6903645651109089,
+    "confusion": [
+      [
+        3013,
+        1021,
+        196,
+        404
+      ],
+      [
+        1144,
+        13600,
+        1524,
+        3047
+      ],
+      [
+        181,
+        2248,
+        5538,
+        304
+      ],
+      [
+        285,
+        2578,
+        343,
+        7447
+      ]
+    ],
+    "kappa": 0.5478895248297598,
+    "n_epochs": 42873
+  },
+  "fold0_reference_init": {
+    "accuracy": 0.6903645651109089,
+    "confusion": [
+      [
+        3013,
+        1021,
+        196,
+        404
+      ],
+      [
+        1144,
+        13600,
+        1524,
+        3047
+      ],
+      [
+        181,
+        2248,
+        5538,
+        304
+      ],
+      [
+        285,
+        2578,
+        343,
+        7447
+      ]
+    ],
+    "kappa": 0.5478895248297598,
+    "n_epochs": 42873
+  },
+  "fold_accuracy": [
+    0.6903645651109089,
+    0.7147751605995717,
+    0.6643412292103239,
+    0.7238762546671192,
+    0.6436401240951396
+  ],
+  "folds": [
+    {
+      "LAB_accuracy4": 0.6903645651109089,
+      "WIN_accuracy4": 0.6879765248796148,
+      "best_epoch": 128,
+      "best_validation_accuracy": 0.6962434003114674,
+      "fold": 0,
+      "heldout_participants": 10,
+      "train_participants": 32,
+      "validation_participants": 5
+    },
+    {
+      "LAB_accuracy4": 0.7147751605995717,
+      "WIN_accuracy4": 0.6802407547988287,
+      "best_epoch": 62,
+      "best_validation_accuracy": 0.7107265911930635,
+      "fold": 1,
+      "heldout_participants": 10,
+      "train_participants": 32,
+      "validation_participants": 5
+    },
+    {
+      "LAB_accuracy4": 0.6643412292103239,
+      "WIN_accuracy4": 0.6461410740867972,
+      "best_epoch": 107,
+      "best_validation_accuracy": 0.7022138951554315,
+      "fold": 2,
+      "heldout_participants": 9,
+      "train_participants": 33,
+      "validation_participants": 5
+    },
+    {
+      "LAB_accuracy4": 0.7238762546671192,
+      "WIN_accuracy4": 0.7039160983674313,
+      "best_epoch": 106,
+      "best_validation_accuracy": 0.7071720988820658,
+      "fold": 3,
+      "heldout_participants": 9,
+      "train_participants": 33,
+      "validation_participants": 5
+    },
+    {
+      "LAB_accuracy4": 0.6436401240951396,
+      "WIN_accuracy4": 0.6342169495373786,
+      "best_epoch": 60,
+      "best_validation_accuracy": 0.7522800521154769,
+      "fold": 4,
+      "heldout_participants": 9,
+      "train_participants": 33,
+      "validation_participants": 5
+    }
+  ],
+  "gate": "PASS",
+  "input_summary": {
+    "LAB": {
+      "class_counts": [
+        22562,
+        90843,
+        37175,
+        51948
+      ],
+      "class_fraction": [
+        0.1114018802338442,
+        0.44854538631695373,
+        0.18355486648759678,
+        0.2564978669616053
+      ],
+      "fraction_difference_vs_notebook_weight_reference": [
+        0.0236018802338442,
+        -0.01505461368304628,
+        -0.010445133512403226,
+        0.0016978669616052877
+      ],
+      "freq_p05_med_p95": [
+        0.13333333333333333,
+        0.2,
+        0.23333333333333334
+      ],
+      "n_epochs": 204126,
+      "released_notebook_weight_reference_fraction": [
+        0.0878,
+        0.4636,
+        0.194,
+        0.2548
+      ],
+      "short_nights": 0,
+      "zero_ihr_share": 0.025778195820228684
+    },
+    "WIN": {
+      "freq_p05_med_p95": [
+        0.16666666666666666,
+        0.2,
+        0.23333333333333334
+      ],
+      "n_epochs": 188604,
+      "short_nights": 16,
+      "zero_ihr_share": 0.0020996373353693453
+    }
+  },
+  "m2_tst_replay": 237,
+  "mean_fold_accuracy": 0.6873994667366127,
+  "microbatch": 4,
+  "n_nights": 237,
+  "n_participants": 47,
+  "order": "NCHU_5090_A02-R6A",
+  "prior_addendum": "R6A-ADD1",
+  "project": "NCHU_5090_A02",
+  "sequence_length": 1200,
+  "status": "PASS",
+  "wall_min_current_invocation": 5971.055216666667
+}

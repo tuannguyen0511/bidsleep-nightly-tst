@@ -1,0 +1,741 @@
+section,quantity,value
+A,n_participants,41
+A,n_nights_main,221
+A,n_nights_read,237
+A,files_with_time_reversals,11
+A,nightly_MAE_M2,31.0158371040724
+A,window_length_baseline/c_by_fold/0,0.9709731414858501
+A,window_length_baseline/c_by_fold/1,0.9509828993043907
+A,window_length_baseline/c_by_fold/2,0.9697655758615227
+A,window_length_baseline/c_by_fold/3,0.9694559292898731
+A,window_length_baseline/c_by_fold/4,0.9663727076877877
+A,window_length_baseline/MAE_W3_len/estimate,55.34091862035371
+A,window_length_baseline/MAE_W3_len/lo,42.9316314123577
+A,window_length_baseline/MAE_W3_len/hi,68.757385430057
+A,window_length_baseline/delta3_len/estimate,-3.2210732495649865
+A,window_length_baseline/delta3_len/lo,-15.735900558572613
+A,window_length_baseline/delta3_len/hi,8.294468196157545
+A,window_length_baseline/upper_below_15,True
+A,window_length_baseline/W3_len - W3_M2/estimate,2.1651056122236265
+A,window_length_baseline/W3_len - W3_M2/lo,-5.174962308929533
+A,window_length_baseline/W3_len - W3_M2/hi,9.305990167730158
+A,window_length_baseline/W3_len - constant/estimate,10.752657002652311
+A,window_length_baseline/W3_len - constant/lo,-5.021296429424868
+A,window_length_baseline/W3_len - constant/hi,26.115496084001318
+A,window_length_baseline/nightly_MAE,32.232466734422616
+A,lengths/L1_T02/c_by_fold/0,0.887439833517162
+A,lengths/L1_T02/c_by_fold/1,0.8841149020815972
+A,lengths/L1_T02/c_by_fold/2,0.8889517946230219
+A,lengths/L1_T02/c_by_fold/3,0.8887053468007827
+A,lengths/L1_T02/c_by_fold/4,0.8866689692148286
+A,lengths/L1_T02/MAE_W3_len/estimate,58.74534236431968
+A,lengths/L1_T02/MAE_W3_len/lo,46.624346919312906
+A,lengths/L1_T02/MAE_W3_len/hi,71.8666647646686
+A,lengths/L1_T02/delta3_len/estimate,0.18335049440099183
+A,lengths/L1_T02/delta3_len/lo,-9.564519359590676
+A,lengths/L1_T02/delta3_len/hi,9.85676791857593
+A,lengths/L1_T02/upper_below_15,True
+A,lengths/L1_T02/W3_len - W3_M2/estimate,5.569529356189605
+A,lengths/L1_T02/W3_len - W3_M2/lo,-4.732959937578435
+A,lengths/L1_T02/W3_len - W3_M2/hi,16.247403532294626
+A,lengths/L1_T02/W3_len - constant/estimate,14.157080746618288
+A,lengths/L1_T02/W3_len - constant/lo,1.1924962651634494
+A,lengths/L1_T02/W3_len - constant/hi,27.301369933386695
+A,lengths/L1_T02/nightly_MAE,34.1707457244693
+A,lengths/L1_T02/sensitivity_night_weighted_c/c_by_fold/0,0.8889789562173288
+A,lengths/L1_T02/sensitivity_night_weighted_c/c_by_fold/1,0.8881796023339839
+A,lengths/L1_T02/sensitivity_night_weighted_c/c_by_fold/2,0.8898420084787221
+A,lengths/L1_T02/sensitivity_night_weighted_c/c_by_fold/3,0.891462931194152
+A,lengths/L1_T02/sensitivity_night_weighted_c/c_by_fold/4,0.8897381970916693
+A,lengths/L1_T02/sensitivity_night_weighted_c/MAE_W3_len/estimate,59.12211449448276
+A,lengths/L1_T02/sensitivity_night_weighted_c/MAE_W3_len/lo,46.92082923294782
+A,lengths/L1_T02/sensitivity_night_weighted_c/MAE_W3_len/hi,72.3690718638569
+A,lengths/L1_T02/sensitivity_night_weighted_c/delta3_len/estimate,0.5601226245640651
+A,lengths/L1_T02/sensitivity_night_weighted_c/delta3_len/lo,-9.227914249915829
+A,lengths/L1_T02/sensitivity_night_weighted_c/delta3_len/hi,10.319432681045015
+A,lengths/L1_T02/sensitivity_night_weighted_c/upper_below_15,True
+A,lengths/L1_T02/sensitivity_night_weighted_c/W3_len - W3_M2/estimate,5.946301486352678
+A,lengths/L1_T02/sensitivity_night_weighted_c/W3_len - W3_M2/lo,-4.527964842749363
+A,lengths/L1_T02/sensitivity_night_weighted_c/W3_len - W3_M2/hi,16.75173336270682
+A,lengths/L1_T02/sensitivity_night_weighted_c/W3_len - constant/estimate,14.53385287678136
+A,lengths/L1_T02/sensitivity_night_weighted_c/W3_len - constant/lo,1.2437117038651946
+A,lengths/L1_T02/sensitivity_night_weighted_c/W3_len - constant/hi,27.941450503732188
+A,lengths/L1_T02/sensitivity_night_weighted_c/nightly_MAE,34.03333177388719
+A,lengths/L1_T02/length_quartiles_min/0,379.5693221171697
+A,lengths/L1_T02/length_quartiles_min/1,425.42174536387125
+A,lengths/L1_T02/length_quartiles_min/2,473.9086857477824
+A,lengths/L1_T02/nights_file_beyond_16h,51
+A,lengths/L1_T02/nightly_MAE_file_within_16h/n,170
+A,lengths/L1_T02/nightly_MAE_file_within_16h/length,34.46372443672296
+A,lengths/L1_T02/nightly_MAE_file_within_16h/M2,32.832352941176474
+A,lengths/L1_T02/nightly_MAE_file_beyond_16h/n,51
+A,lengths/L1_T02/nightly_MAE_file_beyond_16h/length,33.19415001695705
+A,lengths/L1_T02/nightly_MAE_file_beyond_16h/M2,24.96078431372549
+A,lengths/L2_T02/c_by_fold/0,0.8974705804889407
+A,lengths/L2_T02/c_by_fold/1,0.895766280599791
+A,lengths/L2_T02/c_by_fold/2,0.9034758057766222
+A,lengths/L2_T02/c_by_fold/3,0.8994878651958043
+A,lengths/L2_T02/c_by_fold/4,0.9009889303319989
+A,lengths/L2_T02/MAE_W3_len/estimate,53.80538599112329
+A,lengths/L2_T02/MAE_W3_len/lo,42.86764915585644
+A,lengths/L2_T02/MAE_W3_len/hi,66.06990112321951
+A,lengths/L2_T02/delta3_len/estimate,-4.756605878795411
+A,lengths/L2_T02/delta3_len/lo,-12.81998877282986
+A,lengths/L2_T02/delta3_len/hi,3.2032185381105185
+A,lengths/L2_T02/upper_below_15,True
+A,lengths/L2_T02/W3_len - W3_M2/estimate,0.6295729829932023
+A,lengths/L2_T02/W3_len - W3_M2/lo,-8.550892425543827
+A,lengths/L2_T02/W3_len - W3_M2/hi,10.657480330442748
+A,lengths/L2_T02/W3_len - constant/estimate,9.217124373421886
+A,lengths/L2_T02/W3_len - constant/lo,-3.6309418597636123
+A,lengths/L2_T02/W3_len - constant/hi,22.026489848783772
+A,lengths/L2_T02/nightly_MAE,29.872375665857888
+A,lengths/L2_T02/sensitivity_night_weighted_c/c_by_fold/0,0.8990312140972396
+A,lengths/L2_T02/sensitivity_night_weighted_c/c_by_fold/1,0.8966763792994343
+A,lengths/L2_T02/sensitivity_night_weighted_c/c_by_fold/2,0.9020871545034737
+A,lengths/L2_T02/sensitivity_night_weighted_c/c_by_fold/3,0.901070791940151
+A,lengths/L2_T02/sensitivity_night_weighted_c/c_by_fold/4,0.9019400600938762
+A,lengths/L2_T02/sensitivity_night_weighted_c/MAE_W3_len/estimate,54.04004907366306
+A,lengths/L2_T02/sensitivity_night_weighted_c/MAE_W3_len/lo,43.10523214132584
+A,lengths/L2_T02/sensitivity_night_weighted_c/MAE_W3_len/hi,66.36843071367663
+A,lengths/L2_T02/sensitivity_night_weighted_c/delta3_len/estimate,-4.521942796255638
+A,lengths/L2_T02/sensitivity_night_weighted_c/delta3_len/lo,-12.614340817315831
+A,lengths/L2_T02/sensitivity_night_weighted_c/delta3_len/hi,3.4233604509216886
+A,lengths/L2_T02/sensitivity_night_weighted_c/upper_below_15,True
+A,lengths/L2_T02/sensitivity_night_weighted_c/W3_len - W3_M2/estimate,0.864236065532975
+A,lengths/L2_T02/sensitivity_night_weighted_c/W3_len - W3_M2/lo,-8.28827066425532
+A,lengths/L2_T02/sensitivity_night_weighted_c/W3_len - W3_M2/hi,10.915860393389528
+A,lengths/L2_T02/sensitivity_night_weighted_c/W3_len - constant/estimate,9.451787455961659
+A,lengths/L2_T02/sensitivity_night_weighted_c/W3_len - constant/lo,-3.5817480957401737
+A,lengths/L2_T02/sensitivity_night_weighted_c/W3_len - constant/hi,22.266114018380907
+A,lengths/L2_T02/sensitivity_night_weighted_c/nightly_MAE,29.897423179825726
+A,lengths/L2_T02/length_quartiles_min/0,377.4166666666667
+A,lengths/L2_T02/length_quartiles_min/1,424.1666666666667
+A,lengths/L2_T02/length_quartiles_min/2,470.4166666666667
+A,lengths/L2_T02/nights_file_beyond_16h,51
+A,lengths/L2_T02/nightly_MAE_file_within_16h/n,170
+A,lengths/L2_T02/nightly_MAE_file_within_16h/length,32.08999003630093
+A,lengths/L2_T02/nightly_MAE_file_within_16h/M2,32.832352941176474
+A,lengths/L2_T02/nightly_MAE_file_beyond_16h/n,51
+A,lengths/L2_T02/nightly_MAE_file_beyond_16h/length,22.480327764381073
+A,lengths/L2_T02/nightly_MAE_file_beyond_16h/M2,24.96078431372549
+A,lengths/L1_Q3/c_by_fold/0,0.8849093751897265
+A,lengths/L1_Q3/c_by_fold/1,0.8820389682392178
+A,lengths/L1_Q3/c_by_fold/2,0.8864023507210121
+A,lengths/L1_Q3/c_by_fold/3,0.8861978451158712
+A,lengths/L1_Q3/c_by_fold/4,0.8852630921269321
+A,lengths/L1_Q3/MAE_W3_len/estimate,58.87777829063652
+A,lengths/L1_Q3/MAE_W3_len/lo,46.83455758394105
+A,lengths/L1_Q3/MAE_W3_len/hi,71.84668885123396
+A,lengths/L1_Q3/delta3_len/estimate,0.3157864207178247
+A,lengths/L1_Q3/delta3_len/lo,-9.511010029115509
+A,lengths/L1_Q3/delta3_len/hi,9.984096405344818
+A,lengths/L1_Q3/upper_below_15,True
+A,lengths/L1_Q3/W3_len - W3_M2/estimate,5.701965282506438
+A,lengths/L1_Q3/W3_len - W3_M2/lo,-4.593161548070336
+A,lengths/L1_Q3/W3_len - W3_M2/hi,16.213736997425595
+A,lengths/L1_Q3/W3_len - constant/estimate,14.289516672935124
+A,lengths/L1_Q3/W3_len - constant/lo,1.423434281364355
+A,lengths/L1_Q3/W3_len - constant/hi,27.34963881105543
+A,lengths/L1_Q3/nightly_MAE,34.26239590119565
+A,lengths/L1_Q3/sensitivity_night_weighted_c/c_by_fold/0,0.8868781522167052
+A,lengths/L1_Q3/sensitivity_night_weighted_c/c_by_fold/1,0.8863569813242271
+A,lengths/L1_Q3/sensitivity_night_weighted_c/c_by_fold/2,0.8876770671237811
+A,lengths/L1_Q3/sensitivity_night_weighted_c/c_by_fold/3,0.8893613750455632
+A,lengths/L1_Q3/sensitivity_night_weighted_c/c_by_fold/4,0.8884323125506861
+A,lengths/L1_Q3/sensitivity_night_weighted_c/MAE_W3_len/estimate,59.27944061881422
+A,lengths/L1_Q3/sensitivity_night_weighted_c/MAE_W3_len/lo,47.083674784940854
+A,lengths/L1_Q3/sensitivity_night_weighted_c/MAE_W3_len/hi,72.45478231116991
+A,lengths/L1_Q3/sensitivity_night_weighted_c/delta3_len/estimate,0.7174487488955146
+A,lengths/L1_Q3/sensitivity_night_weighted_c/delta3_len/lo,-9.056074077952752
+A,lengths/L1_Q3/sensitivity_night_weighted_c/delta3_len/hi,10.462951236482741
+A,lengths/L1_Q3/sensitivity_night_weighted_c/upper_below_15,True
+A,lengths/L1_Q3/sensitivity_night_weighted_c/W3_len - W3_M2/estimate,6.103627610684128
+A,lengths/L1_Q3/sensitivity_night_weighted_c/W3_len - W3_M2/lo,-4.279702266271624
+A,lengths/L1_Q3/sensitivity_night_weighted_c/W3_len - W3_M2/hi,16.79659949392127
+A,lengths/L1_Q3/sensitivity_night_weighted_c/W3_len - constant/estimate,14.69117900111281
+A,lengths/L1_Q3/sensitivity_night_weighted_c/W3_len - constant/lo,1.5248698681233042
+A,lengths/L1_Q3/sensitivity_night_weighted_c/W3_len - constant/hi,28.006145809859312
+A,lengths/L1_Q3/sensitivity_night_weighted_c/nightly_MAE,34.104327824583024
+A,lengths/L1_Q3/length_quartiles_min/0,381.3264063676198
+A,lengths/L1_Q3/length_quartiles_min/1,425.5688088297844
+A,lengths/L1_Q3/length_quartiles_min/2,474.5367665688197
+A,lengths/L1_Q3/nights_file_beyond_16h,51
+A,lengths/L1_Q3/nightly_MAE_file_within_16h/n,170
+A,lengths/L1_Q3/nightly_MAE_file_within_16h/length,34.528286830242415
+A,lengths/L1_Q3/nightly_MAE_file_within_16h/M2,32.832352941176474
+A,lengths/L1_Q3/nightly_MAE_file_beyond_16h/n,51
+A,lengths/L1_Q3/nightly_MAE_file_beyond_16h/length,33.37609280437313
+A,lengths/L1_Q3/nightly_MAE_file_beyond_16h/M2,24.96078431372549
+A,lengths/L2_Q3/c_by_fold/0,0.8954936799185378
+A,lengths/L2_Q3/c_by_fold/1,0.8941347872588371
+A,lengths/L2_Q3/c_by_fold/2,0.9013765217309198
+A,lengths/L2_Q3/c_by_fold/3,0.8974428605882289
+A,lengths/L2_Q3/c_by_fold/4,0.8993885269037546
+A,lengths/L2_Q3/MAE_W3_len/estimate,54.031451378246416
+A,lengths/L2_Q3/MAE_W3_len/lo,43.18823593155285
+A,lengths/L2_Q3/MAE_W3_len/hi,66.22783526765623
+A,lengths/L2_Q3/delta3_len/estimate,-4.53054049167228
+A,lengths/L2_Q3/delta3_len/lo,-12.672178709077565
+A,lengths/L2_Q3/delta3_len/hi,3.401535287971626
+A,lengths/L2_Q3/upper_below_15,True
+A,lengths/L2_Q3/W3_len - W3_M2/estimate,0.8556383701163335
+A,lengths/L2_Q3/W3_len - W3_M2/lo,-8.284139472328189
+A,lengths/L2_Q3/W3_len - W3_M2/hi,10.92450137111905
+A,lengths/L2_Q3/W3_len - constant/estimate,9.443189760545017
+A,lengths/L2_Q3/W3_len - constant/lo,-3.3862980142047134
+A,lengths/L2_Q3/W3_len - constant/hi,22.26611717673383
+A,lengths/L2_Q3/nightly_MAE,30.03262865373405
+A,lengths/L2_Q3/sensitivity_night_weighted_c/c_by_fold/0,0.8971139130490683
+A,lengths/L2_Q3/sensitivity_night_weighted_c/c_by_fold/1,0.8949728672911063
+A,lengths/L2_Q3/sensitivity_night_weighted_c/c_by_fold/2,0.9000481670770317
+A,lengths/L2_Q3/sensitivity_night_weighted_c/c_by_fold/3,0.8991137296860091
+A,lengths/L2_Q3/sensitivity_night_weighted_c/c_by_fold/4,0.9004767094024243
+A,lengths/L2_Q3/sensitivity_night_weighted_c/MAE_W3_len/estimate,54.27306197987899
+A,lengths/L2_Q3/sensitivity_night_weighted_c/MAE_W3_len/lo,43.382938750393066
+A,lengths/L2_Q3/sensitivity_night_weighted_c/MAE_W3_len/hi,66.51067882951808
+A,lengths/L2_Q3/sensitivity_night_weighted_c/delta3_len/estimate,-4.288929890039712
+A,lengths/L2_Q3/sensitivity_night_weighted_c/delta3_len/lo,-12.404381518016582
+A,lengths/L2_Q3/sensitivity_night_weighted_c/delta3_len/hi,3.6333988378773734
+A,lengths/L2_Q3/sensitivity_night_weighted_c/upper_below_15,True
+A,lengths/L2_Q3/sensitivity_night_weighted_c/W3_len - W3_M2/estimate,1.0972489717489013
+A,lengths/L2_Q3/sensitivity_night_weighted_c/W3_len - W3_M2/lo,-8.038151247185079
+A,lengths/L2_Q3/sensitivity_night_weighted_c/W3_len - W3_M2/hi,11.188360551094242
+A,lengths/L2_Q3/sensitivity_night_weighted_c/W3_len - constant/estimate,9.684800362177585
+A,lengths/L2_Q3/sensitivity_night_weighted_c/W3_len - constant/lo,-3.257316799683074
+A,lengths/L2_Q3/sensitivity_night_weighted_c/W3_len - constant/hi,22.453653776098474
+A,lengths/L2_Q3/sensitivity_night_weighted_c/nightly_MAE,30.062834342269756
+A,lengths/L2_Q3/length_quartiles_min/0,377.6666666666667
+A,lengths/L2_Q3/length_quartiles_min/1,424.4166666666667
+A,lengths/L2_Q3/length_quartiles_min/2,472.0
+A,lengths/L2_Q3/nights_file_beyond_16h,51
+A,lengths/L2_Q3/nightly_MAE_file_within_16h/n,170
+A,lengths/L2_Q3/nightly_MAE_file_within_16h/length,32.21517005703646
+A,lengths/L2_Q3/nightly_MAE_file_within_16h/M2,32.832352941176474
+A,lengths/L2_Q3/nightly_MAE_file_beyond_16h/n,51
+A,lengths/L2_Q3/nightly_MAE_file_beyond_16h/length,22.75749064272602
+A,lengths/L2_Q3/nightly_MAE_file_beyond_16h/M2,24.96078431372549
+B,evaluations,400
+B,test_n_range/0,17
+B,test_n_range/1,24
+B,quantities/W3/coverage,1.0
+B,quantities/W3/median_predicted,53.831362332477596
+B,quantities/W3/median_observed,53.17242063492064
+B,quantities/W3/median_PI_width,41.44885430598967
+B,quantities/E3/coverage,0.8275
+B,quantities/E3/median_predicted,47.498438861398796
+B,quantities/E3/median_observed,58.56116071428571
+B,quantities/E3/median_PI_width,35.77931892085267
+B,quantities/NULL_target_mean/coverage,0.9675
+B,quantities/NULL_target_mean/median_predicted,44.33010523398447
+B,quantities/NULL_target_mean/median_observed,44.14752435064936
+B,quantities/NULL_target_mean/median_PI_width,32.169777175441794
+B,quantities/W3_shrunk/coverage,0.965
+B,quantities/W3_shrunk/median_predicted,42.37154331561291
+B,quantities/W3_shrunk/median_observed,44.88804342985561
+B,quantities/W3_shrunk/median_PI_width,30.637634712149413
+B,quantities/E3_shrunk/coverage,0.91
+B,quantities/E3_shrunk/median_predicted,39.4802498206284
+B,quantities/E3_shrunk/median_observed,44.90699103106533
+B,quantities/E3_shrunk/median_PI_width,28.249881736729648
+B,quantities/W3_calibrated/coverage,0.9475
+B,quantities/W3_calibrated/median_predicted,42.347166175879195
+B,quantities/W3_calibrated/median_observed,45.5572783217216
+B,quantities/W3_calibrated/median_PI_width,30.51151291135973
+B,quantities/E3_calibrated/coverage,0.8925
+B,quantities/E3_calibrated/median_predicted,39.4802498206284
+B,quantities/E3_calibrated/median_observed,44.813316524082836
+B,quantities/E3_calibrated/median_PI_width,28.249881736729648
+B,quantities/W3 - E3/coverage,0.5975
+B,quantities/W3 - E3/median_predicted,6.35712044193669
+B,quantities/W3 - E3/median_observed,-5.3888888888889
+B,quantities/W3 - E3/median_PI_width,29.742617688111046
+B,quantities/W3 - E3/sign_correct,0.2375
+B,quantities/W3 - E3/predicted_negative,0.0025
+B,quantities/W3 - E3/observed_negative,0.765
+B,quantities/W3 - E3/PI_excludes_zero,0.0
+B,quantities/W3 - NULL_target_mean/coverage,0.9875
+B,quantities/W3 - NULL_target_mean/median_predicted,9.550588039891007
+B,quantities/W3 - NULL_target_mean/median_observed,8.995710784313726
+B,quantities/W3 - NULL_target_mean/median_PI_width,42.469375193593166
+B,quantities/W3 - NULL_target_mean/sign_correct,0.9125
+B,quantities/W3 - NULL_target_mean/predicted_negative,0.0
+B,quantities/W3 - NULL_target_mean/observed_negative,0.0875
+B,quantities/W3 - NULL_target_mean/PI_excludes_zero,0.0075
+B,quantities/E3 - NULL_target_mean/coverage,0.84
+B,quantities/E3 - NULL_target_mean/median_predicted,3.011163332914279
+B,quantities/E3 - NULL_target_mean/median_observed,14.524006037821813
+B,quantities/E3 - NULL_target_mean/median_PI_width,39.694286802005536
+B,quantities/E3 - NULL_target_mean/sign_correct,0.8025
+B,quantities/E3 - NULL_target_mean/predicted_negative,0.18
+B,quantities/E3 - NULL_target_mean/observed_negative,0.0225
+B,quantities/E3 - NULL_target_mean/PI_excludes_zero,0.0
+B,quantities/W3_shrunk - NULL_target_mean/coverage,0.905
+B,quantities/W3_shrunk - NULL_target_mean/median_predicted,-1.5495711725994354
+B,quantities/W3_shrunk - NULL_target_mean/median_observed,0.2770339194645999
+B,quantities/W3_shrunk - NULL_target_mean/median_PI_width,15.816900046051169
+B,quantities/W3_shrunk - NULL_target_mean/sign_correct,0.4075
+B,quantities/W3_shrunk - NULL_target_mean/predicted_negative,0.94
+B,quantities/W3_shrunk - NULL_target_mean/observed_negative,0.445
+B,quantities/W3_shrunk - NULL_target_mean/PI_excludes_zero,0.0
+B,quantities/E3_shrunk - NULL_target_mean/coverage,0.78
+B,quantities/E3_shrunk - NULL_target_mean/median_predicted,-4.673251220927863
+B,quantities/E3_shrunk - NULL_target_mean/median_observed,0.0027328020452976887
+B,quantities/E3_shrunk - NULL_target_mean/median_PI_width,21.16213649578239
+B,quantities/E3_shrunk - NULL_target_mean/sign_correct,0.4975
+B,quantities/E3_shrunk - NULL_target_mean/predicted_negative,1.0
+B,quantities/E3_shrunk - NULL_target_mean/observed_negative,0.4975
+B,quantities/E3_shrunk - NULL_target_mean/PI_excludes_zero,0.0
+B,quantities/W3_calibrated - NULL_target_mean/coverage,0.8475
+B,quantities/W3_calibrated - NULL_target_mean/median_predicted,-1.603077676202787
+B,quantities/W3_calibrated - NULL_target_mean/median_observed,0.3636702260726601
+B,quantities/W3_calibrated - NULL_target_mean/median_PI_width,14.995488118958077
+B,quantities/W3_calibrated - NULL_target_mean/sign_correct,0.405
+B,quantities/W3_calibrated - NULL_target_mean/predicted_negative,1.0
+B,quantities/W3_calibrated - NULL_target_mean/observed_negative,0.405
+B,quantities/W3_calibrated - NULL_target_mean/PI_excludes_zero,0.0
+B,quantities/E3_calibrated - NULL_target_mean/coverage,0.8325
+B,quantities/E3_calibrated - NULL_target_mean/median_predicted,-4.673251220927863
+B,quantities/E3_calibrated - NULL_target_mean/median_observed,-0.3553100361459087
+B,quantities/E3_calibrated - NULL_target_mean/median_PI_width,21.16213649578239
+B,quantities/E3_calibrated - NULL_target_mean/sign_correct,0.555
+B,quantities/E3_calibrated - NULL_target_mean/predicted_negative,1.0
+B,quantities/E3_calibrated - NULL_target_mean/observed_negative,0.555
+B,quantities/E3_calibrated - NULL_target_mean/PI_excludes_zero,0.0
+B,rule/pooled_coverage,0.8785714285714286
+B,rule/coverage_pass,True
+B,rule/signs/W3 - NULL_target_mean,0.9125
+B,rule/signs/E3 - NULL_target_mean,0.8025
+B,rule/signs/W3_shrunk - NULL_target_mean,0.4075
+B,rule/signs/E3_shrunk - NULL_target_mean,0.4975
+B,rule/signs/W3_calibrated - NULL_target_mean,0.405
+B,rule/signs/E3_calibrated - NULL_target_mean,0.555
+B,rule/sign_pass,False
+B,rule/PASS,False
+C,components/B,1185.7922548649801
+C,components/W,3636.334074268619
+C,components/U,471.6664330968717
+C,components/D,2351.1281672932328
+C,components/c,-410.3915849753884
+C,components/C,-1020.4765011560311
+C,components/beta,-9.29535864978903
+C,components/slope,-6.836495068367137
+C,within_cov_ci/0,-1624.6535535223497
+C,within_cov_ci/1,-511.69246664397684
+C,within_corr,-0.34900606045883653
+C,without_cov/main_41/n,41
+C,without_cov/main_41/W3/estimate,53.51112177970961
+C,without_cov/main_41/W3/lo,41.46815928995655
+C,without_cov/main_41/W3/hi,66.60704586280029
+C,without_cov/main_41/W3/param_lo,40.53766964166475
+C,without_cov/main_41/W3/param_hi,69.41474507408834
+C,without_cov/main_41/W3/observed,53.175813008130085
+C,without_cov/main_41/W3/observed_ci/0,41.99743394308943
+C,without_cov/main_41/W3/observed_ci/1,64.96958841463413
+C,without_cov/main_41/W3/inside_param_interval,True
+C,without_cov/main_41/E3/estimate,47.21689215649959
+C,without_cov/main_41/E3/lo,36.516987351234604
+C,without_cov/main_41/E3/hi,58.69529426679797
+C,without_cov/main_41/E3/param_lo,35.476127842611554
+C,without_cov/main_41/E3/param_hi,60.73867941833137
+C,without_cov/main_41/E3/observed,58.56199186991869
+C,without_cov/main_41/E3/observed_ci/0,46.63470528455285
+C,without_cov/main_41/E3/observed_ci/1,72.29603658536584
+C,without_cov/main_41/E3/inside_param_interval,True
+C,without_cov/main_41/NULL_target_mean/estimate,44.3256338175803
+C,without_cov/main_41/NULL_target_mean/lo,34.43387284575473
+C,without_cov/main_41/NULL_target_mean/hi,55.213517196289196
+C,without_cov/main_41/NULL_target_mean/param_lo,33.00263407169148
+C,without_cov/main_41/NULL_target_mean/param_hi,56.148424236182706
+C,without_cov/main_41/NULL_target_mean/observed,44.5882616177014
+C,without_cov/main_41/NULL_target_mean/observed_ci/0,33.896241617778394
+C,without_cov/main_41/NULL_target_mean/observed_ci/1,55.2786235545239
+C,without_cov/main_41/NULL_target_mean/inside_param_interval,True
+C,without_cov/main_41/W3_shrunk/estimate,42.73937103042733
+C,without_cov/main_41/W3_shrunk/lo,33.0201891909392
+C,without_cov/main_41/W3_shrunk/hi,53.3850080090029
+C,without_cov/main_41/W3_shrunk/param_lo,31.686854616264448
+C,without_cov/main_41/W3_shrunk/param_hi,54.0178286240733
+C,without_cov/main_41/W3_shrunk/observed,45.1391523887563
+C,without_cov/main_41/W3_shrunk/observed_ci/0,35.41336453962236
+C,without_cov/main_41/W3_shrunk/observed_ci/1,55.26894063949429
+C,without_cov/main_41/W3_shrunk/inside_param_interval,True
+C,without_cov/main_41/E3_shrunk/estimate,39.74014339214526
+C,without_cov/main_41/E3_shrunk/lo,30.765184074528456
+C,without_cov/main_41/E3_shrunk/hi,49.47437749211939
+C,without_cov/main_41/E3_shrunk/param_lo,29.594890789302724
+C,without_cov/main_41/E3_shrunk/param_hi,50.126763990651426
+C,without_cov/main_41/E3_shrunk/observed,45.3437034952508
+C,without_cov/main_41/E3_shrunk/observed_ci/0,35.284885611942144
+C,without_cov/main_41/E3_shrunk/observed_ci/1,55.580708592530755
+C,without_cov/main_41/E3_shrunk/inside_param_interval,True
+C,without_cov/main_41/W3_calibrated/estimate,42.72919661624818
+C,without_cov/main_41/W3_calibrated/lo,33.08167667789982
+C,without_cov/main_41/W3_calibrated/hi,53.35898008522425
+C,without_cov/main_41/W3_calibrated/param_lo,31.536310116712418
+C,without_cov/main_41/W3_calibrated/param_hi,53.849199081010646
+C,without_cov/main_41/W3_calibrated/observed,45.02745397854419
+C,without_cov/main_41/W3_calibrated/observed_ci/0,35.147313848723336
+C,without_cov/main_41/W3_calibrated/observed_ci/1,55.16500365204759
+C,without_cov/main_41/W3_calibrated/inside_param_interval,True
+C,without_cov/main_41/E3_calibrated/estimate,39.74014339214526
+C,without_cov/main_41/E3_calibrated/lo,30.765184074528456
+C,without_cov/main_41/E3_calibrated/hi,49.47437749211939
+C,without_cov/main_41/E3_calibrated/param_lo,29.594890789302724
+C,without_cov/main_41/E3_calibrated/param_hi,50.126763990651426
+C,without_cov/main_41/E3_calibrated/observed,44.74516830656109
+C,without_cov/main_41/E3_calibrated/observed_ci/0,34.64022704242978
+C,without_cov/main_41/E3_calibrated/observed_ci/1,54.77344900855012
+C,without_cov/main_41/E3_calibrated/inside_param_interval,True
+C,without_cov/main_41/W3 - E3/estimate,6.294229623210022
+C,without_cov/main_41/W3 - E3/lo,-3.3314566972023063
+C,without_cov/main_41/W3 - E3/hi,16.00185208749083
+C,without_cov/main_41/W3 - E3/param_lo,-3.6241300347279224
+C,without_cov/main_41/W3 - E3/param_hi,17.708519621031545
+C,without_cov/main_41/W3 - E3/observed,-5.386178861788613
+C,without_cov/main_41/W3 - E3/observed_ci/0,-19.207621951219508
+C,without_cov/main_41/W3 - E3/observed_ci/1,6.211991869918699
+C,without_cov/main_41/W3 - E3/inside_param_interval,False
+C,without_cov/main_41/W3 - NULL_target_mean/estimate,9.185487962129315
+C,without_cov/main_41/W3 - NULL_target_mean/lo,-3.5692541448500967
+C,without_cov/main_41/W3 - NULL_target_mean/hi,22.29337998964691
+C,without_cov/main_41/W3 - NULL_target_mean/param_lo,-4.815556740535966
+C,without_cov/main_41/W3 - NULL_target_mean/param_hi,24.600913492834046
+C,without_cov/main_41/W3 - NULL_target_mean/observed,8.587551390428684
+C,without_cov/main_41/W3 - NULL_target_mean/observed_ci/0,-3.5008779198232274
+C,without_cov/main_41/W3 - NULL_target_mean/observed_ci/1,20.12829449698971
+C,without_cov/main_41/W3 - NULL_target_mean/inside_param_interval,True
+C,without_cov/main_41/E3 - NULL_target_mean/estimate,2.891258338919293
+C,without_cov/main_41/E3 - NULL_target_mean/lo,-9.630215223936467
+C,without_cov/main_41/E3 - NULL_target_mean/hi,15.075519984208755
+C,without_cov/main_41/E3 - NULL_target_mean/param_lo,-10.511271257818414
+C,without_cov/main_41/E3 - NULL_target_mean/param_hi,17.884378706800327
+C,without_cov/main_41/E3 - NULL_target_mean/observed,13.9737302522173
+C,without_cov/main_41/E3 - NULL_target_mean/observed_ci/0,-0.09435018054015955
+C,without_cov/main_41/E3 - NULL_target_mean/observed_ci/1,28.41465358616654
+C,without_cov/main_41/E3 - NULL_target_mean/inside_param_interval,True
+C,without_cov/ge6_eligible_nights/n,21
+C,without_cov/ge6_eligible_nights/W3/estimate,48.75807485327938
+C,without_cov/ge6_eligible_nights/W3/lo,33.72952860549168
+C,without_cov/ge6_eligible_nights/W3/hi,65.52415754527836
+C,without_cov/ge6_eligible_nights/W3/param_lo,33.04504044057214
+C,without_cov/ge6_eligible_nights/W3/param_hi,67.83303927324212
+C,without_cov/ge6_eligible_nights/W3/observed,46.35119047619047
+C,without_cov/ge6_eligible_nights/W3/observed_ci/0,33.17147817460319
+C,without_cov/ge6_eligible_nights/W3/observed_ci/1,60.46681547619046
+C,without_cov/ge6_eligible_nights/W3/inside_param_interval,True
+C,without_cov/ge6_eligible_nights/E3/estimate,42.296001849551146
+C,without_cov/ge6_eligible_nights/E3/lo,29.45690089678281
+C,without_cov/ge6_eligible_nights/E3/hi,56.35591840294075
+C,without_cov/ge6_eligible_nights/E3/param_lo,28.631806164524537
+C,without_cov/ge6_eligible_nights/E3/param_hi,58.828950087358216
+C,without_cov/ge6_eligible_nights/E3/observed,45.45436507936508
+C,without_cov/ge6_eligible_nights/E3/observed_ci/0,32.049156746031755
+C,without_cov/ge6_eligible_nights/E3/observed_ci/1,59.09275793650792
+C,without_cov/ge6_eligible_nights/E3/inside_param_interval,True
+C,without_cov/ge6_eligible_nights/NULL_target_mean/estimate,38.22042606034512
+C,without_cov/ge6_eligible_nights/NULL_target_mean/lo,26.683210285701126
+C,without_cov/ge6_eligible_nights/NULL_target_mean/hi,51.38947530314111
+C,without_cov/ge6_eligible_nights/NULL_target_mean/param_lo,25.432166717490794
+C,without_cov/ge6_eligible_nights/NULL_target_mean/param_hi,52.51533868002433
+C,without_cov/ge6_eligible_nights/NULL_target_mean/observed,32.91866394600769
+C,without_cov/ge6_eligible_nights/NULL_target_mean/observed_ci/0,20.719217284451663
+C,without_cov/ge6_eligible_nights/NULL_target_mean/observed_ci/1,46.09304108796296
+C,without_cov/ge6_eligible_nights/NULL_target_mean/inside_param_interval,True
+C,without_cov/ge6_eligible_nights/W3_shrunk/estimate,36.419238220756135
+C,without_cov/ge6_eligible_nights/W3_shrunk/lo,25.32802518463036
+C,without_cov/ge6_eligible_nights/W3_shrunk/hi,49.12282525291946
+C,without_cov/ge6_eligible_nights/W3_shrunk/param_lo,24.323273689409888
+C,without_cov/ge6_eligible_nights/W3_shrunk/param_hi,49.30884469660064
+C,without_cov/ge6_eligible_nights/W3_shrunk/observed,33.496594826246714
+C,without_cov/ge6_eligible_nights/W3_shrunk/observed_ci/0,23.091594428403138
+C,without_cov/ge6_eligible_nights/W3_shrunk/observed_ci/1,45.06347896901532
+C,without_cov/ge6_eligible_nights/W3_shrunk/inside_param_interval,True
+C,without_cov/ge6_eligible_nights/E3_shrunk/estimate,32.969398957303234
+C,without_cov/ge6_eligible_nights/E3_shrunk/lo,23.09697689827104
+C,without_cov/ge6_eligible_nights/E3_shrunk/hi,44.43838626580121
+C,without_cov/ge6_eligible_nights/E3_shrunk/param_lo,22.16745681501106
+C,without_cov/ge6_eligible_nights/E3_shrunk/param_hi,44.306319154585445
+C,without_cov/ge6_eligible_nights/E3_shrunk/observed,28.93260489132466
+C,without_cov/ge6_eligible_nights/E3_shrunk/observed_ci/0,17.92905681528239
+C,without_cov/ge6_eligible_nights/E3_shrunk/observed_ci/1,41.27615935744096
+C,without_cov/ge6_eligible_nights/E3_shrunk/inside_param_interval,True
+C,without_cov/ge6_eligible_nights/W3_calibrated/estimate,36.40763654830498
+C,without_cov/ge6_eligible_nights/W3_calibrated/lo,25.306949359788284
+C,without_cov/ge6_eligible_nights/W3_calibrated/hi,49.0632184063721
+C,without_cov/ge6_eligible_nights/W3_calibrated/param_lo,24.251999382895345
+C,without_cov/ge6_eligible_nights/W3_calibrated/param_hi,49.23750320989071
+C,without_cov/ge6_eligible_nights/W3_calibrated/observed,33.07616123993768
+C,without_cov/ge6_eligible_nights/W3_calibrated/observed_ci/0,22.019934647389626
+C,without_cov/ge6_eligible_nights/W3_calibrated/observed_ci/1,45.38245149333432
+C,without_cov/ge6_eligible_nights/W3_calibrated/inside_param_interval,True
+C,without_cov/ge6_eligible_nights/E3_calibrated/estimate,32.969398957303234
+C,without_cov/ge6_eligible_nights/E3_calibrated/lo,23.09697689827104
+C,without_cov/ge6_eligible_nights/E3_calibrated/hi,44.43838626580121
+C,without_cov/ge6_eligible_nights/E3_calibrated/param_lo,22.16745681501106
+C,without_cov/ge6_eligible_nights/E3_calibrated/param_hi,44.306319154585445
+C,without_cov/ge6_eligible_nights/E3_calibrated/observed,29.408255050461715
+C,without_cov/ge6_eligible_nights/E3_calibrated/observed_ci/0,18.677935031904692
+C,without_cov/ge6_eligible_nights/E3_calibrated/observed_ci/1,41.84154414749718
+C,without_cov/ge6_eligible_nights/E3_calibrated/inside_param_interval,True
+C,without_cov/ge6_eligible_nights/W3 - E3/estimate,6.462073003728236
+C,without_cov/ge6_eligible_nights/W3 - E3/lo,-6.359146726395141
+C,without_cov/ge6_eligible_nights/W3 - E3/hi,19.73315245008534
+C,without_cov/ge6_eligible_nights/W3 - E3/param_lo,-7.001319737178383
+C,without_cov/ge6_eligible_nights/W3 - E3/param_hi,21.277834039798048
+C,without_cov/ge6_eligible_nights/W3 - E3/observed,0.8968253968253986
+C,without_cov/ge6_eligible_nights/W3 - E3/observed_ci/0,-7.2867063492063435
+C,without_cov/ge6_eligible_nights/W3 - E3/observed_ci/1,8.976984126984119
+C,without_cov/ge6_eligible_nights/W3 - E3/inside_param_interval,True
+C,without_cov/ge6_eligible_nights/W3 - NULL_target_mean/estimate,10.537648792934263
+C,without_cov/ge6_eligible_nights/W3 - NULL_target_mean/lo,-6.745519692873212
+C,without_cov/ge6_eligible_nights/W3 - NULL_target_mean/hi,28.08210901427248
+C,without_cov/ge6_eligible_nights/W3 - NULL_target_mean/param_lo,-7.187459846311182
+C,without_cov/ge6_eligible_nights/W3 - NULL_target_mean/param_hi,31.474717010771744
+C,without_cov/ge6_eligible_nights/W3 - NULL_target_mean/observed,13.432526530182786
+C,without_cov/ge6_eligible_nights/W3 - NULL_target_mean/observed_ci/0,-3.3300376815025245
+C,without_cov/ge6_eligible_nights/W3 - NULL_target_mean/observed_ci/1,31.731601966465252
+C,without_cov/ge6_eligible_nights/W3 - NULL_target_mean/inside_param_interval,True
+C,without_cov/ge6_eligible_nights/E3 - NULL_target_mean/estimate,4.075575789206027
+C,without_cov/ge6_eligible_nights/E3 - NULL_target_mean/lo,-12.509576594895377
+C,without_cov/ge6_eligible_nights/E3 - NULL_target_mean/hi,20.539985089083185
+C,without_cov/ge6_eligible_nights/E3 - NULL_target_mean/param_lo,-13.13808187314347
+C,without_cov/ge6_eligible_nights/E3 - NULL_target_mean/param_hi,23.833737231968886
+C,without_cov/ge6_eligible_nights/E3 - NULL_target_mean/observed,12.535701133357387
+C,without_cov/ge6_eligible_nights/E3 - NULL_target_mean/observed_ci/0,-4.6509317505411225
+C,without_cov/ge6_eligible_nights/E3 - NULL_target_mean/observed_ci/1,30.627519897637068
+C,without_cov/ge6_eligible_nights/E3 - NULL_target_mean/inside_param_interval,True
+C,without_cov/inside,19
+C,without_cov/total,20
+C,without_cov/outside/0,main_41: W3 - E3
+C,with_cov/main_41/n,41
+C,with_cov/main_41/W3/estimate,49.240094353305736
+C,with_cov/main_41/W3/lo,38.03407139638486
+C,with_cov/main_41/W3/hi,61.19638473731044
+C,with_cov/main_41/W3/param_lo,37.367856526868
+C,with_cov/main_41/W3/param_hi,63.70197209891365
+C,with_cov/main_41/W3/observed,53.175813008130085
+C,with_cov/main_41/W3/observed_ci/0,41.99743394308943
+C,with_cov/main_41/W3/observed_ci/1,64.96958841463413
+C,with_cov/main_41/W3/inside_param_interval,True
+C,with_cov/main_41/E3/estimate,47.21689215649959
+C,with_cov/main_41/E3/lo,36.516987351234604
+C,with_cov/main_41/E3/hi,58.69529426679797
+C,with_cov/main_41/E3/param_lo,35.476127842611554
+C,with_cov/main_41/E3/param_hi,60.73867941833137
+C,with_cov/main_41/E3/observed,58.56199186991869
+C,with_cov/main_41/E3/observed_ci/0,46.63470528455285
+C,with_cov/main_41/E3/observed_ci/1,72.29603658536584
+C,with_cov/main_41/E3/inside_param_interval,True
+C,with_cov/main_41/NULL_target_mean/estimate,44.3256338175803
+C,with_cov/main_41/NULL_target_mean/lo,34.43387284575473
+C,with_cov/main_41/NULL_target_mean/hi,55.213517196289196
+C,with_cov/main_41/NULL_target_mean/param_lo,33.00263407169148
+C,with_cov/main_41/NULL_target_mean/param_hi,56.148424236182706
+C,with_cov/main_41/NULL_target_mean/observed,44.5882616177014
+C,with_cov/main_41/NULL_target_mean/observed_ci/0,33.896241617778394
+C,with_cov/main_41/NULL_target_mean/observed_ci/1,55.2786235545239
+C,with_cov/main_41/NULL_target_mean/inside_param_interval,True
+C,with_cov/main_41/W3_shrunk/estimate,42.22417011305744
+C,with_cov/main_41/W3_shrunk/lo,32.55636709789091
+C,with_cov/main_41/W3_shrunk/hi,52.81107498548304
+C,with_cov/main_41/W3_shrunk/param_lo,31.239620534593445
+C,with_cov/main_41/W3_shrunk/param_hi,53.523300789183345
+C,with_cov/main_41/W3_shrunk/observed,45.1391523887563
+C,with_cov/main_41/W3_shrunk/observed_ci/0,35.41336453962236
+C,with_cov/main_41/W3_shrunk/observed_ci/1,55.26894063949429
+C,with_cov/main_41/W3_shrunk/inside_param_interval,True
+C,with_cov/main_41/E3_shrunk/estimate,39.74014339214526
+C,with_cov/main_41/E3_shrunk/lo,30.765184074528456
+C,with_cov/main_41/E3_shrunk/hi,49.47437749211939
+C,with_cov/main_41/E3_shrunk/param_lo,29.594890789302724
+C,with_cov/main_41/E3_shrunk/param_hi,50.126763990651426
+C,with_cov/main_41/E3_shrunk/observed,45.3437034952508
+C,with_cov/main_41/E3_shrunk/observed_ci/0,35.284885611942144
+C,with_cov/main_41/E3_shrunk/observed_ci/1,55.580708592530755
+C,with_cov/main_41/E3_shrunk/inside_param_interval,True
+C,with_cov/main_41/W3_calibrated/estimate,42.21059661139136
+C,with_cov/main_41/W3_calibrated/lo,32.59531793889048
+C,with_cov/main_41/W3_calibrated/hi,52.82141382084669
+C,with_cov/main_41/W3_calibrated/param_lo,31.18969313428497
+C,with_cov/main_41/W3_calibrated/param_hi,53.24954020022989
+C,with_cov/main_41/W3_calibrated/observed,45.02745397854419
+C,with_cov/main_41/W3_calibrated/observed_ci/0,35.147313848723336
+C,with_cov/main_41/W3_calibrated/observed_ci/1,55.16500365204759
+C,with_cov/main_41/W3_calibrated/inside_param_interval,True
+C,with_cov/main_41/E3_calibrated/estimate,39.74014339214526
+C,with_cov/main_41/E3_calibrated/lo,30.765184074528456
+C,with_cov/main_41/E3_calibrated/hi,49.47437749211939
+C,with_cov/main_41/E3_calibrated/param_lo,29.594890789302724
+C,with_cov/main_41/E3_calibrated/param_hi,50.126763990651426
+C,with_cov/main_41/E3_calibrated/observed,44.74516830656109
+C,with_cov/main_41/E3_calibrated/observed_ci/0,34.64022704242978
+C,with_cov/main_41/E3_calibrated/observed_ci/1,54.77344900855012
+C,with_cov/main_41/E3_calibrated/inside_param_interval,True
+C,with_cov/main_41/W3 - E3/estimate,2.023202196806146
+C,with_cov/main_41/W3 - E3/lo,-7.392148645309347
+C,with_cov/main_41/W3 - E3/hi,11.77803409547565
+C,with_cov/main_41/W3 - E3/param_lo,-7.867240013204834
+C,with_cov/main_41/W3 - E3/param_hi,12.96683985369427
+C,with_cov/main_41/W3 - E3/observed,-5.386178861788613
+C,with_cov/main_41/W3 - E3/observed_ci/0,-19.207621951219508
+C,with_cov/main_41/W3 - E3/observed_ci/1,6.211991869918699
+C,with_cov/main_41/W3 - E3/inside_param_interval,True
+C,with_cov/main_41/W3 - NULL_target_mean/estimate,4.914460535725439
+C,with_cov/main_41/W3 - NULL_target_mean/lo,-6.627005199313972
+C,with_cov/main_41/W3 - NULL_target_mean/hi,16.541575956903042
+C,with_cov/main_41/W3 - NULL_target_mean/param_lo,-7.679224817463583
+C,with_cov/main_41/W3 - NULL_target_mean/param_hi,18.971493765248663
+C,with_cov/main_41/W3 - NULL_target_mean/observed,8.587551390428684
+C,with_cov/main_41/W3 - NULL_target_mean/observed_ci/0,-3.5008779198232274
+C,with_cov/main_41/W3 - NULL_target_mean/observed_ci/1,20.12829449698971
+C,with_cov/main_41/W3 - NULL_target_mean/inside_param_interval,True
+C,with_cov/main_41/E3 - NULL_target_mean/estimate,2.891258338919293
+C,with_cov/main_41/E3 - NULL_target_mean/lo,-9.630215223936467
+C,with_cov/main_41/E3 - NULL_target_mean/hi,15.075519984208755
+C,with_cov/main_41/E3 - NULL_target_mean/param_lo,-10.511271257818414
+C,with_cov/main_41/E3 - NULL_target_mean/param_hi,17.884378706800327
+C,with_cov/main_41/E3 - NULL_target_mean/observed,13.9737302522173
+C,with_cov/main_41/E3 - NULL_target_mean/observed_ci/0,-0.09435018054015955
+C,with_cov/main_41/E3 - NULL_target_mean/observed_ci/1,28.41465358616654
+C,with_cov/main_41/E3 - NULL_target_mean/inside_param_interval,True
+C,with_cov/ge6_eligible_nights/n,21
+C,with_cov/ge6_eligible_nights/W3/estimate,44.09462480197449
+C,with_cov/ge6_eligible_nights/W3/lo,30.29713312145863
+C,with_cov/ge6_eligible_nights/W3/hi,59.2777694825547
+C,with_cov/ge6_eligible_nights/W3/param_lo,29.931497383858726
+C,with_cov/ge6_eligible_nights/W3/param_hi,61.51877501799432
+C,with_cov/ge6_eligible_nights/W3/observed,46.35119047619047
+C,with_cov/ge6_eligible_nights/W3/observed_ci/0,33.17147817460319
+C,with_cov/ge6_eligible_nights/W3/observed_ci/1,60.46681547619046
+C,with_cov/ge6_eligible_nights/W3/inside_param_interval,True
+C,with_cov/ge6_eligible_nights/E3/estimate,42.296001849551146
+C,with_cov/ge6_eligible_nights/E3/lo,29.45690089678281
+C,with_cov/ge6_eligible_nights/E3/hi,56.35591840294075
+C,with_cov/ge6_eligible_nights/E3/param_lo,28.631806164524537
+C,with_cov/ge6_eligible_nights/E3/param_hi,58.828950087358216
+C,with_cov/ge6_eligible_nights/E3/observed,45.45436507936508
+C,with_cov/ge6_eligible_nights/E3/observed_ci/0,32.049156746031755
+C,with_cov/ge6_eligible_nights/E3/observed_ci/1,59.09275793650792
+C,with_cov/ge6_eligible_nights/E3/inside_param_interval,True
+C,with_cov/ge6_eligible_nights/NULL_target_mean/estimate,38.22042606034512
+C,with_cov/ge6_eligible_nights/NULL_target_mean/lo,26.683210285701126
+C,with_cov/ge6_eligible_nights/NULL_target_mean/hi,51.38947530314111
+C,with_cov/ge6_eligible_nights/NULL_target_mean/param_lo,25.432166717490794
+C,with_cov/ge6_eligible_nights/NULL_target_mean/param_hi,52.51533868002433
+C,with_cov/ge6_eligible_nights/NULL_target_mean/observed,32.91866394600769
+C,with_cov/ge6_eligible_nights/NULL_target_mean/observed_ci/0,20.719217284451663
+C,with_cov/ge6_eligible_nights/NULL_target_mean/observed_ci/1,46.09304108796296
+C,with_cov/ge6_eligible_nights/NULL_target_mean/inside_param_interval,True
+C,with_cov/ge6_eligible_nights/W3_shrunk/estimate,35.83094756486784
+C,with_cov/ge6_eligible_nights/W3_shrunk/lo,25.011678533900657
+C,with_cov/ge6_eligible_nights/W3_shrunk/hi,48.11580402885486
+C,with_cov/ge6_eligible_nights/W3_shrunk/param_lo,23.89115116345277
+C,with_cov/ge6_eligible_nights/W3_shrunk/param_hi,48.582892839478426
+C,with_cov/ge6_eligible_nights/W3_shrunk/observed,33.496594826246714
+C,with_cov/ge6_eligible_nights/W3_shrunk/observed_ci/0,23.091594428403138
+C,with_cov/ge6_eligible_nights/W3_shrunk/observed_ci/1,45.06347896901532
+C,with_cov/ge6_eligible_nights/W3_shrunk/inside_param_interval,True
+C,with_cov/ge6_eligible_nights/E3_shrunk/estimate,32.969398957303234
+C,with_cov/ge6_eligible_nights/E3_shrunk/lo,23.09697689827104
+C,with_cov/ge6_eligible_nights/E3_shrunk/hi,44.43838626580121
+C,with_cov/ge6_eligible_nights/E3_shrunk/param_lo,22.16745681501106
+C,with_cov/ge6_eligible_nights/E3_shrunk/param_hi,44.306319154585445
+C,with_cov/ge6_eligible_nights/E3_shrunk/observed,28.93260489132466
+C,with_cov/ge6_eligible_nights/E3_shrunk/observed_ci/0,17.92905681528239
+C,with_cov/ge6_eligible_nights/E3_shrunk/observed_ci/1,41.27615935744096
+C,with_cov/ge6_eligible_nights/E3_shrunk/inside_param_interval,True
+C,with_cov/ge6_eligible_nights/W3_calibrated/estimate,35.81542561171749
+C,with_cov/ge6_eligible_nights/W3_calibrated/lo,24.955153753917273
+C,with_cov/ge6_eligible_nights/W3_calibrated/hi,48.06454611760348
+C,with_cov/ge6_eligible_nights/W3_calibrated/param_lo,23.91784895090043
+C,with_cov/ge6_eligible_nights/W3_calibrated/param_hi,48.52805375926577
+C,with_cov/ge6_eligible_nights/W3_calibrated/observed,33.07616123993768
+C,with_cov/ge6_eligible_nights/W3_calibrated/observed_ci/0,22.019934647389626
+C,with_cov/ge6_eligible_nights/W3_calibrated/observed_ci/1,45.38245149333432
+C,with_cov/ge6_eligible_nights/W3_calibrated/inside_param_interval,True
+C,with_cov/ge6_eligible_nights/E3_calibrated/estimate,32.969398957303234
+C,with_cov/ge6_eligible_nights/E3_calibrated/lo,23.09697689827104
+C,with_cov/ge6_eligible_nights/E3_calibrated/hi,44.43838626580121
+C,with_cov/ge6_eligible_nights/E3_calibrated/param_lo,22.16745681501106
+C,with_cov/ge6_eligible_nights/E3_calibrated/param_hi,44.306319154585445
+C,with_cov/ge6_eligible_nights/E3_calibrated/observed,29.408255050461715
+C,with_cov/ge6_eligible_nights/E3_calibrated/observed_ci/0,18.677935031904692
+C,with_cov/ge6_eligible_nights/E3_calibrated/observed_ci/1,41.84154414749718
+C,with_cov/ge6_eligible_nights/E3_calibrated/inside_param_interval,True
+C,with_cov/ge6_eligible_nights/W3 - E3/estimate,1.7986229524233437
+C,with_cov/ge6_eligible_nights/W3 - E3/lo,-11.322100739485213
+C,with_cov/ge6_eligible_nights/W3 - E3/hi,15.054280981298596
+C,with_cov/ge6_eligible_nights/W3 - E3/param_lo,-11.629088823860734
+C,with_cov/ge6_eligible_nights/W3 - E3/param_hi,16.40470673858105
+C,with_cov/ge6_eligible_nights/W3 - E3/observed,0.8968253968253986
+C,with_cov/ge6_eligible_nights/W3 - E3/observed_ci/0,-7.2867063492063435
+C,with_cov/ge6_eligible_nights/W3 - E3/observed_ci/1,8.976984126984119
+C,with_cov/ge6_eligible_nights/W3 - E3/inside_param_interval,True
+C,with_cov/ge6_eligible_nights/W3 - NULL_target_mean/estimate,5.874198741629371
+C,with_cov/ge6_eligible_nights/W3 - NULL_target_mean/lo,-9.882473693814015
+C,with_cov/ge6_eligible_nights/W3 - NULL_target_mean/hi,21.74021031150198
+C,with_cov/ge6_eligible_nights/W3 - NULL_target_mean/param_lo,-10.387154122731415
+C,with_cov/ge6_eligible_nights/W3 - NULL_target_mean/param_hi,24.4020506522693
+C,with_cov/ge6_eligible_nights/W3 - NULL_target_mean/observed,13.432526530182786
+C,with_cov/ge6_eligible_nights/W3 - NULL_target_mean/observed_ci/0,-3.3300376815025245
+C,with_cov/ge6_eligible_nights/W3 - NULL_target_mean/observed_ci/1,31.731601966465252
+C,with_cov/ge6_eligible_nights/W3 - NULL_target_mean/inside_param_interval,True
+C,with_cov/ge6_eligible_nights/E3 - NULL_target_mean/estimate,4.075575789206027
+C,with_cov/ge6_eligible_nights/E3 - NULL_target_mean/lo,-12.509576594895377
+C,with_cov/ge6_eligible_nights/E3 - NULL_target_mean/hi,20.539985089083185
+C,with_cov/ge6_eligible_nights/E3 - NULL_target_mean/param_lo,-13.13808187314347
+C,with_cov/ge6_eligible_nights/E3 - NULL_target_mean/param_hi,23.833737231968886
+C,with_cov/ge6_eligible_nights/E3 - NULL_target_mean/observed,12.535701133357387
+C,with_cov/ge6_eligible_nights/E3 - NULL_target_mean/observed_ci/0,-4.6509317505411225
+C,with_cov/ge6_eligible_nights/E3 - NULL_target_mean/observed_ci/1,30.627519897637068
+C,with_cov/ge6_eligible_nights/E3 - NULL_target_mean/inside_param_interval,True
+C,with_cov/inside,20
+C,with_cov/total,20
+D,grid_replay/0/rho,0.1
+D,grid_replay/0/sigma_D,30
+D,grid_replay/0/grid_n,45
+D,grid_replay/0/replayed_n,45
+D,grid_replay/1/rho,0.25
+D,grid_replay/1/sigma_D,30
+D,grid_replay/1/grid_n,48
+D,grid_replay/1/replayed_n,48
+D,grid_replay/2/rho,0.5
+D,grid_replay/2/sigma_D,30
+D,grid_replay/2/grid_n,56
+D,grid_replay/2/replayed_n,57
+D,grid_replay/3/rho,0.25
+D,grid_replay/3/sigma_D,60
+D,grid_replay/3/grid_n,867
+D,grid_replay/3/replayed_n,877
+D,cases/i_none_SD65/delta3,8.844830558035406
+D,cases/i_none_SD65/SD_paired_difference,29.672150932124964
+D,cases/i_none_SD65/n_needed,183
+D,cases/i_none_SD65/n_needed_1e6_draws,185
+D,cases/ii_trend_bias_SD65/delta3,6.638207305647481
+D,cases/ii_trend_bias_SD65/SD_paired_difference,30.933073382704215
+D,cases/ii_trend_bias_SD65/n_needed,108
+D,cases/ii_trend_bias_SD65/n_needed_1e6_draws,109
+D,cases/iii_trend_bias_cov_SD65/delta3,2.149221856285067
+D,cases/iii_trend_bias_cov_SD65/SD_paired_difference,30.83865951394638
+D,cases/iii_trend_bias_cov_SD65/n_needed,46
+D,cases/iii_trend_bias_cov_SD65/n_needed_1e6_draws,46
+D,cases/i_none_SD69.4/delta3,8.380521756703727
+D,cases/i_none_SD69.4/SD_paired_difference,29.98041061637248
+D,cases/i_none_SD69.4/n_needed,162
+D,cases/i_none_SD69.4/n_needed_1e6_draws,163
+D,cases/ii_trend_bias_SD69.4/delta3,6.323035949624715
+D,cases/ii_trend_bias_SD69.4/SD_paired_difference,31.20487751779214
+D,cases/ii_trend_bias_SD69.4/n_needed,102
+D,cases/ii_trend_bias_SD69.4/n_needed_1e6_draws,103
+D,cases/iii_trend_bias_cov_SD69.4/delta3,2.042063407325122
+D,cases/iii_trend_bias_cov_SD69.4/SD_paired_difference,31.14337882780187
+D,cases/iii_trend_bias_cov_SD69.4/n_needed,46
+D,cases/iii_trend_bias_cov_SD69.4/n_needed_1e6_draws,46
+E,status,NOT_AVAILABLE
+E,reason,The local BIDSleep v1.0.1 release has no participant-level sex field.
+E,other_files_checked/0,LICENSE.txt
+E,other_files_checked/1,README.md
+E,label_file_fields/0,dreem_label
+E,label_file_fields/1,expert_label
+E,label_file_fields/2,recStart
