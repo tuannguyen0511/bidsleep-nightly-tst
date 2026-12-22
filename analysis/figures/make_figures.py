@@ -131,8 +131,9 @@ def fig2_forest():
     labels, ax, numbers = [fig.add_subplot(gs[0,i]) for i in range(3)]
     panel_of={'Primary':'(a) Prespecified analyses','Sensitivity':'(a) Prespecified analyses',
               'Prespecified exploratory':'(a) Prespecified analyses',
-              'Post hoc comparator':'(b) Post hoc analyses',
-              'Post hoc, after review':'(b) Post hoc analyses'}
+              'Alternative classifiers':'(b) Post hoc analyses',
+              'Night selection and spacing':'(b) Post hoc analyses',
+              'Sleep-window handling':'(b) Post hoc analyses'}
     rows=[]; groups=[]; panels=[]; pos=0; prev=None; prev_panel=None
     for _, r in df.iterrows():
         if panel_of[r['group']] != prev_panel:
@@ -168,8 +169,9 @@ def fig2_forest():
         primary=r.source_analysis=='MAIN_41_M2'; bold=primary; conditional=r.source_analysis=='S3_DREEM_WINDOW'
         color, marker, face = {'Primary': (BLUE, 'D', BLUE), 'Sensitivity': (TEXT, 'o', TEXT),
                                'Prespecified exploratory': (GREEN, '^', GREEN),
-                               'Post hoc comparator': (GOLD, 's', 'white'),
-                               'Post hoc, after review': (RED, 'v', 'white')}[r['group']]
+                               'Alternative classifiers': (GOLD, 's', 'white'),
+                               'Night selection and spacing': (RED, 'v', 'white'),
+                               'Sleep-window handling': (RED, 'o', 'white')}[r['group']]
         if conditional: color = face = GRAY
         label=r.label.replace(' (reference-conditional)','\n(reference-conditional)')
         labels.text(.025,yy,label,va='center',fontsize=7.5,weight='bold' if bold else 'normal')
@@ -236,7 +238,7 @@ def fig4_mae_estimates():
              'NULL_target_mean': (GRAY, 'D', GRAY), 'NULL_allnights_mean': (GRAY, 'D', 'white'),
              'W3_shrunk': (BLUE, 'o', 'white'), 'E3_shrunk': (GREEN, 's', 'white'),
              'W3_calibrated': (BLUE, '^', 'white'), 'E3_calibrated': (GREEN, '^', 'white')}
-    panels = [('main_41', '(a) All participants'), ('ge6_eligible_nights', '(b) Three or more target nights')]
+    panels = [('main_41', '(a) All participants'), ('ge6_eligible_nights', '(b) ≥3 target nights')]
     fig, axes = plt.subplots(1, 2, figsize=(TWO_COL*.86, 3.1), sharey=True)
     fig.subplots_adjust(left=.29, right=.985, bottom=.15, top=.88, wspace=.08)
     y = np.arange(len(order))

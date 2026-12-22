@@ -6,15 +6,15 @@ Dreem window (reference-conditional),Sensitivity,41,0.3414634146341477,-8.651524
 Training-scaled window length,Sensitivity,41,-3.2210732495649865,-15.735900558572622,8.294468196157542,S4_BASELINE_OUTERTRAIN
 "M1, accelerometry only",Prespecified exploratory,41,-5.317073170731706,-18.59989837398373,5.9471544715447004,S5_M1
 "B0, threshold rule",Prespecified exploratory,41,24.67886178861789,6.777947154471559,45.58932926829266,S5_B0
-Gradient boosting,Post hoc comparator,41,1.542682926829267,-14.551117886178858,20.2305894308943,HGB_MAIN_41
-"Walch neural network, retrained",Post hoc comparator,41,-4.695121951219507,-16.849796747967474,6.224898373983728,WALCH_BEST
-"Staging network, reimplemented",Post hoc comparator,41,-5.817073170731701,-19.76930894308942,6.30609756097561,R6B_WIN
-All choices of three nights,"Post hoc, after review",41,3.164547038327529,-0.4016993321718907,7.111775551684085,R4_ALL_SUBSETS
-Night 4 within 2 days of night 3,"Post hoc, after review",22,6.7878787878787925,-2.319318181818179,17.19810606060606,R5B_G2
-"Same, targets within 7 days","Post hoc, after review",22,10.92424242424243,1.5452651515151516,20.735606060606063,R5B_G2_WITHIN7
-Night 4 within 7.5 days of night 3,"Post hoc, after review",31,0.0537634408602211,-10.242876344086016,9.182795698924728,R5B_G7
-Failed windows given training mean,"Post hoc, after review",41,-5.308822803190411,-18.747331667221648,6.158576397619652,R5B_ITM
-"No 16-h search limit, rule applied","Post hoc, after review",36,-6.240740740740737,-21.575578703703695,6.330671296296289,R5E_ACCEPTED_RULE
-"No 16-h search limit, same cohort","Post hoc, after review",41,-3.971544715447151,-19.081199186991867,9.099186991869912,R5E_FIXED_COHORT
-Failed windows counted as TST of 0,"Post hoc, after review",41,-0.308943089431,-15.0054878049,12.8663617886,R5D_ITM0
-"Failed windows, EEG ± 330 min","Post hoc, after review",41,0.219512195122,-15.0609756098,13.3992886179,R5D_ITMMAX
+Gradient boosting,Alternative classifiers,41,1.542682926829267,-14.551117886178858,20.2305894308943,HGB_MAIN_41
+"Walch neural network, retrained",Alternative classifiers,41,-4.695121951219507,-16.849796747967474,6.224898373983728,WALCH_BEST
+"Staging network, reimplemented",Alternative classifiers,41,-5.817073170731701,-19.76930894308942,6.30609756097561,R6B_WIN
+All choices of three nights,Night selection and spacing,41,3.164547038327529,-0.4016993321718907,7.111775551684085,R4_ALL_SUBSETS
+Night 4 within 2 days of night 3,Night selection and spacing,22,6.7878787878787925,-2.319318181818179,17.19810606060606,R5B_G2
+"Same, targets within 7 days",Night selection and spacing,22,10.92424242424243,1.5452651515151516,20.735606060606063,R5B_G2_WITHIN7
+Night 4 within 7.5 days of night 3,Night selection and spacing,31,0.0537634408602211,-10.242876344086016,9.182795698924728,R5B_G7
+Failed windows given training mean,Sleep-window handling,41,-5.308822803190411,-18.747331667221648,6.158576397619652,R5B_ITM
+"No 16-h search limit, rule applied",Sleep-window handling,36,-6.240740740740737,-21.575578703703695,6.330671296296289,R5E_ACCEPTED_RULE
+"No 16-h search limit, same cohort",Sleep-window handling,41,-3.971544715447151,-19.081199186991867,9.099186991869912,R5E_FIXED_COHORT
+Failed windows counted as TST of 0,Sleep-window handling,41,-0.308943089431,-15.0054878049,12.8663617886,R5D_ITM0
+"Failed windows, EEG ± 330 min",Sleep-window handling,41,0.219512195122,-15.0609756098,13.3992886179,R5D_ITMMAX
