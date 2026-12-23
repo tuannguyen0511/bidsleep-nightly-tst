@@ -1,6 +1,6 @@
 {
  "status": "AGREES",
- "values_compared": 75,
+ "values_compared": 217,
  "values_differing": 0,
  "results": {
   "BIDSleep": {
@@ -95,6 +95,20 @@
     6.777947154471558,
     45.58932926829263
    ],
+   "MAE W1": [
+    59.87906504065042,
+    48.240904471544724,
+    71.94684959349591
+   ],
+   "MAE W3 over MAE W1": [
+    0.8880534953581913,
+    0.6646993602362584,
+    1.171308506105301
+   ],
+   "nightly MAE M2, all eligible nights": 31.088607594936708,
+   "nightly MAE M2, main cohort": 31.0158371040724,
+   "nightly MAE length_last_sample, main cohort": 34.26239590154856,
+   "nightly MAE length_motion_data, main cohort": 30.03262865373405,
    "spacing n": 22,
    "spacing W3 minus E3": [
     6.7878787878787925,
@@ -105,6 +119,234 @@
     10.92424242424243,
     1.5452651515151516,
     20.735606060606063
+   ],
+   "spacing: n": 22,
+   "spacing: MAE W3": [
+    63.589015151515156,
+    49.83106060606061,
+    77.4232481060606
+   ],
+   "spacing: W3 minus E3": [
+    6.7878787878787925,
+    -2.319318181818179,
+    17.19810606060606
+   ],
+   "spacing: MAE E3": [
+    56.80113636363637,
+    42.179734848484856,
+    71.4320549242424
+   ],
+   "spacing: MAE constant_later_nights": [
+    44.60397296831955,
+    29.25485846569386,
+    61.45204665619257
+   ],
+   "spacing: constant_later_nights minus E3": [
+    -12.197163395316814,
+    -30.073305049787663,
+    6.91339697579485
+   ],
+   "spacing: W3 minus constant_later_nights": [
+    18.985042183195606,
+    3.267728958620312,
+    35.04376416867539
+   ],
+   "spacing: MAE constant_nights_1_3": [
+    44.43864784205691,
+    33.28634498393019,
+    57.029079143709794
+   ],
+   "spacing: constant_nights_1_3 minus E3": [
+    -12.362488521579456,
+    -25.19758666207531,
+    0.8767217630853574
+   ],
+   "spacing: W3 minus constant_nights_1_3": [
+    19.150367309458247,
+    8.17896579430674,
+    29.791772842056954
+   ],
+   "spacing: MAE length_motion_data": [
+    52.56743642115643,
+    39.02184893393405,
+    66.78178858228151
+   ],
+   "spacing: length_motion_data minus E3": [
+    -4.233699942479952,
+    -12.408285179605231,
+    3.834958815642113
+   ],
+   "spacing: W3 minus length_motion_data": [
+    11.021578730358744,
+    2.4346102148256654,
+    19.84949143809615
+   ],
+   "spacing: MAE length_last_sample": [
+    56.120645442660525,
+    41.07659960142084,
+    72.15678215971673
+   ],
+   "spacing: length_last_sample minus E3": [
+    -0.6804909209758369,
+    -8.965782178933186,
+    8.325285747364067
+   ],
+   "spacing: W3 minus length_last_sample": [
+    7.468369708854629,
+    -3.4753078180225976,
+    17.871652178340693
+   ],
+   "spacing, targets within 7 days: n": 22,
+   "spacing, targets within 7 days: MAE W3": [
+    64.36174242424244,
+    53.4784090909091,
+    76.18821022727272
+   ],
+   "spacing, targets within 7 days: W3 minus E3": [
+    10.92424242424243,
+    1.5452651515151516,
+    20.735606060606063
+   ],
+   "spacing, targets within 7 days: MAE E3": [
+    53.4375,
+    38.36344696969697,
+    68.27509469696967
+   ],
+   "spacing, targets within 7 days: MAE constant_later_nights": [
+    47.88549199380164,
+    33.073360379361795,
+    63.37913442844636
+   ],
+   "spacing, targets within 7 days: constant_later_nights minus E3": [
+    -5.5520080061983546,
+    -23.060271841282145,
+    12.521680629089186
+   ],
+   "spacing, targets within 7 days: W3 minus constant_later_nights": [
+    16.476250430440782,
+    1.2613103693181922,
+    31.814100836131193
+   ],
+   "spacing, targets within 7 days: MAE constant_nights_1_3": [
+    45.14319329660236,
+    33.57653380394855,
+    57.94662964876031
+   ],
+   "spacing, targets within 7 days: constant_nights_1_3 minus E3": [
+    -8.294306703397632,
+    -21.724655647382935,
+    5.2364238980715925
+   ],
+   "spacing, targets within 7 days: W3 minus constant_nights_1_3": [
+    19.21854912764006,
+    8.980406336088176,
+    29.094025482093674
+   ],
+   "spacing, targets within 7 days: MAE length_motion_data": [
+    48.49211043911314,
+    35.81692269139032,
+    62.84369951021722
+   ],
+   "spacing, targets within 7 days: length_motion_data minus E3": [
+    -4.945389560886858,
+    -15.239126749076783,
+    4.473816752688105
+   ],
+   "spacing, targets within 7 days: W3 minus length_motion_data": [
+    15.869631985129287,
+    7.853591510764414,
+    23.851107153142944
+   ],
+   "spacing, targets within 7 days: MAE length_last_sample": [
+    51.91688998370444,
+    37.611122579496815,
+    67.23726210938881
+   ],
+   "spacing, targets within 7 days: length_last_sample minus E3": [
+    -1.5206100162955531,
+    -12.408476330856622,
+    8.542935166025769
+   ],
+   "spacing, targets within 7 days: W3 minus length_last_sample": [
+    12.444852440537982,
+    2.004560375226413,
+    22.372587480212985
+   ],
+   "3+ target nights: n": 21,
+   "3+ target nights: MAE W3": [
+    46.35119047619047,
+    33.17147817460319,
+    60.46681547619046
+   ],
+   "3+ target nights: W3 minus E3": [
+    0.8968253968253986,
+    -7.2867063492063435,
+    8.976984126984119
+   ],
+   "3+ target nights: MAE E3": [
+    45.45436507936508,
+    32.049156746031755,
+    59.09275793650792
+   ],
+   "3+ target nights: MAE constant_later_nights": [
+    32.91866394600769,
+    20.719217284451663,
+    46.09304108796296
+   ],
+   "3+ target nights: constant_later_nights minus E3": [
+    -12.535701133357387,
+    -30.62751989763707,
+    4.650931750541118
+   ],
+   "3+ target nights: W3 minus constant_later_nights": [
+    13.432526530182786,
+    -3.3300376815025245,
+    31.731601966465252
+   ],
+   "3+ target nights: MAE constant_nights_1_3": [
+    38.959776334776315,
+    29.00420725108223,
+    49.01475619288117
+   ],
+   "3+ target nights: constant_nights_1_3 minus E3": [
+    -6.494588744588766,
+    -22.11921296296299,
+    9.274606180856159
+   ],
+   "3+ target nights: W3 minus constant_nights_1_3": [
+    7.391414141414164,
+    -7.679794973544964,
+    23.013855820105835
+   ],
+   "3+ target nights: MAE length_motion_data": [
+    40.80179781320442,
+    29.251425533645623,
+    52.67168576795408
+   ],
+   "3+ target nights: length_motion_data minus E3": [
+    -4.65256726616065,
+    -11.824290025967183,
+    2.5824153613626266
+   ],
+   "3+ target nights: W3 minus length_motion_data": [
+    5.549392662986049,
+    -1.6329360833234514,
+    13.448600142809768
+   ],
+   "3+ target nights: MAE length_last_sample": [
+    45.894804741018916,
+    32.26125078461384,
+    62.20416758813046
+   ],
+   "3+ target nights: length_last_sample minus E3": [
+    0.4404396616538352,
+    -9.797652998431104,
+    13.9198288973011
+   ],
+   "3+ target nights: W3 minus length_last_sample": [
+    0.4563857351715634,
+    -14.323475054709528,
+    11.8478871192122
    ],
    "trend per night": -6.836495068367135,
    "ICC detrended": 0.24590650968657443,
@@ -622,6 +864,1000 @@
    "agrees": true
   },
   {
+   "dataset": "BIDSleep",
+   "quantity": "MAE W1",
+   "paper": 59.9,
+   "recomputed": 59.87906504065042,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE W1",
+   "paper": 48.2,
+   "recomputed": 48.240904471544724,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE W1",
+   "paper": 71.9,
+   "recomputed": 71.94684959349591,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE W3 over MAE W1",
+   "paper": 0.89,
+   "recomputed": 0.8880534953581913,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE W3 over MAE W1",
+   "paper": 0.66,
+   "recomputed": 0.6646993602362584,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE W3 over MAE W1",
+   "paper": 1.17,
+   "recomputed": 1.171308506105301,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nightly MAE M2, all eligible nights",
+   "paper": 31.1,
+   "recomputed": 31.088607594936708,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nightly MAE M2, main cohort",
+   "paper": 31.0,
+   "recomputed": 31.0158371040724,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nightly MAE length_motion_data, main cohort",
+   "paper": 30.0,
+   "recomputed": 30.03262865373405,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nightly MAE length_last_sample, main cohort",
+   "paper": 34.3,
+   "recomputed": 34.26239590154856,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: n",
+   "paper": 22,
+   "recomputed": 22,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: MAE E3",
+   "paper": 56.8,
+   "recomputed": 56.80113636363637,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: MAE W3",
+   "paper": 63.6,
+   "recomputed": 63.589015151515156,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: MAE W3",
+   "paper": 49.8,
+   "recomputed": 49.83106060606061,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: MAE W3",
+   "paper": 77.4,
+   "recomputed": 77.4232481060606,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: W3 minus E3",
+   "paper": 6.8,
+   "recomputed": 6.7878787878787925,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: W3 minus E3",
+   "paper": -2.3,
+   "recomputed": -2.319318181818179,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: W3 minus E3",
+   "paper": 17.2,
+   "recomputed": 17.19810606060606,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: MAE constant_later_nights",
+   "paper": 44.6,
+   "recomputed": 44.60397296831955,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: MAE constant_later_nights",
+   "paper": 29.3,
+   "recomputed": 29.25485846569386,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: MAE constant_later_nights",
+   "paper": 61.5,
+   "recomputed": 61.45204665619257,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: constant_later_nights minus E3",
+   "paper": -12.2,
+   "recomputed": -12.197163395316814,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: constant_later_nights minus E3",
+   "paper": -30.1,
+   "recomputed": -30.073305049787663,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: constant_later_nights minus E3",
+   "paper": 6.9,
+   "recomputed": 6.91339697579485,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: W3 minus constant_later_nights",
+   "paper": 19.0,
+   "recomputed": 18.985042183195606,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: W3 minus constant_later_nights",
+   "paper": 3.3,
+   "recomputed": 3.267728958620312,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: W3 minus constant_later_nights",
+   "paper": 35.0,
+   "recomputed": 35.04376416867539,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: MAE constant_nights_1_3",
+   "paper": 44.4,
+   "recomputed": 44.43864784205691,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: MAE constant_nights_1_3",
+   "paper": 33.3,
+   "recomputed": 33.28634498393019,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: MAE constant_nights_1_3",
+   "paper": 57.0,
+   "recomputed": 57.029079143709794,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: constant_nights_1_3 minus E3",
+   "paper": -12.4,
+   "recomputed": -12.362488521579456,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: constant_nights_1_3 minus E3",
+   "paper": -25.2,
+   "recomputed": -25.19758666207531,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: constant_nights_1_3 minus E3",
+   "paper": 0.9,
+   "recomputed": 0.8767217630853574,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: W3 minus constant_nights_1_3",
+   "paper": 19.2,
+   "recomputed": 19.150367309458247,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: W3 minus constant_nights_1_3",
+   "paper": 8.2,
+   "recomputed": 8.17896579430674,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: W3 minus constant_nights_1_3",
+   "paper": 29.8,
+   "recomputed": 29.791772842056954,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: MAE length_motion_data",
+   "paper": 52.6,
+   "recomputed": 52.56743642115643,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: MAE length_motion_data",
+   "paper": 39.0,
+   "recomputed": 39.02184893393405,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: MAE length_motion_data",
+   "paper": 66.8,
+   "recomputed": 66.78178858228151,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: length_motion_data minus E3",
+   "paper": -4.2,
+   "recomputed": -4.233699942479952,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: length_motion_data minus E3",
+   "paper": -12.4,
+   "recomputed": -12.408285179605231,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: length_motion_data minus E3",
+   "paper": 3.8,
+   "recomputed": 3.834958815642113,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: W3 minus length_motion_data",
+   "paper": 11.0,
+   "recomputed": 11.021578730358744,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: W3 minus length_motion_data",
+   "paper": 2.4,
+   "recomputed": 2.4346102148256654,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: W3 minus length_motion_data",
+   "paper": 19.8,
+   "recomputed": 19.84949143809615,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: MAE length_last_sample",
+   "paper": 56.1,
+   "recomputed": 56.120645442660525,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: MAE length_last_sample",
+   "paper": 41.1,
+   "recomputed": 41.07659960142084,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: MAE length_last_sample",
+   "paper": 72.2,
+   "recomputed": 72.15678215971673,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: length_last_sample minus E3",
+   "paper": -0.7,
+   "recomputed": -0.6804909209758369,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: length_last_sample minus E3",
+   "paper": -9.0,
+   "recomputed": -8.965782178933186,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: length_last_sample minus E3",
+   "paper": 8.3,
+   "recomputed": 8.325285747364067,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: W3 minus length_last_sample",
+   "paper": 7.5,
+   "recomputed": 7.468369708854629,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: W3 minus length_last_sample",
+   "paper": -3.5,
+   "recomputed": -3.4753078180225976,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing: W3 minus length_last_sample",
+   "paper": 17.9,
+   "recomputed": 17.871652178340693,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: n",
+   "paper": 22,
+   "recomputed": 22,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: MAE E3",
+   "paper": 53.4,
+   "recomputed": 53.4375,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: MAE W3",
+   "paper": 64.4,
+   "recomputed": 64.36174242424244,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: MAE W3",
+   "paper": 53.5,
+   "recomputed": 53.4784090909091,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: MAE W3",
+   "paper": 76.2,
+   "recomputed": 76.18821022727272,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: W3 minus E3",
+   "paper": 10.9,
+   "recomputed": 10.92424242424243,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: W3 minus E3",
+   "paper": 1.5,
+   "recomputed": 1.5452651515151516,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: W3 minus E3",
+   "paper": 20.7,
+   "recomputed": 20.735606060606063,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: MAE constant_later_nights",
+   "paper": 47.9,
+   "recomputed": 47.88549199380164,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: MAE constant_later_nights",
+   "paper": 33.1,
+   "recomputed": 33.073360379361795,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: MAE constant_later_nights",
+   "paper": 63.4,
+   "recomputed": 63.37913442844636,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: constant_later_nights minus E3",
+   "paper": -5.6,
+   "recomputed": -5.5520080061983546,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: constant_later_nights minus E3",
+   "paper": -23.1,
+   "recomputed": -23.060271841282145,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: constant_later_nights minus E3",
+   "paper": 12.5,
+   "recomputed": 12.521680629089186,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: W3 minus constant_later_nights",
+   "paper": 16.5,
+   "recomputed": 16.476250430440782,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: W3 minus constant_later_nights",
+   "paper": 1.3,
+   "recomputed": 1.2613103693181922,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: W3 minus constant_later_nights",
+   "paper": 31.8,
+   "recomputed": 31.814100836131193,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: MAE constant_nights_1_3",
+   "paper": 45.1,
+   "recomputed": 45.14319329660236,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: MAE constant_nights_1_3",
+   "paper": 33.6,
+   "recomputed": 33.57653380394855,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: MAE constant_nights_1_3",
+   "paper": 57.9,
+   "recomputed": 57.94662964876031,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: constant_nights_1_3 minus E3",
+   "paper": -8.3,
+   "recomputed": -8.294306703397632,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: constant_nights_1_3 minus E3",
+   "paper": -21.7,
+   "recomputed": -21.724655647382935,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: constant_nights_1_3 minus E3",
+   "paper": 5.2,
+   "recomputed": 5.2364238980715925,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: W3 minus constant_nights_1_3",
+   "paper": 19.2,
+   "recomputed": 19.21854912764006,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: W3 minus constant_nights_1_3",
+   "paper": 9.0,
+   "recomputed": 8.980406336088176,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: W3 minus constant_nights_1_3",
+   "paper": 29.1,
+   "recomputed": 29.094025482093674,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: MAE length_motion_data",
+   "paper": 48.5,
+   "recomputed": 48.49211043911314,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: MAE length_motion_data",
+   "paper": 35.8,
+   "recomputed": 35.81692269139032,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: MAE length_motion_data",
+   "paper": 62.8,
+   "recomputed": 62.84369951021722,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: length_motion_data minus E3",
+   "paper": -4.9,
+   "recomputed": -4.945389560886858,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: length_motion_data minus E3",
+   "paper": -15.2,
+   "recomputed": -15.239126749076783,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: length_motion_data minus E3",
+   "paper": 4.5,
+   "recomputed": 4.473816752688105,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: W3 minus length_motion_data",
+   "paper": 15.9,
+   "recomputed": 15.869631985129287,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: W3 minus length_motion_data",
+   "paper": 7.9,
+   "recomputed": 7.853591510764414,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: W3 minus length_motion_data",
+   "paper": 23.9,
+   "recomputed": 23.851107153142944,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: MAE length_last_sample",
+   "paper": 51.9,
+   "recomputed": 51.91688998370444,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: MAE length_last_sample",
+   "paper": 37.6,
+   "recomputed": 37.611122579496815,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: MAE length_last_sample",
+   "paper": 67.2,
+   "recomputed": 67.23726210938881,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: length_last_sample minus E3",
+   "paper": -1.5,
+   "recomputed": -1.5206100162955531,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: length_last_sample minus E3",
+   "paper": -12.4,
+   "recomputed": -12.408476330856622,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: length_last_sample minus E3",
+   "paper": 8.5,
+   "recomputed": 8.542935166025769,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: W3 minus length_last_sample",
+   "paper": 12.4,
+   "recomputed": 12.444852440537982,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: W3 minus length_last_sample",
+   "paper": 2.0,
+   "recomputed": 2.004560375226413,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days: W3 minus length_last_sample",
+   "paper": 22.4,
+   "recomputed": 22.372587480212985,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: n",
+   "paper": 21,
+   "recomputed": 21,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: MAE E3",
+   "paper": 45.5,
+   "recomputed": 45.45436507936508,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: MAE W3",
+   "paper": 46.4,
+   "recomputed": 46.35119047619047,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: MAE W3",
+   "paper": 33.2,
+   "recomputed": 33.17147817460319,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: MAE W3",
+   "paper": 60.5,
+   "recomputed": 60.46681547619046,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: W3 minus E3",
+   "paper": 0.9,
+   "recomputed": 0.8968253968253986,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: W3 minus E3",
+   "paper": -7.3,
+   "recomputed": -7.2867063492063435,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: W3 minus E3",
+   "paper": 9.0,
+   "recomputed": 8.976984126984119,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: MAE constant_later_nights",
+   "paper": 32.9,
+   "recomputed": 32.91866394600769,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: MAE constant_later_nights",
+   "paper": 20.7,
+   "recomputed": 20.719217284451663,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: MAE constant_later_nights",
+   "paper": 46.1,
+   "recomputed": 46.09304108796296,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: constant_later_nights minus E3",
+   "paper": -12.5,
+   "recomputed": -12.535701133357387,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: constant_later_nights minus E3",
+   "paper": -30.6,
+   "recomputed": -30.62751989763707,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: constant_later_nights minus E3",
+   "paper": 4.7,
+   "recomputed": 4.650931750541118,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: W3 minus constant_later_nights",
+   "paper": 13.4,
+   "recomputed": 13.432526530182786,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: W3 minus constant_later_nights",
+   "paper": -3.3,
+   "recomputed": -3.3300376815025245,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: W3 minus constant_later_nights",
+   "paper": 31.7,
+   "recomputed": 31.731601966465252,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: MAE constant_nights_1_3",
+   "paper": 39.0,
+   "recomputed": 38.959776334776315,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: MAE constant_nights_1_3",
+   "paper": 29.0,
+   "recomputed": 29.00420725108223,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: MAE constant_nights_1_3",
+   "paper": 49.0,
+   "recomputed": 49.01475619288117,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: constant_nights_1_3 minus E3",
+   "paper": -6.5,
+   "recomputed": -6.494588744588766,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: constant_nights_1_3 minus E3",
+   "paper": -22.1,
+   "recomputed": -22.11921296296299,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: constant_nights_1_3 minus E3",
+   "paper": 9.3,
+   "recomputed": 9.274606180856159,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: W3 minus constant_nights_1_3",
+   "paper": 7.4,
+   "recomputed": 7.391414141414164,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: W3 minus constant_nights_1_3",
+   "paper": -7.7,
+   "recomputed": -7.679794973544964,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: W3 minus constant_nights_1_3",
+   "paper": 23.0,
+   "recomputed": 23.013855820105835,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: MAE length_motion_data",
+   "paper": 40.8,
+   "recomputed": 40.80179781320442,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: MAE length_motion_data",
+   "paper": 29.3,
+   "recomputed": 29.251425533645623,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: MAE length_motion_data",
+   "paper": 52.7,
+   "recomputed": 52.67168576795408,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: length_motion_data minus E3",
+   "paper": -4.7,
+   "recomputed": -4.65256726616065,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: length_motion_data minus E3",
+   "paper": -11.8,
+   "recomputed": -11.824290025967183,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: length_motion_data minus E3",
+   "paper": 2.6,
+   "recomputed": 2.5824153613626266,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: W3 minus length_motion_data",
+   "paper": 5.5,
+   "recomputed": 5.549392662986049,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: W3 minus length_motion_data",
+   "paper": -1.6,
+   "recomputed": -1.6329360833234514,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: W3 minus length_motion_data",
+   "paper": 13.4,
+   "recomputed": 13.448600142809768,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: MAE length_last_sample",
+   "paper": 45.9,
+   "recomputed": 45.894804741018916,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: MAE length_last_sample",
+   "paper": 32.3,
+   "recomputed": 32.26125078461384,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: MAE length_last_sample",
+   "paper": 62.2,
+   "recomputed": 62.20416758813046,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: length_last_sample minus E3",
+   "paper": 0.4,
+   "recomputed": 0.4404396616538352,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: length_last_sample minus E3",
+   "paper": -9.8,
+   "recomputed": -9.797652998431104,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: length_last_sample minus E3",
+   "paper": 13.9,
+   "recomputed": 13.9198288973011,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: W3 minus length_last_sample",
+   "paper": 0.5,
+   "recomputed": 0.4563857351715634,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: W3 minus length_last_sample",
+   "paper": -14.3,
+   "recomputed": -14.323475054709528,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "3+ target nights: W3 minus length_last_sample",
+   "paper": 11.8,
+   "recomputed": 11.8478871192122,
+   "agrees": true
+  },
+  {
    "dataset": "EESM19",
    "quantity": "participants",
    "paper": 19,
@@ -664,7 +1900,7 @@
    "agrees": true
   }
  ],
- "seconds": 1078,
+ "seconds": 980,
  "python": "3.11.9",
  "packages": {
   "numpy": "2.2.6",
@@ -674,12 +1910,12 @@
   "statsmodels": "0.14.6"
  },
  "code_sha256": {
-  "configs/paper_values.json": "535370b07d5495e27c8bcf4b15f6ffdd8cdfdb48d18ba2ad7119c29e1934b865",
+  "configs/paper_values.json": "2e6e868658f5f2b81572e988c0cd64f2d559cd884bf97025688a5f382131d334",
   "configs/t02_a6_config.json": "fde91f8aad73add98c7b9510ec4858fb0ef8bedac4a9c8adc2d778bc68df51e5",
   "external_datasets/final_evidence_and_anchor_check/r1_m1.py": "bcaee7da1454c16d1715312f8b5deca9441f9353b40911e26730e3884d716541",
   "external_datasets/final_evidence_and_anchor_check/r1_preflight.py": "229f3a95913087e3011021b791df866476c30c758136314f9c289e17ef216413",
   "external_datasets/final_evidence_and_anchor_check/s1d.py": "2448a154c6d0050ac68d41a345944793b290b68e62832ed7e8a3b6c8363fe83f",
-  "reproduce.py": "5c67316ce0e259ab3da0e2550633f2e3e73976ac1715e1566d2f64ef195e6b3e",
+  "reproduce.py": "e6994374f1ce3f6a5d26f622ec4455fa70061a19fa69732569a5a8ad44d0d621",
   "src/q3/__init__.py": "7ba9d1fa066ac2f2fca5936930fd03f71dd794443a7f882833ddbdd5df78ef59",
   "src/q3/q3_s1.py": "cd202fae507d157ecfebf2fdd0814eeb94dc4b3cb75d63671013e12dec61006f",
   "src/t01_audit/__init__.py": "60210b682ec3c8611c8d787170e9474e2b5683aa2a3c25b84e4e760d116d9d93",
