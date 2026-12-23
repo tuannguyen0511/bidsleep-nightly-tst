@@ -1,8 +1,8 @@
 # Three nights of smartwatch or headband EEG data and later sleep time
 
 Code, configurations and aggregate result tables for the study
-"Three nights of smartwatch or headband EEG data against a constant estimate of later total sleep time
-in time-limited home recordings" (Q.T. Nguyen Diep, H.N. Huynh, C.T.S. Ching).
+"Three nights of smartwatch or headband EEG data for estimating later total sleep time:
+a comparison on shared held-out nights" (Q.T. Nguyen Diep, H.N. Huynh, C.T.S. Ching).
 
 ## Recompute the main numbers
 
@@ -13,8 +13,9 @@ python reproduce.py --bidsleep <folder that holds Bidslab00, Bidslab01, ...> --e
 
 The command reads the raw files of BIDSleep and EESM19 and nothing else. It repeats night eligibility, the sleep window,
 the features, model selection in nested folds, the prediction of sleep time and the endpoints, and compares the result with
-the values printed in the paper (`configs/paper_values.json`): the primary difference, the constants, the recording-length
-estimates, the calibrated estimates, the subsets with closely spaced nights, the variance components of the error model and
+the values printed in the paper (`configs/paper_values.json`): the primary difference, the one-night error, the constants, the
+recording-length estimates, the calibrated estimates, all of these except the calibrated ones in the subsets with closely
+spaced nights and with at least three target nights, the variance components of the error model and
 the EESM19 replication. It exits with an error if a printed value differs. With 16 processes and Python 3.11.9 on Windows it
 takes about 18 minutes. The report of the run made for this version, with the SHA-256 of every code file that was loaded, is
 `results/reproduction/reproduction_report.json`.

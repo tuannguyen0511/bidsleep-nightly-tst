@@ -125,9 +125,11 @@ def bids_numbers(d):
     main = lambda v: np.array([v[k != x].mean() for x in k])
     est = {'W3': w3, 'E3': e3, 'constant_later_nights': main(ref), 'constant_nights_1_3': main(e3),
            'constant_all_nights': np.array([np.mean([E[p].mean() for p in E if fold[p] != x]) for x in k])}
+    nightly = {}
     for j, name in enumerate(('length_last_sample', 'length_motion_data')):
-        L = d['L'][j]; r = np.array([(E[p] / L[p]).mean() for p in E])
-        est[name] = np.array([r[allf != fold[p]].mean() * L[p][:3].mean() for p in ids])
+        L = d['L'][j]; r = np.array([(E[p] / L[p]).mean() for p in E]); factor = {p: r[allf != fold[p]].mean() for p in ids}
+        est[name] = np.array([factor[p] * L[p][:3].mean() for p in ids])
+        nightly[name] = float(np.concatenate([abs(factor[p] * L[p] - E[p]) for p in ids]).mean())
     for name, x in (('W3_calibrated', w3), ('E3_calibrated', e3)):
         c = {j: np.polyfit(x[k != j], ref[k != j], 1) for j in range(5)}; est[name] = np.array([np.polyval(c[a], b) for a, b in zip(k, x)])
     err = {n: abs(v - ref) for n, v in est.items()}
@@ -137,10 +139,24 @@ def bids_numbers(d):
     for n in ('W3', 'constant_later_nights', 'constant_nights_1_3', 'length_last_sample', 'length_motion_data'): out[f'{n} minus E3'] = boot(err[n] - err['E3'])
     out['W3 minus constant_later_nights'] = boot(err['W3'] - err['constant_later_nights'])
     for m in ('M1', 'B0'): out[f'W3 by {m} minus E3'] = boot(abs(np.array([d['W'][m][p][:3].mean() for p in ids]) - ref) - err['E3'])
+    w1 = abs(np.array([W[p][0] for p in ids]) - ref); out['MAE W1'] = boot(w1); rng = np.random.default_rng(SEED)
+    q = [err['W3'][i].mean() / w1[i].mean() for i in (rng.integers(0, len(ids), size=len(ids)) for _ in range(NBOOT))]
+    out['MAE W3 over MAE W1'] = [float(err['W3'].mean() / w1.mean()), *map(float, np.percentile(q, [2.5, 97.5]))]
+    out['nightly MAE M2, all eligible nights'] = float(np.concatenate([abs(W[p] - E[p]) for p in E]).mean())
+    out['nightly MAE M2, main cohort'] = float(np.concatenate([abs(W[p] - E[p]) for p in ids]).mean())
+    out.update({'nightly MAE ' + n + ', main cohort': v for n, v in nightly.items()})
     gap = np.array([d['T'][p][3] - d['T'][p][2] for p in ids]); near = np.flatnonzero(gap <= 2)
     out['spacing n'] = len(near); out['spacing W3 minus E3'] = boot((err['W3'] - err['E3'])[near])
     r7 = np.array([E[ids[i]][3:][(d['T'][ids[i]][3:] - d['T'][ids[i]][2]) <= 7].mean() for i in near])
     out['spacing, targets within 7 days, W3 minus E3'] = boot(abs(w3[near] - r7) - abs(e3[near] - r7))
+    late = np.array([i for i, p in enumerate(ids) if len(E[p]) >= 6])
+    for tag, i, y in (('spacing', near, ref[near]), ('spacing, targets within 7 days', near, r7), ('3+ target nights', late, ref[late])):
+        a = {n: abs(est[n][i] - y) for n in ('W3', 'E3', 'constant_later_nights', 'constant_nights_1_3', 'length_motion_data', 'length_last_sample')}
+        out[tag + ': n'] = len(i)
+        for n, v in a.items():
+            out[f'{tag}: MAE {n}'] = boot(v)
+            if n != 'E3': out[f'{tag}: {n} minus E3'] = boot(v - a['E3'])
+            if n not in ('W3', 'E3'): out[f'{tag}: W3 minus {n}'] = boot(a['W3'] - v)
     df = pd.DataFrame([(p, y, j + 1) for p in E for j, y in enumerate(E[p])], columns=['participant_id', 'y', 'rank'])
     slope = a2.fit_lmm(df, 'y ~ 1 + rank')['rank_coef']; out['trend per night'] = float(slope)
 
