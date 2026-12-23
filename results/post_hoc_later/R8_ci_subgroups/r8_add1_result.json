@@ -1,0 +1,98 @@
+{
+  "order_id": "NCHU_5090_A02-R8-ADD1",
+  "note": "NCHU_5090_A02-R8-ADD1. Added after the R8 results were seen: W3 minus recording length and minus the constants in the R8-B groups.",
+  "results": {
+    "main_41": {
+      "n": 41,
+      "W3 - NULL_target_mean": {
+        "estimate": 8.587551390428684,
+        "lo": -3.5008779198232274,
+        "hi": 20.12829449698971
+      },
+      "W3 - NULL_nights123_mean": {
+        "estimate": 1.7985341217048665,
+        "lo": -9.237464584873111,
+        "hi": 12.327868625277175
+      },
+      "W3 - length_last_sample": {
+        "estimate": -5.701965282506438,
+        "lo": -16.213736997425595,
+        "hi": 4.593161548070332
+      },
+      "W3 - length_motion_data": {
+        "estimate": -0.8556383701163335,
+        "lo": -10.92450137111906,
+        "hi": 8.284139472328185
+      }
+    },
+    "ge3_target_nights": {
+      "n": 21,
+      "W3 - NULL_target_mean": {
+        "estimate": 13.432526530182786,
+        "lo": -3.3300376815025245,
+        "hi": 31.731601966465252
+      },
+      "W3 - NULL_nights123_mean": {
+        "estimate": 7.391414141414164,
+        "lo": -7.679794973544964,
+        "hi": 23.013855820105835
+      },
+      "W3 - length_last_sample": {
+        "estimate": 0.45638573627806656,
+        "lo": -14.323475052123392,
+        "hi": 11.847887120131519
+      },
+      "W3 - length_motion_data": {
+        "estimate": 5.549392662986065,
+        "lo": -1.6329360833234456,
+        "hi": 13.44860014280978
+      }
+    },
+    "interval_le2d": {
+      "n": 22,
+      "W3 - NULL_target_mean": {
+        "estimate": 18.985042183195606,
+        "lo": 3.267728958620312,
+        "hi": 35.04376416867539
+      },
+      "W3 - NULL_nights123_mean": {
+        "estimate": 19.150367309458247,
+        "lo": 8.17896579430674,
+        "hi": 29.791772842056954
+      },
+      "W3 - length_last_sample": {
+        "estimate": 7.468369709808451,
+        "lo": -3.475307817658167,
+        "hi": 17.871652179340366
+      },
+      "W3 - length_motion_data": {
+        "estimate": 11.021578730358756,
+        "lo": 2.4346102148256907,
+        "hi": 19.849491438096162
+      }
+    },
+    "interval_le2d_target_le7d": {
+      "n": 22,
+      "W3 - NULL_target_mean": {
+        "estimate": 16.476250430440782,
+        "lo": 1.2613103693181922,
+        "hi": 31.814100836131193
+      },
+      "W3 - NULL_nights123_mean": {
+        "estimate": 19.21854912764006,
+        "lo": 8.980406336088176,
+        "hi": 29.094025482093674
+      },
+      "W3 - length_last_sample": {
+        "estimate": 12.444852440619904,
+        "lo": 2.0045603763118147,
+        "hi": 22.372587481207304
+      },
+      "W3 - length_motion_data": {
+        "estimate": 15.869631985129296,
+        "lo": 7.853591510764441,
+        "hi": 23.851107153142934
+      }
+    }
+  }
+}

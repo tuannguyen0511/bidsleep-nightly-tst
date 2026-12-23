@@ -15,3 +15,9 @@ ge6_eligible_nights,E3_shrunk,E3 shrunk,21,28.93260489132466,17.92905681528239,4
 ge6_eligible_nights,W3_calibrated,W3 calibrated to target,21,33.07616123993768,22.019934647389626,45.38245149333432
 ge6_eligible_nights,E3_calibrated,E3 calibrated to target,21,29.408255050461715,18.677935031904692,41.84154414749718
 ge6_eligible_nights,NULL_allnights_mean,"Constant, training all nights",21,31.62843829328791,19.80304969107129,43.91423210435192
+main_41,NULL_nights123_mean,"Constant, training nights 1 to 3",41,51.37727888642522,41.55380404656318,61.1416551182557
+main_41,LENGTH_motion,"Recording length, motion data",41,54.031451378246416,43.18823593155285,66.22783526765623
+main_41,LENGTH_last,"Recording length, last sample",41,58.87777829063652,46.83455758394105,71.84668885123396
+ge6_eligible_nights,NULL_nights123_mean,"Constant, training nights 1 to 3",21,38.959776334776315,29.00420725108223,49.01475619288117
+ge6_eligible_nights,LENGTH_motion,"Recording length, motion data",21,40.8017978132044,29.251425533645612,52.671685767954045
+ge6_eligible_nights,LENGTH_last,"Recording length, last sample",21,45.89480473991241,32.26125078377572,62.204167586677315

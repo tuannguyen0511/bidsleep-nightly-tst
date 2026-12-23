@@ -178,8 +178,10 @@ def fig2_forest():
         labels.text(.99,yy,f"n={int(r.n)}",va='center',ha='right',fontsize=7.5)
         if primary:
             for a in (labels,ax,numbers): a.axhspan(yy-.43,yy+.43,color='#EEF5FF',zorder=-1)
+        if r.source_analysis=='R5B_G2_WITHIN7':
+            for a in (labels,ax,numbers): a.axhspan(yy-.43,yy+.43,color='#FBEDEC',zorder=-1)
         ax.errorbar(r.delta3,yy,xerr=[[r.delta3-r.ci_low],[r.ci_high-r.delta3]],fmt=marker,color=color,mfc=face,ms=5 if primary else 4.5,elinewidth=1.3,capsize=2.1,zorder=3)
-        numbers.text(.98,yy,f'{r.delta3:.2f} [{r.ci_low:.2f}, {r.ci_high:.2f}]'.replace('-','\u2212'),ha='right',va='center',fontsize=7.5,weight='bold' if bold else 'normal')
+        numbers.text(.98,yy,f'{r.delta3:.1f} [{r.ci_low:.1f}, {r.ci_high:.1f}]'.replace('-','\u2212'),ha='right',va='center',fontsize=7.5,weight='bold' if bold else 'normal')
     save_all(fig,'Fig2_delta3_forest'); plt.close(fig)
 
 
@@ -233,21 +235,25 @@ def fig4_curve():
 
 def fig4_mae_estimates():
     df = pd.read_csv(DATA / 'fig4_mae_estimates.csv')
-    order = ['W3', 'E3', 'NULL_target_mean', 'NULL_allnights_mean', 'W3_shrunk', 'E3_shrunk', 'W3_calibrated', 'E3_calibrated']
+    order = ['W3', 'E3', 'NULL_target_mean', 'NULL_nights123_mean', 'NULL_allnights_mean', 'LENGTH_motion', 'LENGTH_last', 'W3_shrunk', 'E3_shrunk', 'W3_calibrated', 'E3_calibrated']
     style = {'W3': (BLUE, 'o', BLUE), 'E3': (GREEN, 's', GREEN),
              'NULL_target_mean': (GRAY, 'D', GRAY), 'NULL_allnights_mean': (GRAY, 'D', 'white'),
+             'NULL_nights123_mean': (GRAY, 'D', 'white'), 'LENGTH_motion': (GOLD, 'v', GOLD), 'LENGTH_last': (GOLD, 'v', 'white'),
              'W3_shrunk': (BLUE, 'o', 'white'), 'E3_shrunk': (GREEN, 's', 'white'),
              'W3_calibrated': (BLUE, '^', 'white'), 'E3_calibrated': (GREEN, '^', 'white')}
     panels = [('main_41', '(a) All participants'), ('ge6_eligible_nights', '(b) ≥3 target nights')]
-    fig, axes = plt.subplots(1, 2, figsize=(TWO_COL*.86, 3.1), sharey=True)
-    fig.subplots_adjust(left=.29, right=.985, bottom=.15, top=.88, wspace=.08)
+    fig, axes = plt.subplots(1, 2, figsize=(TWO_COL*.86, 3.7), sharey=True)
+    fig.subplots_adjust(left=.29, right=.985, bottom=.13, top=.9, wspace=.08)
     y = np.arange(len(order))
     for ax, (cohort, title) in zip(axes, panels):
-        d = df[df.cohort == cohort].set_index('key').loc[order]
+        d = df[df.cohort == cohort].set_index('key').reindex(order)
         n = int(d['n'].iloc[0])
         const = d.loc['NULL_target_mean', 'mae']
         ax.axvline(const, color=GRAY, lw=.9, ls=':', zorder=1)
         for yy, (key, r) in zip(y, d.iterrows()):
+            if np.isnan(r.mae):
+                ax.text(36, yy, 'not computed', color=GRAY, fontsize=7, va='center')
+                continue
             c, m, f = style[key]
             ax.errorbar(r.mae, yy, xerr=[[r.mae - r.ci_low], [r.ci_high - r.mae]], fmt=m, color=c, mfc=f,
                         ms=4.8, elinewidth=1.2, capsize=2, zorder=3)
@@ -256,7 +262,7 @@ def fig4_mae_estimates():
         ax.grid(True, axis='x', zorder=0)
         ax.set_xlim(10, 80)
     axes[0].set_yticks(y)
-    axes[0].set_yticklabels(d['label'])
+    axes[0].set_yticklabels(df[df.cohort == 'main_41'].set_index('key').loc[order, 'label'])
     axes[0].set_ylim(len(order) - .4, -.6)
     save_all(fig, 'Fig4_mae_estimates'); plt.close(fig)
 
@@ -264,17 +270,18 @@ def fig4_mae_estimates():
 def fig5_error_model():
     c = pd.read_csv(DATA / 'fig5a_curves.csv'); o = pd.read_csv(DATA / 'fig5a_observed.csv').iloc[0]
     b = pd.read_csv(DATA / 'fig5b_contrasts.csv')
-    fig, (a1, a2) = plt.subplots(1, 2, figsize=(TWO_COL, 4.2), gridspec_kw={'width_ratios': [1, 1.02]})
-    fig.subplots_adjust(left=.075, right=.985, bottom=.2, top=.92, wspace=.78)
+    fig, (a1, a2) = plt.subplots(1, 2, figsize=(TWO_COL, 4.5), gridspec_kw={'width_ratios': [1, 1.02]})
+    fig.subplots_adjust(left=.075, right=.985, bottom=.27, top=.93, wspace=.78)
     for (rho, g), col, mk in zip(c[c.quantity == 'E_k/constant'].groupby('rho'), [RED, BLUE, GREEN, GOLD], 'osD^'):
         a1.plot(g.k, g.estimate, color=col, marker=mk, ms=3.5, lw=1.4, label=f'ρ = {rho:g}')
         h = c[(c.quantity == 'shrunk_E_k/constant') & (c.rho == rho)]
         a1.plot(h.k, h.estimate, color=col, ls='--', lw=1.0)
     a1.axhline(1, color=GRAY, lw=.9)
     a1.errorbar(o.k, o.estimate, yerr=[[o.estimate - o.lo], [o.hi - o.estimate]], fmt='*', color=TEXT, ms=8, elinewidth=1, capsize=2.5, zorder=5, label='Observed, BIDSleep')
+    a1.plot(o.k, o.predicted_with_trend, marker='P', color='white', mec=TEXT, mew=1, ms=7, ls='none', zorder=6, label='Predicted with trend, BIDSleep')
     a1.set_xticks([1, 2, 3, 5, 7, 10, 14]); a1.set_ylim(.5, 1.85)
     a1.set_xlabel('Number of nights averaged (k)'); a1.set_ylabel('Expected error relative to constant')
-    a1.legend(loc='upper right', fontsize=7.5); a1.grid(True, axis='y')
+    a1.legend(loc='upper center', bbox_to_anchor=(.5, -.2), ncol=2, fontsize=7.5, columnspacing=1.2); a1.grid(True, axis='y')
     a1.set_title('(a) Expected error', loc='left')
     y = np.arange(len(b))
     a2.axvline(0, color=GRAY, lw=.9)

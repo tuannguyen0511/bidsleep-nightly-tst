@@ -1,2 +1,2 @@
-kind,dataset,rho,k,quantity,estimate,lo,hi
-observed,BIDSleep,,3.0,E3/constant,1.3133948206374964,0.9981204330063682,1.725308773413025
+kind,dataset,rho,k,quantity,estimate,lo,hi,predicted_with_trend
+observed,BIDSleep,,3.0,E3/constant,1.3133948206374964,0.9981204330063682,1.725308773413025,1.0652274

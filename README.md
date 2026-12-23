@@ -1,13 +1,32 @@
 # Three nights of smartwatch or headband EEG data and later sleep time
 
 Code, configurations and aggregate result tables for the study
-"Three nights of smartwatch or headband EEG data against a constant estimate of later total sleep time:
-an error model and its test on four public datasets" (Q.T. Nguyen Diep, H.N. Huynh, C.T.S. Ching).
+"Three nights of smartwatch or headband EEG data against a constant estimate of later total sleep time
+in time-limited home recordings" (Q.T. Nguyen Diep, H.N. Huynh, C.T.S. Ching).
+
+## Recompute the main numbers
+
+```
+python -m pip install -r requirements.lock.txt
+python reproduce.py --bidsleep <folder that holds Bidslab00, Bidslab01, ...> --eesm19 <folder of ds005185>
+```
+
+The command reads the raw files of BIDSleep and EESM19 and nothing else. It repeats night eligibility, the sleep window,
+the features, model selection in nested folds, the prediction of sleep time and the endpoints, and compares the result with
+the values printed in the paper (`configs/paper_values.json`): the primary difference, the constants, the recording-length
+estimates, the calibrated estimates, the subsets with closely spaced nights, the variance components of the error model and
+the EESM19 replication. It exits with an error if a printed value differs. With 16 processes and Python 3.11.9 on Windows it
+takes about 15 minutes. The report of the run made for this version, with the SHA-256 of every code file that was loaded, is
+`results/reproduction/reproduction_report.json`.
+
+Not covered: the prediction intervals and external tests of the error model, the staging network, the Walch and gradient
+boosting classifiers, Sleep-Accel, EESM23, UESTC, and the remaining sensitivity and post hoc analyses.
 
 ## What is here
 
 | Folder | Content |
 |---|---|
+| `reproduce.py` | Recomputes the main numbers from raw data (see above) |
 | `src/` | BIDSleep and Sleep-Accel pipelines. `src/q3/` is the corrected analysis that the manuscript reports; the `t01`-`t03c` modules are imported by it and also hold the earlier, superseded runs |
 | `external_datasets/` | Code delivered for the EESM19, EESM23 and UESTC analyses, one folder per accepted stage |
 | `analysis/post_hoc_a1_a2.py`, `analysis/make_figures.py` | Post hoc comparison with a scaled window length and fold-local model choice; figure script of version 1.0.0 |
@@ -17,9 +36,10 @@ an error model and its test on four public datasets" (Q.T. Nguyen Diep, H.N. Huy
 | `results/` | Aggregate tables. No per-night or per-participant outcome values; the Sleep-Accel selection files also list the public participant IDs with their fold numbers |
 | `tests/` | Unit and regression tests used during development |
 
-## Post hoc analyses added in version 1.1.0
+## Post hoc analyses added in versions 1.1.0 and 1.2.0
 
-All were run after the primary result was known. Tables are in `results/post_hoc_later/` under the same folder names.
+`R8_ci_subgroups` was added in version 1.2.0, the others in version 1.1.0. All were
+run after the primary result was known. Tables are in `results/post_hoc_later/` under the same folder names.
 
 | Folder | Content |
 |---|---|
@@ -31,6 +51,7 @@ All were run after the primary result was known. Tables are in `results/post_hoc
 | `R5E_long_records` | Window search without the 16-h limit |
 | `R6A_slamss`, `R6B_slamss_tst` | Retraining of the staging network and its sleep time endpoints |
 | `R7_review_response` | Recording-length estimates, split-half check of the error model (its rule was not met), within-person covariance, participants needed |
+| `R8_ci_subgroups` | Intervals for the numbers of nights and participants, constants and recording length in the spacing subsets, expert against automatic labels |
 
 The scripts are the files that were run, unedited. They were written for `outputs/<folder>/` in the project layout.
 Labels in them such as `AFTER_EXTERNAL_REVIEW` and `AFTER_SIMULATED_REVIEW` refer to informal checks before submission, not to journal peer review.
@@ -55,11 +76,12 @@ The staging network uses the model file and training notebook of https://github.
 
 ## Limits of this release
 
-- The scripts expect the project folder layout and check SHA-256 values of earlier artefacts, so they will not
-  run end to end from a fresh clone without rebuilding those artefacts. Only `analysis/figures/make_figures.py` has been
-  run from a fresh clone.
+- Apart from `reproduce.py` and `analysis/figures/make_figures.py`, which have been run from a fresh clone, the scripts
+  expect the project folder layout and check SHA-256 values of earlier artefacts. They will not run end to end without
+  rebuilding those artefacts.
 - `external_datasets/` holds the delivered files. The run records did not store a hash of the processing code,
-  so these files cannot be shown to be identical to the code that produced the stored results.
+  so these files cannot be shown to be identical to the code that produced the stored results. For EESM19, `reproduce.py`
+  runs these files on the raw data and gives the published values; the EESM23 and UESTC results have not been rerun.
 - Rows of the `R5B_consecutive_nights` table that belong to groups naming a participant were left out, and the JSON results of
   `R5B`, `R5D`, `R5E` and `R6B` (endpoint stage) are not included because they list participants or nights.
 - The protocol was not deposited in a public registry.
