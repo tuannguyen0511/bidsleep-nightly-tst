@@ -16,7 +16,7 @@ the features, model selection in nested folds, the prediction of sleep time and 
 the values printed in the paper (`configs/paper_values.json`): the primary difference, the constants, the recording-length
 estimates, the calibrated estimates, the subsets with closely spaced nights, the variance components of the error model and
 the EESM19 replication. It exits with an error if a printed value differs. With 16 processes and Python 3.11.9 on Windows it
-takes about 15 minutes. The report of the run made for this version, with the SHA-256 of every code file that was loaded, is
+takes about 18 minutes. The report of the run made for this version, with the SHA-256 of every code file that was loaded, is
 `results/reproduction/reproduction_report.json`.
 
 Not covered: the prediction intervals and external tests of the error model, the staging network, the Walch and gradient

@@ -1,0 +1,703 @@
+{
+ "status": "AGREES",
+ "values_compared": 75,
+ "values_differing": 0,
+ "results": {
+  "BIDSleep": {
+   "released_nights": 253,
+   "eligible_nights": 237,
+   "eligible_participants": 47,
+   "main_participants": 41,
+   "main_nights": 221,
+   "selected_model": "M2",
+   "MAE W3": [
+    53.175813008130085,
+    41.99743394308943,
+    64.96958841463413
+   ],
+   "MAE E3": [
+    58.56199186991869,
+    46.63470528455285,
+    72.29603658536584
+   ],
+   "MAE constant_later_nights": [
+    44.5882616177014,
+    33.896241617778394,
+    55.2786235545239
+   ],
+   "MAE constant_nights_1_3": [
+    51.37727888642522,
+    41.55380404656318,
+    61.1416551182557
+   ],
+   "MAE constant_all_nights": [
+    44.522986933384864,
+    34.22610957704909,
+    54.355792892539505
+   ],
+   "MAE length_last_sample": [
+    58.87777829132108,
+    46.834557584492075,
+    71.84668885229127
+   ],
+   "MAE length_motion_data": [
+    54.03145137824644,
+    43.18823593155286,
+    66.22783526765625
+   ],
+   "MAE W3_calibrated": [
+    45.027453978544216,
+    35.14731384872339,
+    55.16500365204761
+   ],
+   "MAE E3_calibrated": [
+    44.745168306561105,
+    34.6402270424298,
+    54.77344900855012
+   ],
+   "W3 minus E3": [
+    -5.386178861788613,
+    -19.207621951219508,
+    6.211991869918699
+   ],
+   "constant_later_nights minus E3": [
+    -13.9737302522173,
+    -28.414653586166548,
+    0.09435018054015513
+   ],
+   "constant_nights_1_3 minus E3": [
+    -7.18471298349348,
+    -20.021909645232807,
+    4.511268169499862
+   ],
+   "length_last_sample minus E3": [
+    0.31578642140237057,
+    -9.511010027326037,
+    9.984096406434306
+   ],
+   "length_motion_data minus E3": [
+    -4.530540491672266,
+    -12.672178709077546,
+    3.4015352879716385
+   ],
+   "W3 minus constant_later_nights": [
+    8.587551390428684,
+    -3.5008779198232274,
+    20.12829449698971
+   ],
+   "W3 by M1 minus E3": [
+    -5.317073170731706,
+    -18.59989837398373,
+    5.947154471544707
+   ],
+   "W3 by B0 minus E3": [
+    24.67886178861789,
+    6.777947154471558,
+    45.58932926829263
+   ],
+   "spacing n": 22,
+   "spacing W3 minus E3": [
+    6.7878787878787925,
+    -2.319318181818179,
+    17.19810606060606
+   ],
+   "spacing, targets within 7 days, W3 minus E3": [
+    10.92424242424243,
+    1.5452651515151516,
+    20.735606060606063
+   ],
+   "trend per night": -6.836495068367135,
+   "ICC detrended": 0.24590650968657443,
+   "k*": 3.0665861236230474,
+   "nights for the watch mean": 8.384323965120727,
+   "night bias": -9.29535864978903
+  },
+  "EESM19": {
+   "participants": 19,
+   "nights": 76,
+   "nights_without_alignment": {
+    "FEWER_THAN_THREE_MATCHED_EVENTS": 1
+   },
+   "W3 minus E3": [
+    228.28070175438594,
+    176.2405701754386,
+    277.42653508771923
+   ],
+   "MAE W3": [
+    264.2017543859649,
+    221.14188596491226,
+    307.16381578947363
+   ],
+   "MAE E3": [
+    35.921052631578945,
+    23.025219298245617,
+    51.211842105263166
+   ],
+   "mean nightly watch minus EEG": 301.89473684210526,
+   "kappa": 0.39396682946994643
+  }
+ },
+ "comparison": [
+  {
+   "dataset": "BIDSleep",
+   "quantity": "released_nights",
+   "paper": 253,
+   "recomputed": 253,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "eligible_nights",
+   "paper": 237,
+   "recomputed": 237,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "eligible_participants",
+   "paper": 47,
+   "recomputed": 47,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "main_participants",
+   "paper": 41,
+   "recomputed": 41,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "main_nights",
+   "paper": 221,
+   "recomputed": 221,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "selected_model",
+   "paper": "M2",
+   "recomputed": "M2",
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE W3",
+   "paper": 53.2,
+   "recomputed": 53.175813008130085,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE W3",
+   "paper": 42.0,
+   "recomputed": 41.99743394308943,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE W3",
+   "paper": 65.0,
+   "recomputed": 64.96958841463413,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE E3",
+   "paper": 58.6,
+   "recomputed": 58.56199186991869,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE E3",
+   "paper": 46.6,
+   "recomputed": 46.63470528455285,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE E3",
+   "paper": 72.3,
+   "recomputed": 72.29603658536584,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "W3 minus E3",
+   "paper": -5.4,
+   "recomputed": -5.386178861788613,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "W3 minus E3",
+   "paper": -19.2,
+   "recomputed": -19.207621951219508,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "W3 minus E3",
+   "paper": 6.2,
+   "recomputed": 6.211991869918699,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE constant_later_nights",
+   "paper": 44.6,
+   "recomputed": 44.5882616177014,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE constant_later_nights",
+   "paper": 33.9,
+   "recomputed": 33.896241617778394,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE constant_later_nights",
+   "paper": 55.3,
+   "recomputed": 55.2786235545239,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE constant_nights_1_3",
+   "paper": 51.4,
+   "recomputed": 51.37727888642522,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE constant_nights_1_3",
+   "paper": 41.6,
+   "recomputed": 41.55380404656318,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE constant_nights_1_3",
+   "paper": 61.1,
+   "recomputed": 61.1416551182557,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE constant_all_nights",
+   "paper": 44.5,
+   "recomputed": 44.522986933384864,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE constant_all_nights",
+   "paper": 34.2,
+   "recomputed": 34.22610957704909,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE constant_all_nights",
+   "paper": 54.4,
+   "recomputed": 54.355792892539505,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE length_motion_data",
+   "paper": 54.0,
+   "recomputed": 54.03145137824644,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE length_motion_data",
+   "paper": 43.2,
+   "recomputed": 43.18823593155286,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE length_motion_data",
+   "paper": 66.2,
+   "recomputed": 66.22783526765625,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE length_last_sample",
+   "paper": 58.9,
+   "recomputed": 58.87777829132108,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE length_last_sample",
+   "paper": 46.8,
+   "recomputed": 46.834557584492075,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE length_last_sample",
+   "paper": 71.8,
+   "recomputed": 71.84668885229127,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE W3_calibrated",
+   "paper": 45.0,
+   "recomputed": 45.027453978544216,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE W3_calibrated",
+   "paper": 35.1,
+   "recomputed": 35.14731384872339,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE W3_calibrated",
+   "paper": 55.2,
+   "recomputed": 55.16500365204761,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE E3_calibrated",
+   "paper": 44.7,
+   "recomputed": 44.745168306561105,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE E3_calibrated",
+   "paper": 34.6,
+   "recomputed": 34.6402270424298,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "MAE E3_calibrated",
+   "paper": 54.8,
+   "recomputed": 54.77344900855012,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "constant_later_nights minus E3",
+   "paper": -14.0,
+   "recomputed": -13.9737302522173,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "constant_later_nights minus E3",
+   "paper": -28.4,
+   "recomputed": -28.414653586166548,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "constant_later_nights minus E3",
+   "paper": 0.1,
+   "recomputed": 0.09435018054015513,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "constant_nights_1_3 minus E3",
+   "paper": -7.2,
+   "recomputed": -7.18471298349348,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "constant_nights_1_3 minus E3",
+   "paper": -20.0,
+   "recomputed": -20.021909645232807,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "constant_nights_1_3 minus E3",
+   "paper": 4.5,
+   "recomputed": 4.511268169499862,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "length_last_sample minus E3",
+   "paper": 0.3,
+   "recomputed": 0.31578642140237057,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "length_last_sample minus E3",
+   "paper": -9.5,
+   "recomputed": -9.511010027326037,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "length_last_sample minus E3",
+   "paper": 10.0,
+   "recomputed": 9.984096406434306,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "length_motion_data minus E3",
+   "paper": -4.5,
+   "recomputed": -4.530540491672266,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "length_motion_data minus E3",
+   "paper": -12.7,
+   "recomputed": -12.672178709077546,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "length_motion_data minus E3",
+   "paper": 3.4,
+   "recomputed": 3.4015352879716385,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "W3 minus constant_later_nights",
+   "paper": 8.6,
+   "recomputed": 8.587551390428684,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "W3 minus constant_later_nights",
+   "paper": -3.5,
+   "recomputed": -3.5008779198232274,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "W3 minus constant_later_nights",
+   "paper": 20.1,
+   "recomputed": 20.12829449698971,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "W3 by M1 minus E3",
+   "paper": -5.3,
+   "recomputed": -5.317073170731706,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "W3 by M1 minus E3",
+   "paper": -18.6,
+   "recomputed": -18.59989837398373,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "W3 by M1 minus E3",
+   "paper": 5.9,
+   "recomputed": 5.947154471544707,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "W3 by B0 minus E3",
+   "paper": 24.7,
+   "recomputed": 24.67886178861789,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "W3 by B0 minus E3",
+   "paper": 6.8,
+   "recomputed": 6.777947154471558,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "W3 by B0 minus E3",
+   "paper": 45.6,
+   "recomputed": 45.58932926829263,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing n",
+   "paper": 22,
+   "recomputed": 22,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing W3 minus E3",
+   "paper": 6.8,
+   "recomputed": 6.7878787878787925,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing W3 minus E3",
+   "paper": -2.3,
+   "recomputed": -2.319318181818179,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing W3 minus E3",
+   "paper": 17.2,
+   "recomputed": 17.19810606060606,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days, W3 minus E3",
+   "paper": 10.9,
+   "recomputed": 10.92424242424243,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days, W3 minus E3",
+   "paper": 1.5,
+   "recomputed": 1.5452651515151516,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "spacing, targets within 7 days, W3 minus E3",
+   "paper": 20.7,
+   "recomputed": 20.735606060606063,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "trend per night",
+   "paper": -6.8,
+   "recomputed": -6.836495068367135,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "ICC detrended",
+   "paper": 0.25,
+   "recomputed": 0.24590650968657443,
+   "agrees": 1.0
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "k*",
+   "paper": 3.1,
+   "recomputed": 3.0665861236230474,
+   "agrees": 1.0
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights for the watch mean",
+   "paper": 8.4,
+   "recomputed": 8.384323965120727,
+   "agrees": 1.0
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night bias",
+   "paper": -9.3,
+   "recomputed": -9.29535864978903,
+   "agrees": true
+  },
+  {
+   "dataset": "EESM19",
+   "quantity": "participants",
+   "paper": 19,
+   "recomputed": 19,
+   "agrees": true
+  },
+  {
+   "dataset": "EESM19",
+   "quantity": "nights",
+   "paper": 76,
+   "recomputed": 76,
+   "agrees": true
+  },
+  {
+   "dataset": "EESM19",
+   "quantity": "W3 minus E3",
+   "paper": 228.3,
+   "recomputed": 228.28070175438594,
+   "agrees": true
+  },
+  {
+   "dataset": "EESM19",
+   "quantity": "W3 minus E3",
+   "paper": 176.2,
+   "recomputed": 176.2405701754386,
+   "agrees": true
+  },
+  {
+   "dataset": "EESM19",
+   "quantity": "W3 minus E3",
+   "paper": 277.4,
+   "recomputed": 277.42653508771923,
+   "agrees": true
+  },
+  {
+   "dataset": "EESM19",
+   "quantity": "mean nightly watch minus EEG",
+   "paper": 301.9,
+   "recomputed": 301.89473684210526,
+   "agrees": true
+  }
+ ],
+ "seconds": 1078,
+ "python": "3.11.9",
+ "packages": {
+  "numpy": "2.2.6",
+  "pandas": "2.2.3",
+  "scipy": "1.15.3",
+  "scikit-learn": "1.6.1",
+  "statsmodels": "0.14.6"
+ },
+ "code_sha256": {
+  "configs/paper_values.json": "535370b07d5495e27c8bcf4b15f6ffdd8cdfdb48d18ba2ad7119c29e1934b865",
+  "configs/t02_a6_config.json": "fde91f8aad73add98c7b9510ec4858fb0ef8bedac4a9c8adc2d778bc68df51e5",
+  "external_datasets/final_evidence_and_anchor_check/r1_m1.py": "bcaee7da1454c16d1715312f8b5deca9441f9353b40911e26730e3884d716541",
+  "external_datasets/final_evidence_and_anchor_check/r1_preflight.py": "229f3a95913087e3011021b791df866476c30c758136314f9c289e17ef216413",
+  "external_datasets/final_evidence_and_anchor_check/s1d.py": "2448a154c6d0050ac68d41a345944793b290b68e62832ed7e8a3b6c8363fe83f",
+  "reproduce.py": "5c67316ce0e259ab3da0e2550633f2e3e73976ac1715e1566d2f64ef195e6b3e",
+  "src/q3/__init__.py": "7ba9d1fa066ac2f2fca5936930fd03f71dd794443a7f882833ddbdd5df78ef59",
+  "src/q3/q3_s1.py": "cd202fae507d157ecfebf2fdd0814eeb94dc4b3cb75d63671013e12dec61006f",
+  "src/t01_audit/__init__.py": "60210b682ec3c8611c8d787170e9474e2b5683aa2a3c25b84e4e760d116d9d93",
+  "src/t01_audit/pipeline.py": "f3c1a9b60e3bdfa81e0aea5cfd5b0e5d3f7d4b484d38b3b9a91901908bcd81bb",
+  "src/t02_pipeline/__init__.py": "3831b158bd2d3975316a35959b851ef51113f57b2b25436ecbe1eab97614374d",
+  "src/t02_pipeline/a4.py": "eda01b2cfd1b387ed482d33383fac9ed4bf3d74ad71b6d7bb6df1d30692a3f28",
+  "src/t02_pipeline/a4_features.py": "d169366bbf3b705feebf275d87af09671ea5b55c4ae7010965c764a0134bf36c",
+  "src/t02_pipeline/a4_models.py": "5aec9f509eef3904c0452614bb2d0220072ca9eea057e4bbabb016fc9b4e8973",
+  "src/t02_pipeline/hdcza.py": "495c8b8d91abcf50614a3698a6bc44cdd0e1f1b9b08d8cfe67c0a7c8a18d6272",
+  "src/t02_pipeline/p6_a5.py": "826efe7ce7e765d3f290566b57bdaa3bed6ac018ab8d5715a4b9588b97b32ccc",
+  "src/t02_pipeline/qc_v2.py": "b147a846a4cde7ae312f9af0333af34117b6585ecadcedacde243cf0e865e838",
+  "src/t02_pipeline/stage1.py": "f7797fc84c7f57931f75823b97dc9018e413819819faa78b70ffb5adadf498fd",
+  "src/t03/__init__.py": "bf16820a10fae5b0c052438bca1ee2cb328d58c2a419f54c05b46541f0acffab",
+  "src/t03/a2.py": "3755d834131796b5cbe0ca62fa4848f35da6482d757804c794fd6fb91e0f22d2",
+  "src/t03/inputs.py": "c39d53fec7aec4196ed1c38ae0624bcca13a45fdec2f8b05472a714501ab76b3",
+  "src/t03/runner.py": "d509ea230b93fb71901e697366b9e26b006dc56232c2d1bf944c3b3a7a662b72",
+  "src/t03/statistics.py": "1fb344e45b1b780316b99b21a49c79c2d482c690ae722e6ea8d1ad88b08d4c6d",
+  "src/t03b/__init__.py": "466602d910877c7cd55aa206ae738eb7df7e32947e97bc0eb5e4d37505648936",
+  "src/t03b/core.py": "998217d792a8fac2120d992e7833e94726aa687ba86e307ac5d4adb5b73a05c1"
+ }
+}
