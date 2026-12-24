@@ -153,8 +153,14 @@ def bids_numbers(d):
     out['nights 1 to 3 more than 2.05 days apart'] = [int((early[near] > 2.05).sum()), int((early > 2.05).sum())]
     out['nights 1 to 3 more than 7 days apart'] = [int((early[near] > 7).sum()), int((early > 7).sum())]
     out['longest interval among nights 1 to 3'] = [float(early[near].max()), float(early.max())]
+    out['nights 1 to 4 at most 2.05 days apart: night 4 within 2 days, later'] = [int(((longest <= 2.05) & (gap <= 2)).sum()), int(((longest <= 2.05) & (gap > 2)).sum())]
+    delta = err['W3'] - err['E3']; is_near = gap <= 2; x, y = delta[is_near], delta[~is_near]; rng = np.random.default_rng(SEED)
+    q = x[rng.integers(0, len(x), (NBOOT, len(x)))].mean(1) - y[rng.integers(0, len(y), (NBOOT, len(y)))].mean(1); diff = x.mean() - y.mean()
+    out['W3 minus E3, night 4 within 2 days minus later'] = [float(diff), *map(float, np.percentile(q, [2.5, 97.5]))]
+    q = np.array([delta[z].mean() - delta[~z].mean() for z in (rng.permutation(is_near) for _ in range(20000))])
+    out['W3 minus E3, night 4 within 2 days minus later: permutation p'] = float((1 + (abs(q) >= abs(diff) - 1e-9).sum()) / 20001)
     short = np.flatnonzero(longest <= 2.05); s7 = np.array([E[ids[i]][3:][(d['T'][ids[i]][3:] - d['T'][ids[i]][2]) <= 7].mean() for i in short])
-    more = [(f'night 4 within {t} days', np.flatnonzero(gap <= t)) for t in (2.5, 3)] + [('night 4 after more than 2 days', np.flatnonzero(gap > 2))]
+    more = [(f'night 4 within {t} days', np.flatnonzero(gap <= t)) for t in (2.05, 2.5, 3)] + [('night 4 after more than 2 days', np.flatnonzero(gap > 2))]
     more += [(f'nights 1 to 4 at most {t} days apart', np.flatnonzero(longest <= t)) for t in (2, 2.05, 2.5, 3)]
     late = np.array([i for i, p in enumerate(ids) if len(E[p]) >= 6])
     for tag, i, y in (('spacing', near, ref[near]), ('spacing, targets within 7 days', near, r7), ('3+ target nights', late, ref[late]),

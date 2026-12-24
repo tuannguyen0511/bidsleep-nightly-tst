@@ -57,7 +57,7 @@ run after the primary result was known. Tables are in `results/post_hoc_later/` 
 The scripts are the files that were run, unedited. They were written for `outputs/<folder>/` in the project layout.
 Labels in them such as `AFTER_EXTERNAL_REVIEW` and `AFTER_SIMULATED_REVIEW` refer to informal checks before submission, not to journal peer review.
 
-The further night-spacing subsets of version 1.2.2 (other limits, participants with a longer interval before night 4, and
+The further night-spacing subsets added after version 1.2.1 (other limits, participants with a longer interval before night 4, and
 short intervals between all of nights 1 to 4) have no folder of their own. `reproduce.py` computes them.
 
 To draw the figures: `python analysis/figures/make_figures.py`. Figure 3 is skipped because it needs per-participant values.

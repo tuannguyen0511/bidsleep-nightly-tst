@@ -139,7 +139,15 @@
   "nights 1 to 4 at most 2.05 days apart, targets within 7 days: W3 minus length_motion_data": [10.2, 5.0, 15.5],
   "nights 1 to 4 at most 2.05 days apart, targets within 7 days: MAE length_last_sample": [61.7, 42.9, 83.4],
   "nights 1 to 4 at most 2.05 days apart, targets within 7 days: length_last_sample minus E3": [8.4, -12.2, 31.6],
-  "nights 1 to 4 at most 2.05 days apart, targets within 7 days: W3 minus length_last_sample": [-4.7, -30.0, 16.2]
+  "nights 1 to 4 at most 2.05 days apart, targets within 7 days: W3 minus length_last_sample": [-4.7, -30.0, 16.2],
+  "nights 1 to 4 at most 2.05 days apart: night 4 within 2 days, later": [9, 2],
+  "W3 minus E3, night 4 within 2 days minus later": [26.3, 3.7, 51.7],
+  "W3 minus E3, night 4 within 2 days minus later: permutation p": 0.03,
+  "night 4 within 2.05 days: n": 24,
+  "night 4 within 2.05 days: W3 minus E3": [5.7, -3.2, 15.7],
+  "night 4 within 2.05 days: MAE W3": [63.6],
+  "night 4 within 2.05 days: MAE E3": [57.9],
+  "night 4 within 2.05 days: MAE constant_later_nights": [43.9]
  },
  "EESM19": {"participants": 19, "nights": 76, "W3 minus E3": [228.3, 176.2, 277.4], "mean nightly watch minus EEG": 301.9}
 }
