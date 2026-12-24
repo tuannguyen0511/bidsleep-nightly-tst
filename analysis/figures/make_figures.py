@@ -126,7 +126,7 @@ def fig1_study_design():
 
 def fig2_forest():
     df = pd.read_csv(DATA / 'fig2_delta3.csv')
-    fig = plt.figure(figsize=(TWO_COL,7.9))
+    fig = plt.figure(figsize=(TWO_COL,8.7))
     gs = fig.add_gridspec(1,3,left=.025,right=.98,top=.92,bottom=.10,wspace=.06,width_ratios=[2.65,2.75,1.55])
     labels, ax, numbers = [fig.add_subplot(gs[0,i]) for i in range(3)]
     panel_of={'Primary':'(a) Prespecified analyses','Sensitivity':'(a) Prespecified analyses',
@@ -154,8 +154,8 @@ def fig2_forest():
                 a.axhline(yy-.75,color=GRAY,lw=.8,zorder=0,clip_on=False)
     for yy,g in groups:
         labels.text(.012,yy,g,style='italic',va='center',fontsize=7.8)
-    ax.set_xlim(-25,50)
-    ax.set_xticks([-20,-10,0,15,30,45])
+    ax.set_xlim(-48,50)
+    ax.set_xticks([-45,-30,-15,0,15,30,45])
     ax.spines['left'].set_visible(False)
     ax.tick_params(axis='y',length=0)
     ax.set_xlabel('Δ3 (min)')

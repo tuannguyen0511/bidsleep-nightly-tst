@@ -14,8 +14,8 @@ python reproduce.py --bidsleep <folder that holds Bidslab00, Bidslab01, ...> --e
 The command reads the raw files of BIDSleep and EESM19 and nothing else. It repeats night eligibility, the sleep window,
 the features, model selection in nested folds, the prediction of sleep time and the endpoints, and compares the result with
 the values printed in the paper (`configs/paper_values.json`): the primary difference, the one-night error, the constants, the
-recording-length estimates, the calibrated estimates, all of these except the calibrated ones in the subsets with closely
-spaced nights and with at least three target nights, the variance components of the error model and
+recording-length estimates, the calibrated estimates, all of these except the calibrated ones in the night-spacing
+subsets and in the subset with at least three target nights, the variance components of the error model and
 the EESM19 replication. It exits with an error if a printed value differs. With 16 processes and Python 3.11.9 on Windows it
 takes 16 to 18 minutes. The report of the run made for this version, with the SHA-256 of every code file that was loaded, is
 `results/reproduction/reproduction_report.json`.
@@ -56,6 +56,9 @@ run after the primary result was known. Tables are in `results/post_hoc_later/` 
 
 The scripts are the files that were run, unedited. They were written for `outputs/<folder>/` in the project layout.
 Labels in them such as `AFTER_EXTERNAL_REVIEW` and `AFTER_SIMULATED_REVIEW` refer to informal checks before submission, not to journal peer review.
+
+The further night-spacing subsets of version 1.2.2 (other limits, participants with a longer interval before night 4, and
+short intervals between all of nights 1 to 4) have no folder of their own. `reproduce.py` computes them.
 
 To draw the figures: `python analysis/figures/make_figures.py`. Figure 3 is skipped because it needs per-participant values.
 

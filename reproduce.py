@@ -149,8 +149,16 @@ def bids_numbers(d):
     out['spacing n'] = len(near); out['spacing W3 minus E3'] = boot((err['W3'] - err['E3'])[near])
     r7 = np.array([E[ids[i]][3:][(d['T'][ids[i]][3:] - d['T'][ids[i]][2]) <= 7].mean() for i in near])
     out['spacing, targets within 7 days, W3 minus E3'] = boot(abs(w3[near] - r7) - abs(e3[near] - r7))
+    gaps = np.array([np.diff(d['T'][p][:4]) for p in ids]); longest = gaps.max(1); early = gaps[:, :2].max(1)
+    out['nights 1 to 3 more than 2.05 days apart'] = [int((early[near] > 2.05).sum()), int((early > 2.05).sum())]
+    out['nights 1 to 3 more than 7 days apart'] = [int((early[near] > 7).sum()), int((early > 7).sum())]
+    out['longest interval among nights 1 to 3'] = [float(early[near].max()), float(early.max())]
+    short = np.flatnonzero(longest <= 2.05); s7 = np.array([E[ids[i]][3:][(d['T'][ids[i]][3:] - d['T'][ids[i]][2]) <= 7].mean() for i in short])
+    more = [(f'night 4 within {t} days', np.flatnonzero(gap <= t)) for t in (2.5, 3)] + [('night 4 after more than 2 days', np.flatnonzero(gap > 2))]
+    more += [(f'nights 1 to 4 at most {t} days apart', np.flatnonzero(longest <= t)) for t in (2, 2.05, 2.5, 3)]
     late = np.array([i for i, p in enumerate(ids) if len(E[p]) >= 6])
-    for tag, i, y in (('spacing', near, ref[near]), ('spacing, targets within 7 days', near, r7), ('3+ target nights', late, ref[late])):
+    for tag, i, y in (('spacing', near, ref[near]), ('spacing, targets within 7 days', near, r7), ('3+ target nights', late, ref[late]),
+                      ('nights 1 to 4 at most 2.05 days apart, targets within 7 days', short, s7), *((t, i, ref[i]) for t, i in more)):
         a = {n: abs(est[n][i] - y) for n in ('W3', 'E3', 'constant_later_nights', 'constant_nights_1_3', 'length_motion_data', 'length_last_sample')}
         out[tag + ': n'] = len(i)
         for n, v in a.items():

@@ -12,7 +12,10 @@ Gradient boosting,Alternative classifiers,41,1.542682926829267,-14.5511178861788
 All choices of three nights,Night selection and spacing,41,3.164547038327529,-0.4016993321718907,7.111775551684085,R4_ALL_SUBSETS
 Night 4 within 2 days of night 3,Night selection and spacing,22,6.7878787878787925,-2.319318181818179,17.19810606060606,R5B_G2
 "Same, targets within 7 days",Night selection and spacing,22,10.92424242424243,1.5452651515151516,20.735606060606063,R5B_G2_WITHIN7
+Night 4 within 3 days of night 3,Night selection and spacing,27,4.790123456790129,-3.4270061728395,13.401697530864197,R10
 Night 4 within 7.5 days of night 3,Night selection and spacing,31,0.0537634408602211,-10.242876344086016,9.182795698924728,R5B_G7
+Night 4 more than 2 days after night 3,Night selection and spacing,19,-19.482456140350873,-44.91315789473683,0.167105263157899,R10
+Nights 1 to 4 at most 2.05 days apart,Night selection and spacing,11,1.4696969696969715,-6.106439393939397,9.926136363636349,R10
 Failed windows given training mean,Sleep-window handling,41,-5.308822803190411,-18.747331667221648,6.158576397619652,R5B_ITM
 "No 16-h search limit, rule applied",Sleep-window handling,36,-6.240740740740737,-21.575578703703695,6.330671296296289,R5E_ACCEPTED_RULE
 "No 16-h search limit, same cohort",Sleep-window handling,41,-3.971544715447151,-19.081199186991867,9.099186991869912,R5E_FIXED_COHORT
