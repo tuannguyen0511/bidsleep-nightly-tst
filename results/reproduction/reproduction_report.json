@@ -1,6 +1,6 @@
 {
  "status": "AGREES",
- "values_compared": 217,
+ "values_compared": 390,
  "values_differing": 0,
  "results": {
   "BIDSleep": {
@@ -119,6 +119,18 @@
     10.92424242424243,
     1.5452651515151516,
     20.735606060606063
+   ],
+   "nights 1 to 3 more than 2.05 days apart": [
+    13,
+    23
+   ],
+   "nights 1 to 3 more than 7 days apart": [
+    8,
+    13
+   ],
+   "longest interval among nights 1 to 3": [
+    35.88968816376655,
+    61.94556274883871
    ],
    "spacing: n": 22,
    "spacing: MAE W3": [
@@ -347,6 +359,614 @@
     0.4563857351715634,
     -14.323475054709528,
     11.8478871192122
+   ],
+   "nights 1 to 4 at most 2.05 days apart, targets within 7 days: n": 11,
+   "nights 1 to 4 at most 2.05 days apart, targets within 7 days: MAE W3": [
+    57.05681818181818,
+    42.03967803030302,
+    71.82604166666668
+   ],
+   "nights 1 to 4 at most 2.05 days apart, targets within 7 days: W3 minus E3": [
+    3.742424242424244,
+    -4.455681818181823,
+    12.505303030303006
+   ],
+   "nights 1 to 4 at most 2.05 days apart, targets within 7 days: MAE E3": [
+    53.31439393939393,
+    35.220738636363635,
+    69.87878787878786
+   ],
+   "nights 1 to 4 at most 2.05 days apart, targets within 7 days: MAE constant_later_nights": [
+    27.95087235996326,
+    12.758490802915503,
+    46.02996396852041
+   ],
+   "nights 1 to 4 at most 2.05 days apart, targets within 7 days: constant_later_nights minus E3": [
+    -25.363521579430678,
+    -53.824501854482335,
+    6.9765146134641585
+   ],
+   "nights 1 to 4 at most 2.05 days apart, targets within 7 days: W3 minus constant_later_nights": [
+    29.105945821854924,
+    -2.5605114533115048,
+    56.05640684185607
+   ],
+   "nights 1 to 4 at most 2.05 days apart, targets within 7 days: MAE constant_nights_1_3": [
+    36.62752525252523,
+    25.06987775482092,
+    48.75257690541775
+   ],
+   "nights 1 to 4 at most 2.05 days apart, targets within 7 days: constant_nights_1_3 minus E3": [
+    -16.686868686868706,
+    -39.87728420569331,
+    8.190777089072487
+   ],
+   "nights 1 to 4 at most 2.05 days apart, targets within 7 days: W3 minus constant_nights_1_3": [
+    20.429292929292952,
+    -2.4690484389347764,
+    39.87897727272728
+   ],
+   "nights 1 to 4 at most 2.05 days apart, targets within 7 days: MAE length_motion_data": [
+    46.87238467264528,
+    33.40090072791359,
+    60.29098233585187
+   ],
+   "nights 1 to 4 at most 2.05 days apart, targets within 7 days: length_motion_data minus E3": [
+    -6.442009266748652,
+    -16.87023770596026,
+    4.4777816617351
+   ],
+   "nights 1 to 4 at most 2.05 days apart, targets within 7 days: W3 minus length_motion_data": [
+    10.184433509172896,
+    5.02464727837818,
+    15.549056391517517
+   ],
+   "nights 1 to 4 at most 2.05 days apart, targets within 7 days: MAE length_last_sample": [
+    61.73772604704918,
+    42.854932307429394,
+    83.43693343510516
+   ],
+   "nights 1 to 4 at most 2.05 days apart, targets within 7 days: length_last_sample minus E3": [
+    8.42333210765524,
+    -12.173569076224103,
+    31.58377922811961
+   ],
+   "nights 1 to 4 at most 2.05 days apart, targets within 7 days: W3 minus length_last_sample": [
+    -4.680907865230996,
+    -29.99908555750744,
+    16.15327119940084
+   ],
+   "night 4 within 2.5 days: n": 25,
+   "night 4 within 2.5 days: MAE W3": [
+    62.60833333333333,
+    49.403583333333344,
+    75.14616666666666
+   ],
+   "night 4 within 2.5 days: W3 minus E3": [
+    5.460000000000003,
+    -2.954833333333337,
+    14.493833333333338
+   ],
+   "night 4 within 2.5 days: MAE E3": [
+    57.14833333333333,
+    44.482291666666676,
+    70.07008333333333
+   ],
+   "night 4 within 2.5 days: MAE constant_later_nights": [
+    43.49306186868685,
+    29.205261797664132,
+    58.30534872159089
+   ],
+   "night 4 within 2.5 days: constant_later_nights minus E3": [
+    -13.655271464646475,
+    -30.228112492108586,
+    2.8876157670454266
+   ],
+   "night 4 within 2.5 days: W3 minus constant_later_nights": [
+    19.11527146464648,
+    4.560456557765166,
+    34.70203097380051
+   ],
+   "night 4 within 2.5 days: MAE constant_nights_1_3": [
+    44.83964646464644,
+    34.246006313131296,
+    55.25637499999997
+   ],
+   "night 4 within 2.5 days: constant_nights_1_3 minus E3": [
+    -12.308686868686891,
+    -24.666042929292956,
+    -0.587934343434385
+   ],
+   "night 4 within 2.5 days: W3 minus constant_nights_1_3": [
+    17.768686868686892,
+    7.248297979797997,
+    28.41495454545456
+   ],
+   "night 4 within 2.5 days: MAE length_motion_data": [
+    51.538442105612354,
+    39.133291983376154,
+    64.17871215730138
+   ],
+   "night 4 within 2.5 days: length_motion_data minus E3": [
+    -5.609891227720982,
+    -12.606453753281103,
+    1.8438236466557556
+   ],
+   "night 4 within 2.5 days: W3 minus length_motion_data": [
+    11.069891227720984,
+    3.595446032501755,
+    18.851724865193585
+   ],
+   "night 4 within 2.5 days: MAE length_last_sample": [
+    59.27540888410752,
+    44.44816990815597,
+    74.73236983086919
+   ],
+   "night 4 within 2.5 days: length_last_sample minus E3": [
+    2.1270755507741863,
+    -8.324916488938651,
+    14.401565211549139
+   ],
+   "night 4 within 2.5 days: W3 minus length_last_sample": [
+    3.332924449225816,
+    -10.514627358250959,
+    15.515561650957466
+   ],
+   "night 4 within 3 days: n": 27,
+   "night 4 within 3 days: MAE W3": [
+    58.35956790123458,
+    45.117206790123475,
+    71.10617283950616
+   ],
+   "night 4 within 3 days: W3 minus E3": [
+    4.790123456790129,
+    -3.4270061728395,
+    13.401697530864197
+   ],
+   "night 4 within 3 days: MAE E3": [
+    53.56944444444444,
+    40.97052469135802,
+    65.98804012345678
+   ],
+   "night 4 within 3 days: MAE constant_later_nights": [
+    41.11960461092404,
+    27.960746571618962,
+    55.35579160382761
+   ],
+   "night 4 within 3 days: constant_later_nights minus E3": [
+    -12.449839833520397,
+    -27.83914554252011,
+    3.2365543820730247
+   ],
+   "night 4 within 3 days: W3 minus constant_later_nights": [
+    17.239963290310524,
+    3.907134422933042,
+    31.416520273627484
+   ],
+   "night 4 within 3 days: MAE constant_nights_1_3": [
+    42.99181631126074,
+    33.459020763187404,
+    53.11507318555926
+   ],
+   "night 4 within 3 days: constant_nights_1_3 minus E3": [
+    -10.577628133183707,
+    -22.166292555181464,
+    0.6840955854844545
+   ],
+   "night 4 within 3 days: W3 minus constant_nights_1_3": [
+    15.367751589973837,
+    5.203046670407804,
+    26.05138655069212
+   ],
+   "night 4 within 3 days: MAE length_motion_data": [
+    48.191565780016305,
+    36.63845552952264,
+    61.06263967383875
+   ],
+   "night 4 within 3 days: length_motion_data minus E3": [
+    -5.3778786644281364,
+    -12.221672815838584,
+    1.3251874661431071
+   ],
+   "night 4 within 3 days: W3 minus length_motion_data": [
+    10.168002121218265,
+    3.482370082391973,
+    17.189169421595437
+   ],
+   "night 4 within 3 days: MAE length_last_sample": [
+    55.396706932416706,
+    40.76205675035543,
+    72.05453275149343
+   ],
+   "night 4 within 3 days: length_last_sample minus E3": [
+    1.82726248797227,
+    -7.989910716104811,
+    12.663082379335057
+   ],
+   "night 4 within 3 days: W3 minus length_last_sample": [
+    2.962860968817859,
+    -9.767231349275963,
+    13.831610717703914
+   ],
+   "night 4 after more than 2 days: n": 19,
+   "night 4 after more than 2 days: MAE W3": [
+    41.11842105263158,
+    24.88059210526316,
+    58.82774122807012
+   ],
+   "night 4 after more than 2 days: W3 minus E3": [
+    -19.482456140350873,
+    -44.91315789473683,
+    0.167105263157899
+   ],
+   "night 4 after more than 2 days: MAE E3": [
+    60.600877192982445,
+    40.43201754385965,
+    83.75065789473683
+   ],
+   "night 4 after more than 2 days: MAE constant_later_nights": [
+    44.57006952751196,
+    31.280562045205343,
+    59.28408286192517
+   ],
+   "night 4 after more than 2 days: constant_later_nights minus E3": [
+    -16.030807665470487,
+    -38.637896906980984,
+    4.7711294690324255
+   ],
+   "night 4 after more than 2 days: W3 minus constant_later_nights": [
+    -3.451648474880385,
+    -19.558305246129056,
+    12.674703137460122
+   ],
+   "night 4 after more than 2 days: MAE constant_nights_1_3": [
+    59.41148325358853,
+    43.28979930887827,
+    76.62400651249337
+   ],
+   "night 4 after more than 2 days: constant_nights_1_3 minus E3": [
+    -1.1893939393939288,
+    -23.78521065922382,
+    19.540330940988856
+   ],
+   "night 4 after more than 2 days: W3 minus constant_nights_1_3": [
+    -18.293062200956943,
+    -34.08223019670388,
+    -3.256515816055288
+   ],
+   "night 4 after more than 2 days: MAE length_motion_data": [
+    55.72662659171909,
+    37.664888673779906,
+    76.17036275534552
+   ],
+   "night 4 after more than 2 days: length_motion_data minus E3": [
+    -4.874250601263366,
+    -19.240005692752412,
+    10.251369133483292
+   ],
+   "night 4 after more than 2 days: W3 minus length_motion_data": [
+    -14.608205539087507,
+    -31.025172130491672,
+    -1.0873914498341053
+   ],
+   "night 4 after more than 2 days: MAE length_last_sample": [
+    62.07024790555958,
+    42.439292170088464,
+    84.69014149514499
+   ],
+   "night 4 after more than 2 days: length_last_sample minus E3": [
+    1.4693707125771371,
+    -15.527233192555407,
+    18.995642511600067
+   ],
+   "night 4 after more than 2 days: W3 minus length_last_sample": [
+    -20.951826852928008,
+    -39.48308188210394,
+    -4.946308280333068
+   ],
+   "nights 1 to 4 at most 2 days apart: n": 6,
+   "nights 1 to 4 at most 2 days apart: MAE W3": [
+    63.486111111111114,
+    38.87499999999999,
+    82.24305555555556
+   ],
+   "nights 1 to 4 at most 2 days apart: W3 minus E3": [
+    3.5,
+    -6.944444444444457,
+    15.888888888888886
+   ],
+   "nights 1 to 4 at most 2 days apart: MAE E3": [
+    59.986111111111114,
+    38.736111111111114,
+    75.34027777777777
+   ],
+   "nights 1 to 4 at most 2 days apart: MAE constant_later_nights": [
+    16.090869633838384,
+    8.549312131734004,
+    23.243561921296294
+   ],
+   "nights 1 to 4 at most 2 days apart: constant_later_nights minus E3": [
+    -43.89524147727273,
+    -59.4473445391414,
+    -26.809928714225595
+   ],
+   "nights 1 to 4 at most 2 days apart: W3 minus constant_later_nights": [
+    47.39524147727273,
+    26.667376893939387,
+    64.84524279250843
+   ],
+   "nights 1 to 4 at most 2 days apart: MAE constant_nights_1_3": [
+    33.71422558922557,
+    21.70803345959594,
+    46.01704545454544
+   ],
+   "nights 1 to 4 at most 2 days apart: constant_nights_1_3 minus E3": [
+    -26.271885521885547,
+    -46.299663299663315,
+    -5.923811026936066
+   ],
+   "nights 1 to 4 at most 2 days apart: W3 minus constant_nights_1_3": [
+    29.771885521885547,
+    7.818013468013485,
+    45.93182870370372
+   ],
+   "nights 1 to 4 at most 2 days apart: MAE length_motion_data": [
+    50.31405428241695,
+    28.412336085864393,
+    71.04904920610066
+   ],
+   "nights 1 to 4 at most 2 days apart: length_motion_data minus E3": [
+    -9.672056828694167,
+    -22.36501614766262,
+    4.125663753758346
+   ],
+   "nights 1 to 4 at most 2 days apart: W3 minus length_motion_data": [
+    13.172056828694167,
+    6.054474256740453,
+    20.009852456000733
+   ],
+   "nights 1 to 4 at most 2 days apart: MAE length_last_sample": [
+    47.181876850181,
+    26.012543616966934,
+    67.10058654933839
+   ],
+   "nights 1 to 4 at most 2 days apart: length_last_sample minus E3": [
+    -12.804234260930116,
+    -25.70764942339744,
+    0.3035253362580666
+   ],
+   "nights 1 to 4 at most 2 days apart: W3 minus length_last_sample": [
+    16.304234260930116,
+    9.359103105183404,
+    22.274498592527692
+   ],
+   "nights 1 to 4 at most 2.05 days apart: n": 11,
+   "nights 1 to 4 at most 2.05 days apart: MAE W3": [
+    64.33333333333334,
+    47.18503787878787,
+    79.05492424242424
+   ],
+   "nights 1 to 4 at most 2.05 days apart: W3 minus E3": [
+    1.4696969696969715,
+    -6.106439393939397,
+    9.926136363636349
+   ],
+   "nights 1 to 4 at most 2.05 days apart: MAE E3": [
+    62.86363636363637,
+    45.44195075757575,
+    78.44801136363635
+   ],
+   "nights 1 to 4 at most 2.05 days apart: MAE constant_later_nights": [
+    24.26283430899907,
+    12.748015219668263,
+    38.50687126951328
+   ],
+   "nights 1 to 4 at most 2.05 days apart: constant_later_nights minus E3": [
+    -38.60080205463729,
+    -61.454741125746125,
+    -12.164227950671503
+   ],
+   "nights 1 to 4 at most 2.05 days apart: W3 minus constant_later_nights": [
+    40.07049902433426,
+    14.725269204832435,
+    62.195544489640746
+   ],
+   "nights 1 to 4 at most 2.05 days apart: MAE constant_nights_1_3": [
+    35.19191919191917,
+    27.815716827364522,
+    42.41566804407711
+   ],
+   "nights 1 to 4 at most 2.05 days apart: constant_nights_1_3 minus E3": [
+    -27.671717171717194,
+    -43.74453053259873,
+    -10.64727387511482
+   ],
+   "nights 1 to 4 at most 2.05 days apart: W3 minus constant_nights_1_3": [
+    29.141414141414167,
+    13.160433884297541,
+    43.54688934802572
+   ],
+   "nights 1 to 4 at most 2.05 days apart: MAE length_motion_data": [
+    52.64634206804168,
+    36.01655908265558,
+    67.91121119016508
+   ],
+   "nights 1 to 4 at most 2.05 days apart: length_motion_data minus E3": [
+    -10.217294295594673,
+    -19.827100482555082,
+    0.7064378229210814
+   ],
+   "nights 1 to 4 at most 2.05 days apart: W3 minus length_motion_data": [
+    11.686991265291645,
+    6.868030202542263,
+    16.69651813360444
+   ],
+   "nights 1 to 4 at most 2.05 days apart: MAE length_last_sample": [
+    69.3058438448156,
+    45.66667186179826,
+    94.90330452259951
+   ],
+   "nights 1 to 4 at most 2.05 days apart: length_last_sample minus E3": [
+    6.442207481179247,
+    -14.188244870344665,
+    29.371998633687802
+   ],
+   "nights 1 to 4 at most 2.05 days apart: W3 minus length_last_sample": [
+    -4.972510511482276,
+    -30.26129708280474,
+    15.713116316011153
+   ],
+   "nights 1 to 4 at most 2.5 days apart: n": 12,
+   "nights 1 to 4 at most 2.5 days apart: MAE W3": [
+    62.15277777777779,
+    46.45703124999999,
+    76.33732638888888
+   ],
+   "nights 1 to 4 at most 2.5 days apart: W3 minus E3": [
+    1.2638888888888904,
+    -5.472916666666663,
+    9.139236111111112
+   ],
+   "nights 1 to 4 at most 2.5 days apart: MAE E3": [
+    60.88888888888889,
+    44.54852430555555,
+    75.34418402777777
+   ],
+   "nights 1 to 4 at most 2.5 days apart: MAE constant_later_nights": [
+    25.075422190656557,
+    14.391216527251666,
+    36.8589889783249
+   ],
+   "nights 1 to 4 at most 2.5 days apart: constant_later_nights minus E3": [
+    -35.81346669823233,
+    -56.50226993239689,
+    -12.788221160169435
+   ],
+   "nights 1 to 4 at most 2.5 days apart: W3 minus constant_later_nights": [
+    37.077355587121225,
+    15.348390480324092,
+    58.416335638283876
+   ],
+   "nights 1 to 4 at most 2.5 days apart: MAE constant_nights_1_3": [
+    38.344276094276076,
+    29.714186132154857,
+    47.35399305555557
+   ],
+   "nights 1 to 4 at most 2.5 days apart: constant_nights_1_3 minus E3": [
+    -22.544612794612814,
+    -38.93169718013469,
+    -4.146459385521913
+   ],
+   "nights 1 to 4 at most 2.5 days apart: W3 minus constant_nights_1_3": [
+    23.808501683501703,
+    5.863462752525259,
+    39.49770622895625
+   ],
+   "nights 1 to 4 at most 2.5 days apart: MAE length_motion_data": [
+    50.85389659753135,
+    35.81674648355631,
+    65.9791993023051
+   ],
+   "nights 1 to 4 at most 2.5 days apart: length_motion_data minus E3": [
+    -10.034992291357534,
+    -19.115612532926548,
+    -0.6638503522176311
+   ],
+   "nights 1 to 4 at most 2.5 days apart: W3 minus length_motion_data": [
+    11.298881180246426,
+    6.837999621016946,
+    16.184135860922297
+   ],
+   "nights 1 to 4 at most 2.5 days apart: MAE length_last_sample": [
+    65.63518349627064,
+    41.36145210178456,
+    92.29363656893766
+   ],
+   "nights 1 to 4 at most 2.5 days apart: length_last_sample minus E3": [
+    4.7462946073817704,
+    -13.309615135763378,
+    27.808456459625216
+   ],
+   "nights 1 to 4 at most 2.5 days apart: W3 minus length_last_sample": [
+    -3.48240571849288,
+    -28.93445492153997,
+    15.383639903329197
+   ],
+   "nights 1 to 4 at most 3 days apart: n": 16,
+   "nights 1 to 4 at most 3 days apart: MAE W3": [
+    55.28125000000001,
+    40.67734375000001,
+    69.41575520833332
+   ],
+   "nights 1 to 4 at most 3 days apart: W3 minus E3": [
+    3.833333333333343,
+    -2.6888020833333264,
+    11.500260416666682
+   ],
+   "nights 1 to 4 at most 3 days apart: MAE E3": [
+    51.447916666666664,
+    36.786328125,
+    65.7900390625
+   ],
+   "nights 1 to 4 at most 3 days apart: MAE constant_later_nights": [
+    26.3338561395202,
+    16.804881147904833,
+    36.901904358526664
+   ],
+   "nights 1 to 4 at most 3 days apart: constant_later_nights minus E3": [
+    -25.114060527146464,
+    -44.736584226049565,
+    -5.183524946732953
+   ],
+   "nights 1 to 4 at most 3 days apart: W3 minus constant_later_nights": [
+    28.947393860479806,
+    11.039243016098492,
+    46.74742345328283
+   ],
+   "nights 1 to 4 at most 3 days apart: MAE constant_nights_1_3": [
+    40.453282828282816,
+    30.999165482954552,
+    50.59422940340908
+   ],
+   "nights 1 to 4 at most 3 days apart: constant_nights_1_3 minus E3": [
+    -10.994633838383848,
+    -28.00424163510102,
+    5.527126736111091
+   ],
+   "nights 1 to 4 at most 3 days apart: W3 minus constant_nights_1_3": [
+    14.82796717171719,
+    0.791808712121235,
+    29.86835937500002
+   ],
+   "nights 1 to 4 at most 3 days apart: MAE length_motion_data": [
+    45.39436119476464,
+    32.76963187549566,
+    59.17765662789487
+   ],
+   "nights 1 to 4 at most 3 days apart: length_motion_data minus E3": [
+    -6.053555471902026,
+    -14.395850829046736,
+    3.0592110929241505
+   ],
+   "nights 1 to 4 at most 3 days apart: W3 minus length_motion_data": [
+    9.886888805235369,
+    5.540991270174804,
+    14.468533864752937
+   ],
+   "nights 1 to 4 at most 3 days apart: MAE length_last_sample": [
+    56.009015396922706,
+    37.00917616306401,
+    77.72127033003801
+   ],
+   "nights 1 to 4 at most 3 days apart: length_last_sample minus E3": [
+    4.561098730256042,
+    -9.321416097805667,
+    22.063662705787085
+   ],
+   "nights 1 to 4 at most 3 days apart: W3 minus length_last_sample": [
+    -0.7277653969226989,
+    -18.67981499093022,
+    13.64689248141736
    ],
    "trend per night": -6.836495068367135,
    "ICC detrended": 0.24590650968657443,
@@ -1858,6 +2478,1217 @@
    "agrees": true
   },
   {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 3 more than 2.05 days apart",
+   "paper": 13,
+   "recomputed": 13,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 3 more than 2.05 days apart",
+   "paper": 23,
+   "recomputed": 23,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 3 more than 7 days apart",
+   "paper": 8,
+   "recomputed": 8,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 3 more than 7 days apart",
+   "paper": 13,
+   "recomputed": 13,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "longest interval among nights 1 to 3",
+   "paper": 35.9,
+   "recomputed": 35.88968816376655,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "longest interval among nights 1 to 3",
+   "paper": 61.9,
+   "recomputed": 61.94556274883871,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 within 2.5 days: n",
+   "paper": 25,
+   "recomputed": 25,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 within 2.5 days: W3 minus E3",
+   "paper": 5.5,
+   "recomputed": 5.460000000000003,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 within 2.5 days: W3 minus E3",
+   "paper": -3.0,
+   "recomputed": -2.954833333333337,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 within 2.5 days: W3 minus E3",
+   "paper": 14.5,
+   "recomputed": 14.493833333333338,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 within 2.5 days: MAE W3",
+   "paper": 62.6,
+   "recomputed": 62.60833333333333,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 within 2.5 days: MAE E3",
+   "paper": 57.1,
+   "recomputed": 57.14833333333333,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 within 2.5 days: MAE constant_later_nights",
+   "paper": 43.5,
+   "recomputed": 43.49306186868685,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 within 3 days: n",
+   "paper": 27,
+   "recomputed": 27,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 within 3 days: W3 minus E3",
+   "paper": 4.8,
+   "recomputed": 4.790123456790129,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 within 3 days: W3 minus E3",
+   "paper": -3.4,
+   "recomputed": -3.4270061728395,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 within 3 days: W3 minus E3",
+   "paper": 13.4,
+   "recomputed": 13.401697530864197,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 within 3 days: MAE W3",
+   "paper": 58.4,
+   "recomputed": 58.35956790123458,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 within 3 days: MAE E3",
+   "paper": 53.6,
+   "recomputed": 53.56944444444444,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 within 3 days: MAE constant_later_nights",
+   "paper": 41.1,
+   "recomputed": 41.11960461092404,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: n",
+   "paper": 19,
+   "recomputed": 19,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: W3 minus E3",
+   "paper": -19.5,
+   "recomputed": -19.482456140350873,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: W3 minus E3",
+   "paper": -44.9,
+   "recomputed": -44.91315789473683,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: W3 minus E3",
+   "paper": 0.2,
+   "recomputed": 0.167105263157899,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: MAE W3",
+   "paper": 41.1,
+   "recomputed": 41.11842105263158,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: MAE W3",
+   "paper": 24.9,
+   "recomputed": 24.88059210526316,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: MAE W3",
+   "paper": 58.8,
+   "recomputed": 58.82774122807012,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: MAE E3",
+   "paper": 60.6,
+   "recomputed": 60.600877192982445,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: MAE constant_later_nights",
+   "paper": 44.6,
+   "recomputed": 44.57006952751196,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: MAE constant_later_nights",
+   "paper": 31.3,
+   "recomputed": 31.280562045205343,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: MAE constant_later_nights",
+   "paper": 59.3,
+   "recomputed": 59.28408286192517,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: constant_later_nights minus E3",
+   "paper": -16.0,
+   "recomputed": -16.030807665470487,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: constant_later_nights minus E3",
+   "paper": -38.6,
+   "recomputed": -38.637896906980984,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: constant_later_nights minus E3",
+   "paper": 4.8,
+   "recomputed": 4.7711294690324255,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: W3 minus constant_later_nights",
+   "paper": -3.5,
+   "recomputed": -3.451648474880385,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: W3 minus constant_later_nights",
+   "paper": -19.6,
+   "recomputed": -19.558305246129056,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: W3 minus constant_later_nights",
+   "paper": 12.7,
+   "recomputed": 12.674703137460122,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: MAE constant_nights_1_3",
+   "paper": 59.4,
+   "recomputed": 59.41148325358853,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: MAE constant_nights_1_3",
+   "paper": 43.3,
+   "recomputed": 43.28979930887827,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: MAE constant_nights_1_3",
+   "paper": 76.6,
+   "recomputed": 76.62400651249337,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: constant_nights_1_3 minus E3",
+   "paper": -1.2,
+   "recomputed": -1.1893939393939288,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: constant_nights_1_3 minus E3",
+   "paper": -23.8,
+   "recomputed": -23.78521065922382,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: constant_nights_1_3 minus E3",
+   "paper": 19.5,
+   "recomputed": 19.540330940988856,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: W3 minus constant_nights_1_3",
+   "paper": -18.3,
+   "recomputed": -18.293062200956943,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: W3 minus constant_nights_1_3",
+   "paper": -34.1,
+   "recomputed": -34.08223019670388,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: W3 minus constant_nights_1_3",
+   "paper": -3.3,
+   "recomputed": -3.256515816055288,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: MAE length_motion_data",
+   "paper": 55.7,
+   "recomputed": 55.72662659171909,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: MAE length_motion_data",
+   "paper": 37.7,
+   "recomputed": 37.664888673779906,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: MAE length_motion_data",
+   "paper": 76.2,
+   "recomputed": 76.17036275534552,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: length_motion_data minus E3",
+   "paper": -4.9,
+   "recomputed": -4.874250601263366,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: length_motion_data minus E3",
+   "paper": -19.2,
+   "recomputed": -19.240005692752412,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: length_motion_data minus E3",
+   "paper": 10.3,
+   "recomputed": 10.251369133483292,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: W3 minus length_motion_data",
+   "paper": -14.6,
+   "recomputed": -14.608205539087507,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: W3 minus length_motion_data",
+   "paper": -31.0,
+   "recomputed": -31.025172130491672,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: W3 minus length_motion_data",
+   "paper": -1.1,
+   "recomputed": -1.0873914498341053,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: MAE length_last_sample",
+   "paper": 62.1,
+   "recomputed": 62.07024790555958,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: MAE length_last_sample",
+   "paper": 42.4,
+   "recomputed": 42.439292170088464,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: MAE length_last_sample",
+   "paper": 84.7,
+   "recomputed": 84.69014149514499,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: length_last_sample minus E3",
+   "paper": 1.5,
+   "recomputed": 1.4693707125771371,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: length_last_sample minus E3",
+   "paper": -15.5,
+   "recomputed": -15.527233192555407,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: length_last_sample minus E3",
+   "paper": 19.0,
+   "recomputed": 18.995642511600067,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: W3 minus length_last_sample",
+   "paper": -21.0,
+   "recomputed": -20.951826852928008,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: W3 minus length_last_sample",
+   "paper": -39.5,
+   "recomputed": -39.48308188210394,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 after more than 2 days: W3 minus length_last_sample",
+   "paper": -4.9,
+   "recomputed": -4.946308280333068,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2 days apart: n",
+   "paper": 6,
+   "recomputed": 6,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2 days apart: W3 minus E3",
+   "paper": 3.5,
+   "recomputed": 3.5,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2 days apart: W3 minus E3",
+   "paper": -6.9,
+   "recomputed": -6.944444444444457,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2 days apart: W3 minus E3",
+   "paper": 15.9,
+   "recomputed": 15.888888888888886,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2 days apart: MAE W3",
+   "paper": 63.5,
+   "recomputed": 63.486111111111114,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2 days apart: MAE E3",
+   "paper": 60.0,
+   "recomputed": 59.986111111111114,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2 days apart: MAE constant_later_nights",
+   "paper": 16.1,
+   "recomputed": 16.090869633838384,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: n",
+   "paper": 11,
+   "recomputed": 11,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: W3 minus E3",
+   "paper": 1.5,
+   "recomputed": 1.4696969696969715,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: W3 minus E3",
+   "paper": -6.1,
+   "recomputed": -6.106439393939397,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: W3 minus E3",
+   "paper": 9.9,
+   "recomputed": 9.926136363636349,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: MAE W3",
+   "paper": 64.3,
+   "recomputed": 64.33333333333334,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: MAE W3",
+   "paper": 47.2,
+   "recomputed": 47.18503787878787,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: MAE W3",
+   "paper": 79.1,
+   "recomputed": 79.05492424242424,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: MAE E3",
+   "paper": 62.9,
+   "recomputed": 62.86363636363637,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: MAE constant_later_nights",
+   "paper": 24.3,
+   "recomputed": 24.26283430899907,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: MAE constant_later_nights",
+   "paper": 12.7,
+   "recomputed": 12.748015219668263,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: MAE constant_later_nights",
+   "paper": 38.5,
+   "recomputed": 38.50687126951328,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: constant_later_nights minus E3",
+   "paper": -38.6,
+   "recomputed": -38.60080205463729,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: constant_later_nights minus E3",
+   "paper": -61.5,
+   "recomputed": -61.454741125746125,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: constant_later_nights minus E3",
+   "paper": -12.2,
+   "recomputed": -12.164227950671503,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: W3 minus constant_later_nights",
+   "paper": 40.1,
+   "recomputed": 40.07049902433426,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: W3 minus constant_later_nights",
+   "paper": 14.7,
+   "recomputed": 14.725269204832435,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: W3 minus constant_later_nights",
+   "paper": 62.2,
+   "recomputed": 62.195544489640746,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: MAE constant_nights_1_3",
+   "paper": 35.2,
+   "recomputed": 35.19191919191917,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: MAE constant_nights_1_3",
+   "paper": 27.8,
+   "recomputed": 27.815716827364522,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: MAE constant_nights_1_3",
+   "paper": 42.4,
+   "recomputed": 42.41566804407711,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: constant_nights_1_3 minus E3",
+   "paper": -27.7,
+   "recomputed": -27.671717171717194,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: constant_nights_1_3 minus E3",
+   "paper": -43.7,
+   "recomputed": -43.74453053259873,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: constant_nights_1_3 minus E3",
+   "paper": -10.6,
+   "recomputed": -10.64727387511482,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: W3 minus constant_nights_1_3",
+   "paper": 29.1,
+   "recomputed": 29.141414141414167,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: W3 minus constant_nights_1_3",
+   "paper": 13.2,
+   "recomputed": 13.160433884297541,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: W3 minus constant_nights_1_3",
+   "paper": 43.5,
+   "recomputed": 43.54688934802572,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: MAE length_motion_data",
+   "paper": 52.6,
+   "recomputed": 52.64634206804168,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: MAE length_motion_data",
+   "paper": 36.0,
+   "recomputed": 36.01655908265558,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: MAE length_motion_data",
+   "paper": 67.9,
+   "recomputed": 67.91121119016508,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: length_motion_data minus E3",
+   "paper": -10.2,
+   "recomputed": -10.217294295594673,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: length_motion_data minus E3",
+   "paper": -19.8,
+   "recomputed": -19.827100482555082,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: length_motion_data minus E3",
+   "paper": 0.7,
+   "recomputed": 0.7064378229210814,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: W3 minus length_motion_data",
+   "paper": 11.7,
+   "recomputed": 11.686991265291645,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: W3 minus length_motion_data",
+   "paper": 6.9,
+   "recomputed": 6.868030202542263,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: W3 minus length_motion_data",
+   "paper": 16.7,
+   "recomputed": 16.69651813360444,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: MAE length_last_sample",
+   "paper": 69.3,
+   "recomputed": 69.3058438448156,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: MAE length_last_sample",
+   "paper": 45.7,
+   "recomputed": 45.66667186179826,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: MAE length_last_sample",
+   "paper": 94.9,
+   "recomputed": 94.90330452259951,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: length_last_sample minus E3",
+   "paper": 6.4,
+   "recomputed": 6.442207481179247,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: length_last_sample minus E3",
+   "paper": -14.2,
+   "recomputed": -14.188244870344665,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: length_last_sample minus E3",
+   "paper": 29.4,
+   "recomputed": 29.371998633687802,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: W3 minus length_last_sample",
+   "paper": -5.0,
+   "recomputed": -4.972510511482276,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: W3 minus length_last_sample",
+   "paper": -30.3,
+   "recomputed": -30.26129708280474,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: W3 minus length_last_sample",
+   "paper": 15.7,
+   "recomputed": 15.713116316011153,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.5 days apart: n",
+   "paper": 12,
+   "recomputed": 12,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.5 days apart: W3 minus E3",
+   "paper": 1.3,
+   "recomputed": 1.2638888888888904,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.5 days apart: W3 minus E3",
+   "paper": -5.5,
+   "recomputed": -5.472916666666663,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.5 days apart: W3 minus E3",
+   "paper": 9.1,
+   "recomputed": 9.139236111111112,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.5 days apart: MAE W3",
+   "paper": 62.2,
+   "recomputed": 62.15277777777779,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.5 days apart: MAE E3",
+   "paper": 60.9,
+   "recomputed": 60.88888888888889,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.5 days apart: MAE constant_later_nights",
+   "paper": 25.1,
+   "recomputed": 25.075422190656557,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 3 days apart: n",
+   "paper": 16,
+   "recomputed": 16,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 3 days apart: W3 minus E3",
+   "paper": 3.8,
+   "recomputed": 3.833333333333343,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 3 days apart: W3 minus E3",
+   "paper": -2.7,
+   "recomputed": -2.6888020833333264,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 3 days apart: W3 minus E3",
+   "paper": 11.5,
+   "recomputed": 11.500260416666682,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 3 days apart: MAE W3",
+   "paper": 55.3,
+   "recomputed": 55.28125000000001,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 3 days apart: MAE E3",
+   "paper": 51.4,
+   "recomputed": 51.447916666666664,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 3 days apart: MAE constant_later_nights",
+   "paper": 26.3,
+   "recomputed": 26.3338561395202,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: n",
+   "paper": 11,
+   "recomputed": 11,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: W3 minus E3",
+   "paper": 3.7,
+   "recomputed": 3.742424242424244,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: W3 minus E3",
+   "paper": -4.5,
+   "recomputed": -4.455681818181823,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: W3 minus E3",
+   "paper": 12.5,
+   "recomputed": 12.505303030303006,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: MAE W3",
+   "paper": 57.1,
+   "recomputed": 57.05681818181818,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: MAE W3",
+   "paper": 42.0,
+   "recomputed": 42.03967803030302,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: MAE W3",
+   "paper": 71.8,
+   "recomputed": 71.82604166666668,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: MAE E3",
+   "paper": 53.3,
+   "recomputed": 53.31439393939393,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: MAE constant_later_nights",
+   "paper": 28.0,
+   "recomputed": 27.95087235996326,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: MAE constant_later_nights",
+   "paper": 12.8,
+   "recomputed": 12.758490802915503,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: MAE constant_later_nights",
+   "paper": 46.0,
+   "recomputed": 46.02996396852041,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: constant_later_nights minus E3",
+   "paper": -25.4,
+   "recomputed": -25.363521579430678,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: constant_later_nights minus E3",
+   "paper": -53.8,
+   "recomputed": -53.824501854482335,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: constant_later_nights minus E3",
+   "paper": 7.0,
+   "recomputed": 6.9765146134641585,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: W3 minus constant_later_nights",
+   "paper": 29.1,
+   "recomputed": 29.105945821854924,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: W3 minus constant_later_nights",
+   "paper": -2.6,
+   "recomputed": -2.5605114533115048,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: W3 minus constant_later_nights",
+   "paper": 56.1,
+   "recomputed": 56.05640684185607,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: MAE constant_nights_1_3",
+   "paper": 36.6,
+   "recomputed": 36.62752525252523,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: MAE constant_nights_1_3",
+   "paper": 25.1,
+   "recomputed": 25.06987775482092,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: MAE constant_nights_1_3",
+   "paper": 48.8,
+   "recomputed": 48.75257690541775,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: constant_nights_1_3 minus E3",
+   "paper": -16.7,
+   "recomputed": -16.686868686868706,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: constant_nights_1_3 minus E3",
+   "paper": -39.9,
+   "recomputed": -39.87728420569331,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: constant_nights_1_3 minus E3",
+   "paper": 8.2,
+   "recomputed": 8.190777089072487,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: W3 minus constant_nights_1_3",
+   "paper": 20.4,
+   "recomputed": 20.429292929292952,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: W3 minus constant_nights_1_3",
+   "paper": -2.5,
+   "recomputed": -2.4690484389347764,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: W3 minus constant_nights_1_3",
+   "paper": 39.9,
+   "recomputed": 39.87897727272728,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: MAE length_motion_data",
+   "paper": 46.9,
+   "recomputed": 46.87238467264528,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: MAE length_motion_data",
+   "paper": 33.4,
+   "recomputed": 33.40090072791359,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: MAE length_motion_data",
+   "paper": 60.3,
+   "recomputed": 60.29098233585187,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: length_motion_data minus E3",
+   "paper": -6.4,
+   "recomputed": -6.442009266748652,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: length_motion_data minus E3",
+   "paper": -16.9,
+   "recomputed": -16.87023770596026,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: length_motion_data minus E3",
+   "paper": 4.5,
+   "recomputed": 4.4777816617351,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: W3 minus length_motion_data",
+   "paper": 10.2,
+   "recomputed": 10.184433509172896,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: W3 minus length_motion_data",
+   "paper": 5.0,
+   "recomputed": 5.02464727837818,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: W3 minus length_motion_data",
+   "paper": 15.5,
+   "recomputed": 15.549056391517517,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: MAE length_last_sample",
+   "paper": 61.7,
+   "recomputed": 61.73772604704918,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: MAE length_last_sample",
+   "paper": 42.9,
+   "recomputed": 42.854932307429394,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: MAE length_last_sample",
+   "paper": 83.4,
+   "recomputed": 83.43693343510516,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: length_last_sample minus E3",
+   "paper": 8.4,
+   "recomputed": 8.42333210765524,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: length_last_sample minus E3",
+   "paper": -12.2,
+   "recomputed": -12.173569076224103,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: length_last_sample minus E3",
+   "paper": 31.6,
+   "recomputed": 31.58377922811961,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: W3 minus length_last_sample",
+   "paper": -4.7,
+   "recomputed": -4.680907865230996,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: W3 minus length_last_sample",
+   "paper": -30.0,
+   "recomputed": -29.99908555750744,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart, targets within 7 days: W3 minus length_last_sample",
+   "paper": 16.2,
+   "recomputed": 16.15327119940084,
+   "agrees": true
+  },
+  {
    "dataset": "EESM19",
    "quantity": "participants",
    "paper": 19,
@@ -1900,7 +3731,7 @@
    "agrees": true
   }
  ],
- "seconds": 980,
+ "seconds": 1211,
  "python": "3.11.9",
  "packages": {
   "numpy": "2.2.6",
@@ -1910,12 +3741,12 @@
   "statsmodels": "0.14.6"
  },
  "code_sha256": {
-  "configs/paper_values.json": "2e6e868658f5f2b81572e988c0cd64f2d559cd884bf97025688a5f382131d334",
+  "configs/paper_values.json": "e4fb5fe06904e1f0dd1e84600b5e24211e2c2f1e319070e76d8ece182c39b299",
   "configs/t02_a6_config.json": "fde91f8aad73add98c7b9510ec4858fb0ef8bedac4a9c8adc2d778bc68df51e5",
   "external_datasets/final_evidence_and_anchor_check/r1_m1.py": "bcaee7da1454c16d1715312f8b5deca9441f9353b40911e26730e3884d716541",
   "external_datasets/final_evidence_and_anchor_check/r1_preflight.py": "229f3a95913087e3011021b791df866476c30c758136314f9c289e17ef216413",
   "external_datasets/final_evidence_and_anchor_check/s1d.py": "2448a154c6d0050ac68d41a345944793b290b68e62832ed7e8a3b6c8363fe83f",
-  "reproduce.py": "e6994374f1ce3f6a5d26f622ec4455fa70061a19fa69732569a5a8ad44d0d621",
+  "reproduce.py": "b1dd9c31a3a8fe7b660f6a7776d7669c326246a3c1d34f2e3d9c208d9244457e",
   "src/q3/__init__.py": "7ba9d1fa066ac2f2fca5936930fd03f71dd794443a7f882833ddbdd5df78ef59",
   "src/q3/q3_s1.py": "cd202fae507d157ecfebf2fdd0814eeb94dc4b3cb75d63671013e12dec61006f",
   "src/t01_audit/__init__.py": "60210b682ec3c8611c8d787170e9474e2b5683aa2a3c25b84e4e760d116d9d93",

@@ -17,7 +17,7 @@ the values printed in the paper (`configs/paper_values.json`): the primary diffe
 recording-length estimates, the calibrated estimates, all of these except the calibrated ones in the night-spacing
 subsets and in the subset with at least three target nights, the variance components of the error model and
 the EESM19 replication. It exits with an error if a printed value differs. With 16 processes and Python 3.11.9 on Windows it
-takes 16 to 18 minutes. The report of the run made for this version, with the SHA-256 of every code file that was loaded, is
+takes 16 to 21 minutes. The report of the run made for this version, with the SHA-256 of every code file that was loaded, is
 `results/reproduction/reproduction_report.json`.
 
 Not covered: the prediction intervals and external tests of the error model, the staging network, the Walch and gradient
