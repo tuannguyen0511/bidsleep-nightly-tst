@@ -1,6 +1,6 @@
 {
  "status": "AGREES",
- "values_compared": 390,
+ "values_compared": 403,
  "values_differing": 0,
  "results": {
   "BIDSleep": {
@@ -132,6 +132,16 @@
     35.88968816376655,
     61.94556274883871
    ],
+   "nights 1 to 4 at most 2.05 days apart: night 4 within 2 days, later": [
+    9,
+    2
+   ],
+   "W3 minus E3, night 4 within 2 days minus later": [
+    26.270334928229666,
+    3.6878987240829475,
+    51.6876794258373
+   ],
+   "W3 minus E3, night 4 within 2 days minus later: permutation p": 0.02909854507274636,
    "spacing: n": 22,
    "spacing: MAE W3": [
     63.589015151515156,
@@ -435,6 +445,82 @@
     -4.680907865230996,
     -29.99908555750744,
     16.15327119940084
+   ],
+   "night 4 within 2.05 days: n": 24,
+   "night 4 within 2.05 days: MAE W3": [
+    63.626736111111114,
+    50.498958333333334,
+    77.30394965277777
+   ],
+   "night 4 within 2.05 days: W3 minus E3": [
+    5.729166666666669,
+    -3.1701388888888795,
+    15.723263888888889
+   ],
+   "night 4 within 2.05 days: MAE E3": [
+    57.89756944444445,
+    45.32287326388889,
+    70.83033854166665
+   ],
+   "night 4 within 2.05 days: MAE constant_later_nights": [
+    43.88802740951177,
+    28.553290596393623,
+    58.57590640289612
+   ],
+   "night 4 within 2.05 days: constant_later_nights minus E3": [
+    -14.009542034932672,
+    -30.969288876722974,
+    3.1834980255023857
+   ],
+   "night 4 within 2.05 days: W3 minus constant_later_nights": [
+    19.73870870159934,
+    5.080140516493075,
+    35.29215893472485
+   ],
+   "night 4 within 2.05 days: MAE constant_nights_1_3": [
+    43.66545664983162,
+    32.71563946759257,
+    54.94202572601008
+   ],
+   "night 4 within 2.05 days: constant_nights_1_3 minus E3": [
+    -14.232112794612819,
+    -25.925810185185203,
+    -1.769718013468045
+   ],
+   "night 4 within 2.05 days: W3 minus constant_nights_1_3": [
+    19.96127946127949,
+    9.844770622895647,
+    30.062094907407428
+   ],
+   "night 4 within 2.05 days: MAE length_motion_data": [
+    52.388502342432965,
+    39.93117178484696,
+    66.20870678825284
+   ],
+   "night 4 within 2.05 days: length_motion_data minus E3": [
+    -5.509067102011481,
+    -13.435263595701903,
+    2.7664960309454356
+   ],
+   "night 4 within 2.05 days: W3 minus length_motion_data": [
+    11.23823376867815,
+    3.4878332073563927,
+    19.78098815847874
+   ],
+   "night 4 within 2.05 days: MAE length_last_sample": [
+    60.69280426835049,
+    45.49292217368512,
+    76.68066166646769
+   ],
+   "night 4 within 2.05 days: length_last_sample minus E3": [
+    2.7952348239060476,
+    -7.467875830621586,
+    14.863503989363148
+   ],
+   "night 4 within 2.05 days: W3 minus length_last_sample": [
+    2.9339318427606216,
+    -11.145332841625455,
+    15.85444067258317
    ],
    "night 4 within 2.5 days: n": 25,
    "night 4 within 2.5 days: MAE W3": [
@@ -3689,6 +3775,97 @@
    "agrees": true
   },
   {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: night 4 within 2 days, later",
+   "paper": 9,
+   "recomputed": 9,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "nights 1 to 4 at most 2.05 days apart: night 4 within 2 days, later",
+   "paper": 2,
+   "recomputed": 2,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "W3 minus E3, night 4 within 2 days minus later",
+   "paper": 26.3,
+   "recomputed": 26.270334928229666,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "W3 minus E3, night 4 within 2 days minus later",
+   "paper": 3.7,
+   "recomputed": 3.6878987240829475,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "W3 minus E3, night 4 within 2 days minus later",
+   "paper": 51.7,
+   "recomputed": 51.6876794258373,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "W3 minus E3, night 4 within 2 days minus later: permutation p",
+   "paper": 0.03,
+   "recomputed": 0.02909854507274636,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 within 2.05 days: n",
+   "paper": 24,
+   "recomputed": 24,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 within 2.05 days: W3 minus E3",
+   "paper": 5.7,
+   "recomputed": 5.729166666666669,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 within 2.05 days: W3 minus E3",
+   "paper": -3.2,
+   "recomputed": -3.1701388888888795,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 within 2.05 days: W3 minus E3",
+   "paper": 15.7,
+   "recomputed": 15.723263888888889,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 within 2.05 days: MAE W3",
+   "paper": 63.6,
+   "recomputed": 63.626736111111114,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 within 2.05 days: MAE E3",
+   "paper": 57.9,
+   "recomputed": 57.89756944444445,
+   "agrees": true
+  },
+  {
+   "dataset": "BIDSleep",
+   "quantity": "night 4 within 2.05 days: MAE constant_later_nights",
+   "paper": 43.9,
+   "recomputed": 43.88802740951177,
+   "agrees": true
+  },
+  {
    "dataset": "EESM19",
    "quantity": "participants",
    "paper": 19,
@@ -3731,7 +3908,7 @@
    "agrees": true
   }
  ],
- "seconds": 1211,
+ "seconds": 1214,
  "python": "3.11.9",
  "packages": {
   "numpy": "2.2.6",
@@ -3741,12 +3918,12 @@
   "statsmodels": "0.14.6"
  },
  "code_sha256": {
-  "configs/paper_values.json": "e4fb5fe06904e1f0dd1e84600b5e24211e2c2f1e319070e76d8ece182c39b299",
+  "configs/paper_values.json": "1e86de59f1d9559a62a0a07dbafa4005fbc296b9e9fe7ebbe0b85ceb9496c5d9",
   "configs/t02_a6_config.json": "fde91f8aad73add98c7b9510ec4858fb0ef8bedac4a9c8adc2d778bc68df51e5",
   "external_datasets/final_evidence_and_anchor_check/r1_m1.py": "bcaee7da1454c16d1715312f8b5deca9441f9353b40911e26730e3884d716541",
   "external_datasets/final_evidence_and_anchor_check/r1_preflight.py": "229f3a95913087e3011021b791df866476c30c758136314f9c289e17ef216413",
   "external_datasets/final_evidence_and_anchor_check/s1d.py": "2448a154c6d0050ac68d41a345944793b290b68e62832ed7e8a3b6c8363fe83f",
-  "reproduce.py": "b1dd9c31a3a8fe7b660f6a7776d7669c326246a3c1d34f2e3d9c208d9244457e",
+  "reproduce.py": "26afd4b76e6a1592a2193c6ff24d837efddd3addafc85e462b75c003a1d7c6c5",
   "src/q3/__init__.py": "7ba9d1fa066ac2f2fca5936930fd03f71dd794443a7f882833ddbdd5df78ef59",
   "src/q3/q3_s1.py": "cd202fae507d157ecfebf2fdd0814eeb94dc4b3cb75d63671013e12dec61006f",
   "src/t01_audit/__init__.py": "60210b682ec3c8611c8d787170e9474e2b5683aa2a3c25b84e4e760d116d9d93",
